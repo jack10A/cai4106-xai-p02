@@ -116,7 +116,7 @@ def export(name, expected_pages):
         canvas.saveState()
         canvas.setFont('Body', 8)
         canvas.setFillColor(colors.HexColor('#596b78'))
-        canvas.drawString(44, 22, 'CAI4106 | P02 | 9 December 2026')
+        canvas.drawString(44, 22, 'CAI4106 | P02 | 5 December 2026')
         canvas.drawRightString(A4[0] - 44, 22, str(document.page))
         canvas.restoreState()
 

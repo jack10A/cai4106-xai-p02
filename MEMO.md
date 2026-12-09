@@ -2,7 +2,7 @@
 
 **To:** Engineering lead, medical-AI startup
 
-**From:** CAI4106 P02 team, AAST University | **Date:** 9 December 2026  
+**From:** CAI4106 P02 team, AAST University | **Date:** 5 December 2026  
 **Course:** Explainable AI | **Instructor:** Dr Wessam Askar | **TA:** Ali Tarek
 
 **Decision:** Use causal tracing to shortlist locations for controlled edit experiments. Do not choose or deploy a correction solely because a heatmap has a strong peak.

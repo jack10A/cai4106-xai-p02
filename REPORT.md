@@ -1,6 +1,6 @@
 # Causal localisation of medical facts in GPT-2
 
-AAST University | CAI4106 Explainable AI | Project P02 | 9 December 2026  
+AAST University | CAI4106 Explainable AI | Project P02 | 5 December 2026  
 Jack Ashraf (231006166), Emy Bassem (231005748), Basel Tamer (231006959), Ganah Tamer (231015206), Rana Saeid (231006205)  
 Instructor: Dr Wessam Askar | Teaching assistant: Ali Tarek
 
