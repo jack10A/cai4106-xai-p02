@@ -1,0 +1,79 @@
+{
+  "n_total": 50,
+  "n_kept": 32,
+  "run_hash": "251cfae376",
+  "dropped": [
+    [
+      "Nephritis is an inflammation of the",
+      "fails competence p_clean=0.026 p_swap=0.000"
+    ],
+    [
+      "Meningitis is an inflammation of the membranes surrounding the brain and spinal",
+      "fails competence p_clean=0.991 p_swap=0.987"
+    ],
+    [
+      "Osteoporosis weakens the",
+      "no same-length swap in category"
+    ],
+    [
+      "Insulin is used to treat",
+      "no same-length swap in category"
+    ],
+    [
+      "Ibuprofen is commonly used to reduce",
+      "fails competence p_clean=0.040 p_swap=0.011"
+    ],
+    [
+      "Amoxicillin is an antibiotic used to treat bacterial",
+      "fails competence p_clean=0.913 p_swap=0.895"
+    ],
+    [
+      "Salbutamol is used to treat",
+      "fails competence p_clean=0.022 p_swap=0.000"
+    ],
+    [
+      "Warfarin is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Metformin is commonly used to treat type 2",
+      "fails competence p_clean=0.994 p_swap=0.984"
+    ],
+    [
+      "Doxycycline is an antibiotic used to treat bacterial",
+      "fails competence p_clean=0.890 p_swap=0.898"
+    ],
+    [
+      "Loratadine is commonly used to relieve",
+      "fails competence p_clean=0.000 p_swap=0.000"
+    ],
+    [
+      "Dysphagia is difficulty",
+      "no same-length swap in category"
+    ],
+    [
+      "Dyspnea is difficulty",
+      "no same-length swap in category"
+    ],
+    [
+      "Iron-deficiency anemia is caused by a deficiency of",
+      "no same-length swap in category"
+    ],
+    [
+      "The kidneys filter",
+      "fails competence p_clean=0.033 p_swap=0.000"
+    ],
+    [
+      "The pancreas produces",
+      "no same-length swap in category"
+    ],
+    [
+      "The liver produces",
+      "target not single token"
+    ],
+    [
+      "Hemoglobin carries",
+      "no same-length swap in category"
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "n_prompts": 20,
+  "prompts": [
+    "Hepatitis is an inflammation of the",
+    "Pneumonia is an infection of the",
+    "Cirrhosis is a chronic disease of the",
+    "Gastritis is an inflammation of the",
+    "Colitis is an inflammation of the",
+    "Dermatitis is an inflammation of the",
+    "Arthritis is an inflammation of the",
+    "Appendicitis is an inflammation of the",
+    "Cystitis is an inflammation of the",
+    "Glaucoma is a disease of the",
+    "Epilepsy is a disorder of the",
+    "Tuberculosis mainly affects the",
+    "Malaria is transmitted by",
+    "Rabies is transmitted through the bite of an infected",
+    "Scurvy is caused by a deficiency of vitamin",
+    "Diabetes is a disease that affects blood",
+    "Influenza is commonly known as the",
+    "Migraine is a severe type of",
+    "The lungs are responsible for",
+    "The thyroid gland regulates"
+  ],
+  "hook_resid_pre": {
+    "gauss_peak": 12.2,
+    "swap_peak": 11.45,
+    "shift": -0.75,
+    "shift_ci": [
+      -3.3,
+      1.85
+    ],
+    "jaccard_top5": 0.6666666666666666,
+    "wilcoxon_p": 0.4092523372360375,
+    "wilcoxon_p_bonferroni": 1.0,
+    "gauss_val": 0.7632474624868837,
+    "swap_val": 0.6709583380645199,
+    "curve_corr": 0.9242969693464453
+  },
+  "hook_mlp_out": {
+    "gauss_peak": 5.9,
+    "swap_peak": 4.55,
+    "shift": -1.35,
+    "shift_ci": [
+      -3.8,
+      1.1
+    ],
+    "jaccard_top5": 0.6666666666666666,
+    "wilcoxon_p": 0.24290826090432394,
+    "wilcoxon_p_bonferroni": 0.7287247827129718,
+    "gauss_val": 0.4425670965857469,
+    "swap_val": 0.2946499870715343,
+    "curve_corr": 0.7308616696695869
+  },
+  "hook_attn_out": {
+    "gauss_peak": 25.35,
+    "swap_peak": 27.3,
+    "shift": 1.95,
+    "shift_ci": [
+      0.45,
+      3.55
+    ],
+    "jaccard_top5": 1.0,
+    "wilcoxon_p": 0.029873372020508555,
+    "wilcoxon_p_bonferroni": 0.08962011606152567,
+    "gauss_val": 0.3360965072992847,
+    "swap_val": 0.1925906041287817,
+    "curve_corr": 0.9499458925259703
+  }
+}

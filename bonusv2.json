@@ -1,0 +1,1679 @@
+{
+  "new": [
+    {
+      "category": "disease",
+      "subject": "Tetanus",
+      "continuation": " is caused by a bacterial",
+      "target": " infection"
+    },
+    {
+      "category": "disease",
+      "subject": "Measles",
+      "continuation": " is a highly contagious viral",
+      "target": " infection"
+    },
+    {
+      "category": "disease",
+      "subject": "Polio",
+      "continuation": " is a viral disease that can cause",
+      "target": " paralysis"
+    },
+    {
+      "category": "disease",
+      "subject": "Hypertension",
+      "continuation": " is another name for high blood",
+      "target": " pressure"
+    },
+    {
+      "category": "disease",
+      "subject": "Tonsillitis",
+      "continuation": " is an inflammation of the",
+      "target": " tonsils"
+    },
+    {
+      "category": "disease",
+      "subject": "Conjunctivitis",
+      "continuation": " is commonly known as pink",
+      "target": " eye"
+    },
+    {
+      "category": "disease",
+      "subject": "Sinusitis",
+      "continuation": " is an inflammation of the",
+      "target": " sinuses"
+    },
+    {
+      "category": "disease",
+      "subject": "Pancreatitis",
+      "continuation": " is an inflammation of the",
+      "target": " pancreas"
+    },
+    {
+      "category": "disease",
+      "subject": "Encephalitis",
+      "continuation": " is an inflammation of the",
+      "target": " brain"
+    },
+    {
+      "category": "disease",
+      "subject": "Gout",
+      "continuation": " is a type of",
+      "target": " arthritis"
+    },
+    {
+      "category": "disease",
+      "subject": "Asthma",
+      "continuation": " is a chronic disease that affects the",
+      "target": " airways"
+    },
+    {
+      "category": "disease",
+      "subject": "Leukemia",
+      "continuation": " is a cancer of the",
+      "target": " blood"
+    },
+    {
+      "category": "disease",
+      "subject": "Melanoma",
+      "continuation": " is a type of skin",
+      "target": " cancer"
+    },
+    {
+      "category": "disease",
+      "subject": "Osteoarthritis",
+      "continuation": " is a degenerative disease of the",
+      "target": " joints"
+    },
+    {
+      "category": "disease",
+      "subject": "Rubella",
+      "continuation": " is also known as German",
+      "target": " measles"
+    },
+    {
+      "category": "disease",
+      "subject": "Dengue",
+      "continuation": " fever is transmitted by",
+      "target": " mosquitoes"
+    },
+    {
+      "category": "disease",
+      "subject": "Chickenpox",
+      "continuation": " is caused by the varicella-zoster",
+      "target": " virus"
+    },
+    {
+      "category": "disease",
+      "subject": "HIV",
+      "continuation": " is the virus that causes",
+      "target": " AIDS"
+    },
+    {
+      "category": "disease",
+      "subject": "Pertussis",
+      "continuation": " is commonly known as whooping",
+      "target": " cough"
+    },
+    {
+      "category": "disease",
+      "subject": "Mumps",
+      "continuation": " is a viral infection that affects the salivary",
+      "target": " glands"
+    },
+    {
+      "category": "disease",
+      "subject": "Goiter",
+      "continuation": " is an enlargement of the",
+      "target": " thyroid"
+    },
+    {
+      "category": "disease",
+      "subject": "Hypoglycemia",
+      "continuation": " is a condition of abnormally low blood",
+      "target": " sugar"
+    },
+    {
+      "category": "disease",
+      "subject": "Hyperthyroidism",
+      "continuation": " is caused by an overactive",
+      "target": " thyroid"
+    },
+    {
+      "category": "disease",
+      "subject": "Leprosy",
+      "continuation": " is a chronic infection caused by",
+      "target": " bacteria"
+    },
+    {
+      "category": "disease",
+      "subject": "Bronchitis",
+      "continuation": " is an inflammation of the lining of the bronchial",
+      "target": " tubes"
+    },
+    {
+      "category": "drug",
+      "subject": "Ciprofloxacin",
+      "continuation": " is an antibiotic used to treat bacterial",
+      "target": " infections"
+    },
+    {
+      "category": "drug",
+      "subject": "Cephalexin",
+      "continuation": " is an antibiotic used to treat bacterial",
+      "target": " infections"
+    },
+    {
+      "category": "drug",
+      "subject": "Furosemide",
+      "continuation": " is a diuretic that helps the body get rid of excess",
+      "target": " water"
+    },
+    {
+      "category": "drug",
+      "subject": "Lisinopril",
+      "continuation": " is used to treat high blood",
+      "target": " pressure"
+    },
+    {
+      "category": "drug",
+      "subject": "Amlodipine",
+      "continuation": " is used to treat high blood",
+      "target": " pressure"
+    },
+    {
+      "category": "drug",
+      "subject": "Sertraline",
+      "continuation": " is an antidepressant used to treat",
+      "target": " depression"
+    },
+    {
+      "category": "drug",
+      "subject": "Fluoxetine",
+      "continuation": " is an antidepressant used to treat",
+      "target": " depression"
+    },
+    {
+      "category": "drug",
+      "subject": "Diazepam",
+      "continuation": " is used to treat",
+      "target": " anxiety"
+    },
+    {
+      "category": "drug",
+      "subject": "Levothyroxine",
+      "continuation": " is used to treat an underactive",
+      "target": " thyroid"
+    },
+    {
+      "category": "drug",
+      "subject": "Hydrocortisone",
+      "continuation": " is a steroid used to reduce",
+      "target": " inflammation"
+    },
+    {
+      "category": "drug",
+      "subject": "Acyclovir",
+      "continuation": " is an antiviral drug used to treat",
+      "target": " herpes"
+    },
+    {
+      "category": "drug",
+      "subject": "Fluconazole",
+      "continuation": " is used to treat fungal",
+      "target": " infections"
+    },
+    {
+      "category": "drug",
+      "subject": "Nitroglycerin",
+      "continuation": " is used to relieve chest",
+      "target": " pain"
+    },
+    {
+      "category": "drug",
+      "subject": "Cetirizine",
+      "continuation": " is an antihistamine used to relieve",
+      "target": " allergies"
+    },
+    {
+      "category": "drug",
+      "subject": "Codeine",
+      "continuation": " is an opioid used to relieve mild to moderate",
+      "target": " pain"
+    },
+    {
+      "category": "drug",
+      "subject": "Heparin",
+      "continuation": " is an anticoagulant used to prevent blood",
+      "target": " clots"
+    },
+    {
+      "category": "drug",
+      "subject": "Tamoxifen",
+      "continuation": " is used to treat breast",
+      "target": " cancer"
+    },
+    {
+      "category": "drug",
+      "subject": "Gabapentin",
+      "continuation": " is used to treat nerve",
+      "target": " pain"
+    },
+    {
+      "category": "drug",
+      "subject": "Naproxen",
+      "continuation": " is a nonsteroidal anti-inflammatory drug used to reduce",
+      "target": " pain"
+    },
+    {
+      "category": "drug",
+      "subject": "Simvastatin",
+      "continuation": " is used to lower",
+      "target": " cholesterol"
+    },
+    {
+      "category": "drug",
+      "subject": "Clopidogrel",
+      "continuation": " is used to prevent blood",
+      "target": " clots"
+    },
+    {
+      "category": "drug",
+      "subject": "Albuterol",
+      "continuation": " is used to treat",
+      "target": " asthma"
+    },
+    {
+      "category": "drug",
+      "subject": "Chloroquine",
+      "continuation": " is used to treat and prevent",
+      "target": " malaria"
+    },
+    {
+      "category": "drug",
+      "subject": "Isoniazid",
+      "continuation": " is an antibiotic used to treat",
+      "target": " tuberculosis"
+    },
+    {
+      "category": "drug",
+      "subject": "Epinephrine",
+      "continuation": " is used to treat severe allergic",
+      "target": " reactions"
+    },
+    {
+      "category": "drug",
+      "subject": "Lidocaine",
+      "continuation": " is a local",
+      "target": " anesthetic"
+    },
+    {
+      "category": "drug",
+      "subject": "Levodopa",
+      "continuation": " is used to treat",
+      "target": " Parkinson"
+    },
+    {
+      "category": "drug",
+      "subject": "Sumatriptan",
+      "continuation": " is used to treat",
+      "target": " migraines"
+    },
+    {
+      "category": "drug",
+      "subject": "Donepezil",
+      "continuation": " is used to treat",
+      "target": " dementia"
+    },
+    {
+      "category": "drug",
+      "subject": "Oseltamivir",
+      "continuation": " is used to treat",
+      "target": " influenza"
+    },
+    {
+      "category": "drug",
+      "subject": "Phenytoin",
+      "continuation": " is used to treat",
+      "target": " seizures"
+    },
+    {
+      "category": "drug",
+      "subject": "Risperidone",
+      "continuation": " is used to treat",
+      "target": " schizophrenia"
+    },
+    {
+      "category": "drug",
+      "subject": "Methimazole",
+      "continuation": " is used to treat",
+      "target": " hyperthyroidism"
+    },
+    {
+      "category": "drug",
+      "subject": "Allopurinol",
+      "continuation": " is used to treat",
+      "target": " gout"
+    },
+    {
+      "category": "drug",
+      "subject": "Ondansetron",
+      "continuation": " is used to prevent",
+      "target": " nausea"
+    },
+    {
+      "category": "drug",
+      "subject": "Loperamide",
+      "continuation": " is used to treat",
+      "target": " diarrhea"
+    },
+    {
+      "category": "drug",
+      "subject": "Zolpidem",
+      "continuation": " is used to treat",
+      "target": " insomnia"
+    },
+    {
+      "category": "drug",
+      "subject": "Finasteride",
+      "continuation": " is used to treat an enlarged",
+      "target": " prostate"
+    },
+    {
+      "category": "drug",
+      "subject": "Alendronate",
+      "continuation": " is used to treat",
+      "target": " osteoporosis"
+    },
+    {
+      "category": "drug",
+      "subject": "Bisacodyl",
+      "continuation": " is used to treat",
+      "target": " constipation"
+    },
+    {
+      "category": "drug",
+      "subject": "Methylphenidate",
+      "continuation": " is used to treat",
+      "target": " ADHD"
+    },
+    {
+      "category": "drug",
+      "subject": "Digoxin",
+      "continuation": " is used to treat heart",
+      "target": " failure"
+    },
+    {
+      "category": "drug",
+      "subject": "Dextromethorphan",
+      "continuation": " is used to suppress",
+      "target": " cough"
+    },
+    {
+      "category": "drug",
+      "subject": "Pseudoephedrine",
+      "continuation": " is used to relieve nasal",
+      "target": " congestion"
+    },
+    {
+      "category": "symptom",
+      "subject": "Fever",
+      "continuation": " is a temporary increase in body",
+      "target": " temperature"
+    },
+    {
+      "category": "symptom",
+      "subject": "Cough",
+      "continuation": " is a reflex that helps clear the",
+      "target": " airways"
+    },
+    {
+      "category": "symptom",
+      "subject": "Nausea",
+      "continuation": " is the feeling of needing to",
+      "target": " vomit"
+    },
+    {
+      "category": "symptom",
+      "subject": "Diarrhea",
+      "continuation": " is the passing of loose or watery",
+      "target": " stools"
+    },
+    {
+      "category": "symptom",
+      "subject": "Constipation",
+      "continuation": " is difficulty passing",
+      "target": " stool"
+    },
+    {
+      "category": "symptom",
+      "subject": "Insomnia",
+      "continuation": " is difficulty falling or staying",
+      "target": " asleep"
+    },
+    {
+      "category": "symptom",
+      "subject": "Fatigue",
+      "continuation": " is a feeling of extreme",
+      "target": " tiredness"
+    },
+    {
+      "category": "symptom",
+      "subject": "Dizziness",
+      "continuation": " is a feeling of being lightheaded or off",
+      "target": " balance"
+    },
+    {
+      "category": "symptom",
+      "subject": "Headache",
+      "continuation": " is pain in the",
+      "target": " head"
+    },
+    {
+      "category": "symptom",
+      "subject": "Chest pain",
+      "continuation": " is a common symptom of a heart",
+      "target": " attack"
+    },
+    {
+      "category": "symptom",
+      "subject": "Wheezing",
+      "continuation": " is a whistling sound made while",
+      "target": " breathing"
+    },
+    {
+      "category": "symptom",
+      "subject": "Palpitations",
+      "continuation": " are a sensation that your",
+      "target": " heart"
+    },
+    {
+      "category": "symptom",
+      "subject": "Edema",
+      "continuation": " is swelling caused by excess fluid trapped in the body's",
+      "target": " tissues"
+    },
+    {
+      "category": "symptom",
+      "subject": "Cyanosis",
+      "continuation": " is a bluish discoloration of the",
+      "target": " skin"
+    },
+    {
+      "category": "symptom",
+      "subject": "Pallor",
+      "continuation": " is an unusual lack of color in the",
+      "target": " skin"
+    },
+    {
+      "category": "symptom",
+      "subject": "Tachycardia",
+      "continuation": " is an abnormally fast resting heart",
+      "target": " rate"
+    },
+    {
+      "category": "symptom",
+      "subject": "Bradycardia",
+      "continuation": " is an abnormally slow resting heart",
+      "target": " rate"
+    },
+    {
+      "category": "symptom",
+      "subject": "Hypotension",
+      "continuation": " is abnormally low blood",
+      "target": " pressure"
+    },
+    {
+      "category": "symptom",
+      "subject": "Rash",
+      "continuation": " is a noticeable change in the texture or color of the",
+      "target": " skin"
+    },
+    {
+      "category": "symptom",
+      "subject": "Pruritus",
+      "continuation": " is the medical term for",
+      "target": " itching"
+    },
+    {
+      "category": "symptom",
+      "subject": "Hematuria",
+      "continuation": " is the presence of blood in the",
+      "target": " urine"
+    },
+    {
+      "category": "symptom",
+      "subject": "Dysuria",
+      "continuation": " is pain or discomfort when",
+      "target": " urinating"
+    },
+    {
+      "category": "symptom",
+      "subject": "Hemoptysis",
+      "continuation": " is the coughing up of",
+      "target": " blood"
+    },
+    {
+      "category": "symptom",
+      "subject": "Anosmia",
+      "continuation": " is the loss of the sense of",
+      "target": " smell"
+    },
+    {
+      "category": "symptom",
+      "subject": "Tinnitus",
+      "continuation": " is a ringing in the",
+      "target": " ears"
+    },
+    {
+      "category": "symptom",
+      "subject": "Photophobia",
+      "continuation": " is an abnormal sensitivity to",
+      "target": " light"
+    },
+    {
+      "category": "symptom",
+      "subject": "Hoarseness",
+      "continuation": " is an abnormal change in the sound of the",
+      "target": " voice"
+    },
+    {
+      "category": "symptom",
+      "subject": "Vertigo",
+      "continuation": " is a sensation of",
+      "target": " spinning"
+    },
+    {
+      "category": "symptom",
+      "subject": "Numbness",
+      "continuation": " is a loss of",
+      "target": " sensation"
+    },
+    {
+      "category": "symptom",
+      "subject": "Hiccups",
+      "continuation": " are caused by involuntary contractions of the",
+      "target": " diaphragm"
+    },
+    {
+      "category": "symptom",
+      "subject": "Sneezing",
+      "continuation": " is a reflex that expels air through the",
+      "target": " nose"
+    },
+    {
+      "category": "symptom",
+      "subject": "Dehydration",
+      "continuation": " is caused by losing too much",
+      "target": " water"
+    },
+    {
+      "category": "organ",
+      "subject": "The brain",
+      "continuation": " is the control center of the",
+      "target": " body"
+    },
+    {
+      "category": "organ",
+      "subject": "The stomach",
+      "continuation": " digests",
+      "target": " food"
+    },
+    {
+      "category": "organ",
+      "subject": "The bladder",
+      "continuation": " stores",
+      "target": " urine"
+    },
+    {
+      "category": "organ",
+      "subject": "The spleen",
+      "continuation": " filters",
+      "target": " blood"
+    },
+    {
+      "category": "organ",
+      "subject": "The skin",
+      "continuation": " is the largest",
+      "target": " organ"
+    },
+    {
+      "category": "organ",
+      "subject": "The small intestine",
+      "continuation": " absorbs",
+      "target": " nutrients"
+    },
+    {
+      "category": "organ",
+      "subject": "The gallbladder",
+      "continuation": " stores",
+      "target": " bile"
+    },
+    {
+      "category": "organ",
+      "subject": "The retina",
+      "continuation": " detects",
+      "target": " light"
+    },
+    {
+      "category": "organ",
+      "subject": "The diaphragm",
+      "continuation": " is the main muscle used for",
+      "target": " breathing"
+    },
+    {
+      "category": "organ",
+      "subject": "The aorta",
+      "continuation": " is the largest",
+      "target": " artery"
+    },
+    {
+      "category": "organ",
+      "subject": "The esophagus",
+      "continuation": " carries food to the",
+      "target": " stomach"
+    },
+    {
+      "category": "organ",
+      "subject": "The trachea",
+      "continuation": " carries air to the",
+      "target": " lungs"
+    },
+    {
+      "category": "organ",
+      "subject": "The cerebellum",
+      "continuation": " coordinates",
+      "target": " movement"
+    },
+    {
+      "category": "organ",
+      "subject": "The femur",
+      "continuation": " is the longest",
+      "target": " bone"
+    },
+    {
+      "category": "organ",
+      "subject": "The pituitary gland",
+      "continuation": " produces",
+      "target": " hormones"
+    },
+    {
+      "category": "organ",
+      "subject": "The adrenal glands",
+      "continuation": " produce",
+      "target": " adrenaline"
+    },
+    {
+      "category": "organ",
+      "subject": "The large intestine",
+      "continuation": " absorbs",
+      "target": " water"
+    },
+    {
+      "category": "organ",
+      "subject": "The bone marrow",
+      "continuation": " produces blood",
+      "target": " cells"
+    },
+    {
+      "category": "organ",
+      "subject": "Red blood cells",
+      "continuation": " carry",
+      "target": " oxygen"
+    },
+    {
+      "category": "organ",
+      "subject": "The ovaries",
+      "continuation": " produce",
+      "target": " eggs"
+    },
+    {
+      "category": "organ",
+      "subject": "The testes",
+      "continuation": " produce",
+      "target": " sperm"
+    },
+    {
+      "category": "organ",
+      "subject": "The cornea",
+      "continuation": " is the clear front surface of the",
+      "target": " eye"
+    },
+    {
+      "category": "organ",
+      "subject": "The salivary glands",
+      "continuation": " produce",
+      "target": " saliva"
+    },
+    {
+      "category": "organ",
+      "subject": "The thymus",
+      "continuation": " is part of the",
+      "target": " immune"
+    },
+    {
+      "category": "organ",
+      "subject": "The ureters",
+      "continuation": " carry urine from the kidneys to the",
+      "target": " bladder"
+    },
+    {
+      "category": "organ",
+      "subject": "White blood cells",
+      "continuation": " help fight",
+      "target": " infection"
+    },
+    {
+      "category": "organ",
+      "subject": "Platelets",
+      "continuation": " help the blood",
+      "target": " clot"
+    },
+    {
+      "category": "relation",
+      "subject": "Vitamin C",
+      "continuation": " deficiency causes",
+      "target": " scurvy"
+    },
+    {
+      "category": "relation",
+      "subject": "Vitamin D",
+      "continuation": " deficiency causes",
+      "target": " rickets"
+    },
+    {
+      "category": "relation",
+      "subject": "Vitamin A",
+      "continuation": " deficiency can cause night",
+      "target": " blindness"
+    },
+    {
+      "category": "relation",
+      "subject": "Vitamin K",
+      "continuation": " is essential for blood",
+      "target": " clotting"
+    },
+    {
+      "category": "relation",
+      "subject": "Vitamin B12",
+      "continuation": " deficiency can cause",
+      "target": " anemia"
+    },
+    {
+      "category": "relation",
+      "subject": "Iron",
+      "continuation": " deficiency can cause",
+      "target": " anemia"
+    },
+    {
+      "category": "relation",
+      "subject": "Calcium",
+      "continuation": " is essential for strong",
+      "target": " bones"
+    },
+    {
+      "category": "relation",
+      "subject": "Iodine",
+      "continuation": " deficiency can cause",
+      "target": " goiter"
+    },
+    {
+      "category": "relation",
+      "subject": "Smoking",
+      "continuation": " is a major cause of lung",
+      "target": " cancer"
+    },
+    {
+      "category": "relation",
+      "subject": "Smoking",
+      "continuation": " damages the",
+      "target": " lungs"
+    },
+    {
+      "category": "relation",
+      "subject": "Obesity",
+      "continuation": " increases the risk of type 2",
+      "target": " diabetes"
+    },
+    {
+      "category": "relation",
+      "subject": "Hypertension",
+      "continuation": " increases the risk of",
+      "target": " stroke"
+    },
+    {
+      "category": "relation",
+      "subject": "High cholesterol",
+      "continuation": " increases the risk of heart",
+      "target": " disease"
+    },
+    {
+      "category": "relation",
+      "subject": "Excessive alcohol",
+      "continuation": " consumption can damage the",
+      "target": " liver"
+    },
+    {
+      "category": "relation",
+      "subject": "Sunlight",
+      "continuation": " exposure helps the body produce vitamin",
+      "target": " D"
+    },
+    {
+      "category": "relation",
+      "subject": "Antibiotics",
+      "continuation": " are not effective against",
+      "target": " viruses"
+    },
+    {
+      "category": "relation",
+      "subject": "Vaccines",
+      "continuation": " help the body build",
+      "target": " immunity"
+    },
+    {
+      "category": "relation",
+      "subject": "Insulin",
+      "continuation": " is produced by the",
+      "target": " pancreas"
+    },
+    {
+      "category": "relation",
+      "subject": "Bile",
+      "continuation": " is produced by the",
+      "target": " liver"
+    },
+    {
+      "category": "relation",
+      "subject": "Cholesterol",
+      "continuation": " can build up in the",
+      "target": " arteries"
+    },
+    {
+      "category": "relation",
+      "subject": "Mosquitoes",
+      "continuation": " transmit",
+      "target": " malaria"
+    },
+    {
+      "category": "relation",
+      "subject": "Ticks",
+      "continuation": " can transmit Lyme",
+      "target": " disease"
+    },
+    {
+      "category": "relation",
+      "subject": "Sodium",
+      "continuation": " intake can raise blood",
+      "target": " pressure"
+    },
+    {
+      "category": "relation",
+      "subject": "Allergies",
+      "continuation": " are caused by an overreaction of the",
+      "target": " immune"
+    },
+    {
+      "category": "relation",
+      "subject": "Antihistamines",
+      "continuation": " are used to treat",
+      "target": " allergies"
+    },
+    {
+      "category": "relation",
+      "subject": "Statins",
+      "continuation": " are used to lower",
+      "target": " cholesterol"
+    },
+    {
+      "category": "relation",
+      "subject": "Anticoagulants",
+      "continuation": " are used to prevent blood",
+      "target": " clots"
+    },
+    {
+      "category": "relation",
+      "subject": "Beta blockers",
+      "continuation": " are used to lower blood",
+      "target": " pressure"
+    },
+    {
+      "category": "relation",
+      "subject": "Bronchodilators",
+      "continuation": " are used to open the",
+      "target": " airways"
+    },
+    {
+      "category": "relation",
+      "subject": "Diuretics",
+      "continuation": " increase the production of",
+      "target": " urine"
+    },
+    {
+      "category": "relation",
+      "subject": "Opioids",
+      "continuation": " are used to relieve",
+      "target": " pain"
+    },
+    {
+      "category": "relation",
+      "subject": "Chemotherapy",
+      "continuation": " is a drug treatment for",
+      "target": " cancer"
+    },
+    {
+      "category": "relation",
+      "subject": "Antipyretics",
+      "continuation": " are used to reduce",
+      "target": " fever"
+    },
+    {
+      "category": "relation",
+      "subject": "Anesthesia",
+      "continuation": " is used to prevent",
+      "target": " pain"
+    },
+    {
+      "category": "relation",
+      "subject": "Dialysis",
+      "continuation": " is a treatment for failure of the",
+      "target": " kidneys"
+    },
+    {
+      "category": "relation",
+      "subject": "A pacemaker",
+      "continuation": " helps regulate the",
+      "target": " heartbeat"
+    },
+    {
+      "category": "relation",
+      "subject": "An X-ray",
+      "continuation": " is used to image the",
+      "target": " bones"
+    },
+    {
+      "category": "relation",
+      "subject": "An electrocardiogram",
+      "continuation": " records the electrical activity of the",
+      "target": " heart"
+    },
+    {
+      "category": "relation",
+      "subject": "Penicillin",
+      "continuation": " was discovered by Alexander",
+      "target": " Fleming"
+    },
+    {
+      "category": "relation",
+      "subject": "Louis Pasteur",
+      "continuation": " developed the first rabies",
+      "target": " vaccine"
+    },
+    {
+      "category": "drug",
+      "subject": "Prozac",
+      "continuation": " is used to treat",
+      "target": " depression"
+    },
+    {
+      "category": "drug",
+      "subject": "Zoloft",
+      "continuation": " is used to treat",
+      "target": " depression"
+    },
+    {
+      "category": "drug",
+      "subject": "Xanax",
+      "continuation": " is used to treat",
+      "target": " anxiety"
+    },
+    {
+      "category": "drug",
+      "subject": "Valium",
+      "continuation": " is used to treat",
+      "target": " anxiety"
+    },
+    {
+      "category": "drug",
+      "subject": "Ritalin",
+      "continuation": " is used to treat",
+      "target": " ADHD"
+    },
+    {
+      "category": "drug",
+      "subject": "Adderall",
+      "continuation": " is used to treat",
+      "target": " ADHD"
+    },
+    {
+      "category": "drug",
+      "subject": "Ambien",
+      "continuation": " is used to treat",
+      "target": " insomnia"
+    },
+    {
+      "category": "drug",
+      "subject": "Prilosec",
+      "continuation": " is used to treat",
+      "target": " heartburn"
+    },
+    {
+      "category": "drug",
+      "subject": "Zantac",
+      "continuation": " is used to treat",
+      "target": " heartburn"
+    },
+    {
+      "category": "drug",
+      "subject": "Nexium",
+      "continuation": " is used to treat",
+      "target": " heartburn"
+    },
+    {
+      "category": "drug",
+      "subject": "Imitrex",
+      "continuation": " is used to treat",
+      "target": " migraines"
+    },
+    {
+      "category": "drug",
+      "subject": "Singulair",
+      "continuation": " is used to treat",
+      "target": " asthma"
+    },
+    {
+      "category": "drug",
+      "subject": "Ventolin",
+      "continuation": " is used to treat",
+      "target": " asthma"
+    },
+    {
+      "category": "drug",
+      "subject": "Glucophage",
+      "continuation": " is used to treat",
+      "target": " diabetes"
+    },
+    {
+      "category": "drug",
+      "subject": "Lantus",
+      "continuation": " is used to treat",
+      "target": " diabetes"
+    },
+    {
+      "category": "drug",
+      "subject": "Zovirax",
+      "continuation": " is used to treat",
+      "target": " herpes"
+    },
+    {
+      "category": "drug",
+      "subject": "Valtrex",
+      "continuation": " is used to treat",
+      "target": " herpes"
+    },
+    {
+      "category": "drug",
+      "subject": "Lamictal",
+      "continuation": " is used to treat",
+      "target": " epilepsy"
+    },
+    {
+      "category": "drug",
+      "subject": "Dilantin",
+      "continuation": " is used to treat",
+      "target": " seizures"
+    },
+    {
+      "category": "drug",
+      "subject": "Keppra",
+      "continuation": " is used to treat",
+      "target": " seizures"
+    },
+    {
+      "category": "drug",
+      "subject": "Topamax",
+      "continuation": " is used to treat",
+      "target": " seizures"
+    },
+    {
+      "category": "drug",
+      "subject": "Aricept",
+      "continuation": " is used to treat",
+      "target": " dementia"
+    },
+    {
+      "category": "drug",
+      "subject": "Namenda",
+      "continuation": " is used to treat",
+      "target": " dementia"
+    },
+    {
+      "category": "drug",
+      "subject": "Zyprexa",
+      "continuation": " is used to treat",
+      "target": " schizophrenia"
+    },
+    {
+      "category": "drug",
+      "subject": "Seroquel",
+      "continuation": " is used to treat",
+      "target": " schizophrenia"
+    },
+    {
+      "category": "drug",
+      "subject": "Abilify",
+      "continuation": " is used to treat",
+      "target": " schizophrenia"
+    },
+    {
+      "category": "drug",
+      "subject": "Risperdal",
+      "continuation": " is used to treat",
+      "target": " schizophrenia"
+    },
+    {
+      "category": "drug",
+      "subject": "Lithium",
+      "continuation": " is used to treat",
+      "target": " bipolar"
+    },
+    {
+      "category": "drug",
+      "subject": "Methadone",
+      "continuation": " is used to treat",
+      "target": " addiction"
+    },
+    {
+      "category": "drug",
+      "subject": "Buprenorphine",
+      "continuation": " is used to treat",
+      "target": " addiction"
+    },
+    {
+      "category": "drug",
+      "subject": "Accutane",
+      "continuation": " is used to treat",
+      "target": " acne"
+    },
+    {
+      "category": "drug",
+      "subject": "Imodium",
+      "continuation": " is used to treat",
+      "target": " diarrhea"
+    },
+    {
+      "category": "drug",
+      "subject": "Lomotil",
+      "continuation": " is used to treat",
+      "target": " diarrhea"
+    },
+    {
+      "category": "drug",
+      "subject": "Colchicine",
+      "continuation": " is used to treat",
+      "target": " gout"
+    },
+    {
+      "category": "drug",
+      "subject": "Fosamax",
+      "continuation": " is used to treat",
+      "target": " osteoporosis"
+    },
+    {
+      "category": "drug",
+      "subject": "Humira",
+      "continuation": " is used to treat",
+      "target": " arthritis"
+    },
+    {
+      "category": "drug",
+      "subject": "Enbrel",
+      "continuation": " is used to treat",
+      "target": " arthritis"
+    },
+    {
+      "category": "drug",
+      "subject": "Gleevec",
+      "continuation": " is used to treat",
+      "target": " leukemia"
+    },
+    {
+      "category": "drug",
+      "subject": "Taxol",
+      "continuation": " is used to treat",
+      "target": " cancer"
+    },
+    {
+      "category": "drug",
+      "subject": "Cisplatin",
+      "continuation": " is used to treat",
+      "target": " cancer"
+    },
+    {
+      "category": "drug",
+      "subject": "Herceptin",
+      "continuation": " is used to treat breast",
+      "target": " cancer"
+    },
+    {
+      "category": "drug",
+      "subject": "Lanoxin",
+      "continuation": " is used to treat heart",
+      "target": " failure"
+    },
+    {
+      "category": "drug",
+      "subject": "Synthroid",
+      "continuation": " is used to treat an underactive",
+      "target": " thyroid"
+    },
+    {
+      "category": "drug",
+      "subject": "Norvasc",
+      "continuation": " is used to treat high blood",
+      "target": " pressure"
+    },
+    {
+      "category": "drug",
+      "subject": "Lopressor",
+      "continuation": " is used to treat high blood",
+      "target": " pressure"
+    },
+    {
+      "category": "drug",
+      "subject": "Cozaar",
+      "continuation": " is used to treat high blood",
+      "target": " pressure"
+    },
+    {
+      "category": "drug",
+      "subject": "Zestril",
+      "continuation": " is used to treat high blood",
+      "target": " pressure"
+    },
+    {
+      "category": "drug",
+      "subject": "Plavix",
+      "continuation": " is used to prevent blood",
+      "target": " clots"
+    },
+    {
+      "category": "drug",
+      "subject": "Eliquis",
+      "continuation": " is used to prevent blood",
+      "target": " clots"
+    },
+    {
+      "category": "drug",
+      "subject": "Xarelto",
+      "continuation": " is used to prevent blood",
+      "target": " clots"
+    },
+    {
+      "category": "drug",
+      "subject": "Coumadin",
+      "continuation": " is used to prevent blood",
+      "target": " clots"
+    },
+    {
+      "category": "drug",
+      "subject": "Tylenol",
+      "continuation": " is used to relieve",
+      "target": " pain"
+    },
+    {
+      "category": "drug",
+      "subject": "Advil",
+      "continuation": " is used to relieve",
+      "target": " pain"
+    },
+    {
+      "category": "drug",
+      "subject": "Motrin",
+      "continuation": " is used to relieve",
+      "target": " pain"
+    },
+    {
+      "category": "drug",
+      "subject": "Benadryl",
+      "continuation": " is used to relieve",
+      "target": " allergies"
+    },
+    {
+      "category": "drug",
+      "subject": "Claritin",
+      "continuation": " is used to relieve",
+      "target": " allergies"
+    },
+    {
+      "category": "drug",
+      "subject": "Zyrtec",
+      "continuation": " is used to relieve",
+      "target": " allergies"
+    },
+    {
+      "category": "drug",
+      "subject": "Mucinex",
+      "continuation": " is used to relieve",
+      "target": " congestion"
+    },
+    {
+      "category": "drug",
+      "subject": "Sudafed",
+      "continuation": " is used to relieve nasal",
+      "target": " congestion"
+    },
+    {
+      "category": "drug",
+      "subject": "Robitussin",
+      "continuation": " is used to suppress",
+      "target": " cough"
+    },
+    {
+      "category": "drug",
+      "subject": "Lipitor",
+      "continuation": " is used to lower",
+      "target": " cholesterol"
+    },
+    {
+      "category": "drug",
+      "subject": "Zocor",
+      "continuation": " is used to lower",
+      "target": " cholesterol"
+    },
+    {
+      "category": "drug",
+      "subject": "Zofran",
+      "continuation": " is used to prevent",
+      "target": " nausea"
+    },
+    {
+      "category": "drug",
+      "subject": "Chantix",
+      "continuation": " is used to help people quit",
+      "target": " smoking"
+    },
+    {
+      "category": "drug",
+      "subject": "Nicotine",
+      "continuation": " is used to help people quit",
+      "target": " smoking"
+    }
+  ],
+  "paraphrase": [
+    {
+      "fact_id": "hepatitis_liver",
+      "category": "disease",
+      "subject": "Hepatitis",
+      "target": " liver",
+      "phrasings": [
+        " is an inflammation of the",
+        " is a disease that damages the",
+        " is a condition that affects the"
+      ]
+    },
+    {
+      "fact_id": "pneumonia_lungs",
+      "category": "disease",
+      "subject": "Pneumonia",
+      "target": " lungs",
+      "phrasings": [
+        " is an infection of the",
+        " is a serious infection that inflames the",
+        " is a disease that affects the"
+      ]
+    },
+    {
+      "fact_id": "nephritis_kidneys",
+      "category": "disease",
+      "subject": "Nephritis",
+      "target": " kidneys",
+      "phrasings": [
+        " is an inflammation of the",
+        " is a disease that damages the",
+        " is a condition that affects the"
+      ]
+    },
+    {
+      "fact_id": "gastritis_stomach",
+      "category": "disease",
+      "subject": "Gastritis",
+      "target": " stomach",
+      "phrasings": [
+        " is an inflammation of the",
+        " is a condition that irritates the lining of the",
+        " is a disease that affects the"
+      ]
+    },
+    {
+      "fact_id": "arthritis_joints",
+      "category": "disease",
+      "subject": "Arthritis",
+      "target": " joints",
+      "phrasings": [
+        " is an inflammation of the",
+        " is a condition that causes pain in the",
+        " is a disease that affects the"
+      ]
+    },
+    {
+      "fact_id": "tb_lungs",
+      "category": "disease",
+      "subject": "Tuberculosis",
+      "target": " lungs",
+      "phrasings": [
+        " mainly affects the",
+        " usually attacks the",
+        " primarily infects the"
+      ]
+    },
+    {
+      "fact_id": "glaucoma_eye",
+      "category": "disease",
+      "subject": "Glaucoma",
+      "target": " eye",
+      "phrasings": [
+        " is a disease of the",
+        " is a condition that affects the",
+        " is a disorder that damages the"
+      ]
+    },
+    {
+      "fact_id": "malaria_mosq",
+      "category": "disease",
+      "subject": "Malaria",
+      "target": " mosquitoes",
+      "phrasings": [
+        " is transmitted by",
+        " is spread by",
+        " is carried by"
+      ]
+    },
+    {
+      "fact_id": "cholera_water",
+      "category": "disease",
+      "subject": "Cholera",
+      "target": " water",
+      "phrasings": [
+        " is transmitted through contaminated",
+        " is spread through contaminated",
+        " is caused by drinking contaminated"
+      ]
+    },
+    {
+      "fact_id": "scurvy_c",
+      "category": "disease",
+      "subject": "Scurvy",
+      "target": " C",
+      "phrasings": [
+        " is caused by a deficiency of vitamin",
+        " results from a lack of vitamin",
+        " is caused by too little vitamin"
+      ]
+    },
+    {
+      "fact_id": "rickets_d",
+      "category": "disease",
+      "subject": "Rickets",
+      "target": " D",
+      "phrasings": [
+        " is caused by a deficiency of vitamin",
+        " results from a lack of vitamin",
+        " is caused by too little vitamin"
+      ]
+    },
+    {
+      "fact_id": "flu_name",
+      "category": "disease",
+      "subject": "Influenza",
+      "target": " flu",
+      "phrasings": [
+        " is commonly known as the",
+        " is often called the",
+        " is usually referred to as the"
+      ]
+    },
+    {
+      "fact_id": "migraine_head",
+      "category": "disease",
+      "subject": "Migraine",
+      "target": " headache",
+      "phrasings": [
+        " is a severe type of",
+        " is a painful kind of",
+        " is an intense form of"
+      ]
+    },
+    {
+      "fact_id": "insulin_diab",
+      "category": "drug",
+      "subject": "Insulin",
+      "target": " diabetes",
+      "phrasings": [
+        " is used to treat",
+        " is a medication for people with",
+        " is a drug used in the management of"
+      ]
+    },
+    {
+      "fact_id": "aspirin_pain",
+      "category": "drug",
+      "subject": "Aspirin",
+      "target": " pain",
+      "phrasings": [
+        " is commonly used to relieve",
+        " is a medicine that helps reduce",
+        " is a drug often taken for"
+      ]
+    },
+    {
+      "fact_id": "metformin_diab",
+      "category": "drug",
+      "subject": "Metformin",
+      "target": " diabetes",
+      "phrasings": [
+        " is commonly used to treat type 2",
+        " is a medication for patients with type 2",
+        " is prescribed for people with type 2"
+      ]
+    },
+    {
+      "fact_id": "warfarin_clot",
+      "category": "drug",
+      "subject": "Warfarin",
+      "target": " clotting",
+      "phrasings": [
+        " is used to prevent blood",
+        " is a medication that stops abnormal blood",
+        " is a blood thinner that prevents blood"
+      ]
+    },
+    {
+      "fact_id": "omeprazole_acid",
+      "category": "drug",
+      "subject": "Omeprazole",
+      "target": " acid",
+      "phrasings": [
+        " is used to reduce stomach",
+        " is a medication that lowers stomach",
+        " is a drug that decreases the production of stomach"
+      ]
+    },
+    {
+      "fact_id": "penicillin_inf",
+      "category": "drug",
+      "subject": "Penicillin",
+      "target": " infections",
+      "phrasings": [
+        " is an antibiotic used to treat bacterial",
+        " is a drug that fights bacterial",
+        " is a medicine for treating bacterial"
+      ]
+    },
+    {
+      "fact_id": "heart_blood",
+      "category": "organ",
+      "subject": "The heart",
+      "target": " blood",
+      "phrasings": [
+        " pumps",
+        " is the organ that pumps",
+        " is responsible for pumping"
+      ]
+    },
+    {
+      "fact_id": "kidney_blood",
+      "category": "organ",
+      "subject": "The kidneys",
+      "target": " blood",
+      "phrasings": [
+        " filter",
+        " are organs that filter",
+        " are responsible for filtering"
+      ]
+    },
+    {
+      "fact_id": "pancreas_ins",
+      "category": "organ",
+      "subject": "The pancreas",
+      "target": " insulin",
+      "phrasings": [
+        " produces",
+        " is the organ that produces",
+        " is responsible for producing"
+      ]
+    },
+    {
+      "fact_id": "liver_bile",
+      "category": "organ",
+      "subject": "The liver",
+      "target": " bile",
+      "phrasings": [
+        " produces",
+        " is the organ that produces",
+        " is responsible for producing"
+      ]
+    },
+    {
+      "fact_id": "lungs_breath",
+      "category": "organ",
+      "subject": "The lungs",
+      "target": " breathing",
+      "phrasings": [
+        " are responsible for",
+        " are the organs responsible for",
+        " are essential for"
+      ]
+    },
+    {
+      "fact_id": "hb_oxygen",
+      "category": "organ",
+      "subject": "Hemoglobin",
+      "target": " oxygen",
+      "phrasings": [
+        " carries",
+        " is a protein that carries",
+        " is responsible for carrying"
+      ]
+    }
+  ]
+}

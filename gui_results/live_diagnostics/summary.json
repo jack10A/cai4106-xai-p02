@@ -1,0 +1,2255 @@
+{
+  "generated_at": "2026-12-04T15:12:30",
+  "model": "gpt2-medium",
+  "noise_mult": 3.0,
+  "window": 2,
+  "seed": 0,
+  "facts": [
+    {
+      "category": "dis_organ",
+      "paraphrases_requested": [
+        " refers to an inflammation of the",
+        " involves inflammation of the"
+      ],
+      "trace": {
+        "subject": "Hepatitis",
+        "continuation": " is an inflammation of the",
+        "target": " liver",
+        "swap_subject": "Glaucoma",
+        "p_clean": 0.6908504962921143,
+        "p_corrupt": 0.01277210470288992,
+        "gap": 0.6780783915892243,
+        "n_layers": 24,
+        "n_heads": 16,
+        "device": "cpu",
+        "seeds": [
+          0
+        ],
+        "peaks": {
+          "hook_resid_pre": {
+            "layer": 8,
+            "token": 2,
+            "restored_p": 0.5495595932006836,
+            "recovery_pct": 79.16304296907549
+          },
+          "hook_mlp_out": {
+            "layer": 5,
+            "token": 2,
+            "restored_p": 0.16501599550247192,
+            "recovery_pct": 22.452255179930642
+          },
+          "hook_attn_out": {
+            "layer": 21,
+            "token": 9,
+            "restored_p": 0.5738259553909302,
+            "recovery_pct": 82.74173866137932
+          }
+        },
+        "lens": {
+          "crossing": 16,
+          "crossing_value": 0.021372944116592407,
+          "final_value": 0.6908509135246277
+        },
+        "ablation": {
+          "hook_resid_pre": {
+            "peak_layer": 0,
+            "lost_pct": 100.0,
+            "curve": [
+              100.0,
+              99.23624926144736,
+              99.39816912903397,
+              99.33779920836268,
+              99.12976964411888,
+              99.07397750999807,
+              99.18301728158099,
+              99.246677220225,
+              99.06503976976445,
+              99.2524334468776,
+              99.33239459087807,
+              99.44054984564777,
+              99.49498114241058,
+              99.26511335249839,
+              99.28797399170058,
+              98.54675302262916,
+              97.02658616770714,
+              93.86777939687543,
+              91.54465422218078,
+              91.48083715818981,
+              72.06263740424454,
+              32.698189050302936,
+              8.765106724802916,
+              1.3614306984737137
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layer": 0,
+            "lost_pct": 99.93877989934828,
+            "curve": [
+              99.93877989934828,
+              90.35179924296595,
+              0.0,
+              0.0,
+              55.44785600397013,
+              40.84407686935119,
+              6.7047033710442445,
+              20.163010158171534,
+              9.280442701873682,
+              15.01235777805745,
+              27.991904731814575,
+              9.136696083768433,
+              13.783685911189163,
+              14.68314611406444,
+              34.40722936248496,
+              2.2190669908160743,
+              6.566266051375711,
+              0.0,
+              9.580277419880773,
+              4.821352813829075,
+              1.0536144523531525,
+              0.5995287923469859,
+              0.3353560342037103,
+              0.0
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layer": 2,
+            "lost_pct": 18.768958919137155,
+            "curve": [
+              10.651771198426433,
+              0.1967956513263785,
+              18.768958919137155,
+              7.282529087496786,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              8.419017820746182,
+              0.0,
+              8.224428516948967,
+              0.0,
+              2.725041373788992,
+              7.135037831752402,
+              2.219365858608869,
+              0.0,
+              3.2365008597826193,
+              2.835024721537591,
+              2.025383080626445,
+              0.6799242286088697,
+              1.8994806277969056,
+              0.5891563218911556,
+              1.5069705233357311,
+              0.0
+            ]
+          }
+        },
+        "knockout": {
+          "peak_layer": 20,
+          "lost_pct": 34.02752662196797,
+          "target_p": 0.4601171910762787,
+          "curve": [
+            0.0,
+            0.0,
+            2.1271475640731787,
+            0.11907244474125081,
+            0.1295503979474793,
+            0.27600440664628184,
+            0.2411950990148517,
+            0.0,
+            0.4658118257587747,
+            0.14784286491237986,
+            0.32771732502903533,
+            0.3782875136158075,
+            0.6362807406315842,
+            2.7100804036908364,
+            2.5759415061010325,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            18.62814823758466,
+            34.02752662196797,
+            13.623062053020194,
+            4.910837347083611,
+            1.1018640204311627
+          ]
+        },
+        "top_heads_all": [
+          {
+            "layer": 20,
+            "head": 5,
+            "attr": 0.01871466636657715,
+            "pct_gap": 2.75995616417082
+          },
+          {
+            "layer": 19,
+            "head": 15,
+            "attr": 0.01569075509905815,
+            "pct_gap": 2.314003114342495
+          },
+          {
+            "layer": 16,
+            "head": 2,
+            "attr": 0.01302430685609579,
+            "pct_gap": 1.9207671292356763
+          },
+          {
+            "layer": 21,
+            "head": 12,
+            "attr": 0.009440344758331776,
+            "pct_gap": 1.3922202617615158
+          },
+          {
+            "layer": 2,
+            "head": 8,
+            "attr": 0.007056692615151405,
+            "pct_gap": 1.0406897937880766
+          }
+        ],
+        "top_heads_subject": [
+          {
+            "layer": 2,
+            "head": 8,
+            "attr": 0.006932903081178665,
+            "pct_gap": 1.022433861213288
+          },
+          {
+            "layer": 3,
+            "head": 3,
+            "attr": 0.004565355367958546,
+            "pct_gap": 0.6732784032917849
+          },
+          {
+            "layer": 6,
+            "head": 7,
+            "attr": 0.004044760018587112,
+            "pct_gap": 0.5965033053342603
+          },
+          {
+            "layer": 8,
+            "head": 1,
+            "attr": 0.0036342465318739414,
+            "pct_gap": 0.5359625932565546
+          },
+          {
+            "layer": 13,
+            "head": 3,
+            "attr": 0.0028677689842879772,
+            "pct_gap": 0.4229258769869862
+          }
+        ],
+        "restoration_passed": true,
+        "restoration_abs_diff": 0.0
+      },
+      "paraphrase": {
+        "variants": [
+          {
+            "continuation": "is an inflammation of the",
+            "prompt": "Hepatitis is an inflammation of the",
+            "p_clean": 0.6908504962921143,
+            "p_corrupt": 0.01277210470288992,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 8,
+                "token_pos": 2,
+                "restored_p": 0.5495595932006836,
+                "recovery_pct": 79.16304296907549
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 5,
+                "token_pos": 2,
+                "restored_p": 0.16501599550247192,
+                "recovery_pct": 22.452255179930642
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 21,
+                "token_pos": 9,
+                "restored_p": 0.5738259553909302,
+                "recovery_pct": 82.74173866137932
+              }
+            }
+          },
+          {
+            "continuation": "refers to an inflammation of the",
+            "prompt": "Hepatitis refers to an inflammation of the",
+            "p_clean": 0.6516152620315552,
+            "p_corrupt": 0.01294769812375307,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 8,
+                "token_pos": 2,
+                "restored_p": 0.6526380777359009,
+                "recovery_pct": 100.16014837172682
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 5,
+                "token_pos": 2,
+                "restored_p": 0.24032463133335114,
+                "recovery_pct": 35.60176624883711
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 21,
+                "token_pos": 10,
+                "restored_p": 0.5964318513870239,
+                "recovery_pct": 91.35960337379878
+              }
+            }
+          },
+          {
+            "continuation": "involves inflammation of the",
+            "prompt": "Hepatitis involves inflammation of the",
+            "p_clean": 0.5689685344696045,
+            "p_corrupt": 0.012814522720873356,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 13,
+                "token_pos": 2,
+                "restored_p": 0.5718812346458435,
+                "recovery_pct": 100.52372186745188
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 5,
+                "token_pos": 2,
+                "restored_p": 0.1693335771560669,
+                "recovery_pct": 28.14311344137322
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 21,
+                "token_pos": 8,
+                "restored_p": 0.6024616360664368,
+                "recovery_pct": 106.02227096978388
+              }
+            }
+          }
+        ],
+        "comparison": {
+          "hook_resid_pre": {
+            "peak_layers": [
+              8,
+              8,
+              13
+            ],
+            "peak_tokens": [
+              2,
+              2,
+              2
+            ],
+            "jaccards": [
+              0.25,
+              0.1111111111111111
+            ],
+            "mean_jaccard": 0.18055555555555555,
+            "top5_layers": [
+              [
+                8,
+                11,
+                23,
+                22,
+                21
+              ],
+              [
+                8,
+                12,
+                11,
+                9,
+                13
+              ],
+              [
+                13,
+                10,
+                12,
+                11,
+                9
+              ]
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layers": [
+              5,
+              5,
+              5
+            ],
+            "peak_tokens": [
+              2,
+              2,
+              2
+            ],
+            "jaccards": [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            "mean_jaccard": 0.6666666666666666,
+            "top5_layers": [
+              [
+                5,
+                8,
+                3,
+                4,
+                7
+              ],
+              [
+                5,
+                8,
+                3,
+                4,
+                6
+              ],
+              [
+                5,
+                3,
+                8,
+                4,
+                6
+              ]
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layers": [
+              21,
+              21,
+              21
+            ],
+            "peak_tokens": [
+              9,
+              10,
+              8
+            ],
+            "jaccards": [
+              1.0,
+              1.0
+            ],
+            "mean_jaccard": 1.0,
+            "top5_layers": [
+              [
+                21,
+                20,
+                19,
+                22,
+                18
+              ],
+              [
+                21,
+                20,
+                19,
+                22,
+                18
+              ],
+              [
+                21,
+                20,
+                19,
+                22,
+                18
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "dis_organ",
+      "paraphrases_requested": [
+        " refers to an inflammation of the",
+        " involves inflammation of the"
+      ],
+      "trace": {
+        "subject": "Arthritis",
+        "continuation": " is an inflammation of the",
+        "target": " joints",
+        "swap_subject": "Colitis",
+        "p_clean": 0.8494473695755005,
+        "p_corrupt": 0.007178108207881451,
+        "gap": 0.842269261367619,
+        "n_layers": 24,
+        "n_heads": 16,
+        "device": "cpu",
+        "seeds": [
+          0
+        ],
+        "peaks": {
+          "hook_resid_pre": {
+            "layer": 21,
+            "token": 7,
+            "restored_p": 0.8043120503425598,
+            "recovery_pct": 94.64122445123392
+          },
+          "hook_mlp_out": {
+            "layer": 2,
+            "token": 2,
+            "restored_p": 0.7304062247276306,
+            "recovery_pct": 85.86661649570601
+          },
+          "hook_attn_out": {
+            "layer": 17,
+            "token": 7,
+            "restored_p": 0.3489394187927246,
+            "recovery_pct": 40.576253492845574
+          }
+        },
+        "lens": {
+          "crossing": 16,
+          "crossing_value": 0.02228286676108837,
+          "final_value": 0.8494473695755005
+        },
+        "ablation": {
+          "hook_resid_pre": {
+            "peak_layer": 0,
+            "lost_pct": 100.0,
+            "curve": [
+              100.0,
+              99.89940641449559,
+              99.9770201617289,
+              99.81978952639797,
+              99.89454805706045,
+              99.96294156229173,
+              99.90726251712675,
+              99.83918635646826,
+              99.70470623096107,
+              99.21200522966606,
+              99.09809666201355,
+              99.12702190109782,
+              99.03415305747458,
+              98.99723327833576,
+              97.90813302093314,
+              96.41277664500693,
+              88.38048740307187,
+              72.69487981770153,
+              53.53995255884399,
+              50.48602476809374,
+              15.994576915181714,
+              2.966414109149436,
+              2.7670500661252655,
+              0.0
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layer": 0,
+            "lost_pct": 99.41788047565635,
+            "curve": [
+              99.41788047565635,
+              0.0,
+              2.7062119049056577,
+              2.4829923958501623,
+              1.6975736452068415,
+              1.3659748830306881,
+              1.2841402318333466,
+              2.523916798122233,
+              0.0,
+              0.28304570597890655,
+              1.1842529867926619,
+              3.9689805830710716,
+              0.0,
+              0.0,
+              0.0,
+              0.7110924499233554,
+              1.2016828333768068,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.29745381302126106,
+              0.0
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layer": 13,
+            "lost_pct": 1.9503524190540436,
+            "curve": [
+              1.5991441948865524,
+              0.0,
+              0.0,
+              1.6473788007808001,
+              0.44655932155879036,
+              0.0,
+              0.0,
+              0.7498018534212332,
+              0.223339812503295,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.9503524190540436,
+              0.0,
+              0.0,
+              0.17596148409044454,
+              0.8796941936778232,
+              0.4029104000277282,
+              0.9209228929060931,
+              0.0,
+              0.15040053976972523,
+              0.2314850635866693,
+              0.0
+            ]
+          }
+        },
+        "knockout": {
+          "peak_layer": 19,
+          "lost_pct": 6.159748827542557,
+          "target_p": 0.7975656986236572,
+          "curve": [
+            0.0,
+            0.0,
+            0.359247325149866,
+            0.08235832502894003,
+            0.19328518057358987,
+            0.30758760933002904,
+            0.0,
+            0.06999537659917905,
+            0.8619600501374792,
+            0.06369713727319894,
+            0.0,
+            0.3162282275514018,
+            0.0,
+            0.4240979601872613,
+            2.2373681388103375,
+            2.586134910654837,
+            2.3108310853755056,
+            3.5432549880018156,
+            0.0,
+            6.159748827542557,
+            5.4753142063169165,
+            0.0,
+            2.239944047927929,
+            0.0
+          ]
+        },
+        "top_heads_all": [
+          {
+            "layer": 19,
+            "head": 15,
+            "attr": 0.009679881855845451,
+            "pct_gap": 1.1492621540204286
+          },
+          {
+            "layer": 16,
+            "head": 2,
+            "attr": 0.0062323990277945995,
+            "pct_gap": 0.7399532802223908
+          },
+          {
+            "layer": 17,
+            "head": 15,
+            "attr": 0.005346321500837803,
+            "pct_gap": 0.6347520616099432
+          },
+          {
+            "layer": 15,
+            "head": 3,
+            "attr": 0.0042017786763608456,
+            "pct_gap": 0.4988640651017331
+          },
+          {
+            "layer": 23,
+            "head": 13,
+            "attr": 0.004189228173345327,
+            "pct_gap": 0.4973739830589503
+          }
+        ],
+        "top_heads_subject": [
+          {
+            "layer": 1,
+            "head": 6,
+            "attr": 0.0008040136890485883,
+            "pct_gap": 0.09545803532507954
+          },
+          {
+            "layer": 2,
+            "head": 14,
+            "attr": 0.0006475665722973645,
+            "pct_gap": 0.07688355755092977
+          },
+          {
+            "layer": 3,
+            "head": 5,
+            "attr": 0.0005901938420720398,
+            "pct_gap": 0.07007187239787471
+          },
+          {
+            "layer": 0,
+            "head": 11,
+            "attr": 0.0005823189276270568,
+            "pct_gap": 0.06913690838978587
+          },
+          {
+            "layer": 0,
+            "head": 7,
+            "attr": 0.0004783655167557299,
+            "pct_gap": 0.05679484443953147
+          }
+        ],
+        "restoration_passed": true,
+        "restoration_abs_diff": 0.0
+      },
+      "paraphrase": {
+        "variants": [
+          {
+            "continuation": "is an inflammation of the",
+            "prompt": "Arthritis is an inflammation of the",
+            "p_clean": 0.8494473695755005,
+            "p_corrupt": 0.007178108207881451,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 21,
+                "token_pos": 7,
+                "restored_p": 0.8043120503425598,
+                "recovery_pct": 94.64122445123392
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.7304062247276306,
+                "recovery_pct": 85.86661649570601
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 17,
+                "token_pos": 7,
+                "restored_p": 0.3489394187927246,
+                "recovery_pct": 40.576253492845574
+              }
+            }
+          },
+          {
+            "continuation": "refers to an inflammation of the",
+            "prompt": "Arthritis refers to an inflammation of the",
+            "p_clean": 0.8516422510147095,
+            "p_corrupt": 0.0058265975676476955,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 4,
+                "token_pos": 2,
+                "restored_p": 0.8323032259941101,
+                "recovery_pct": 97.71356501363098
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.7759149074554443,
+                "recovery_pct": 91.04682642717195
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 17,
+                "token_pos": 8,
+                "restored_p": 0.3130545914173126,
+                "recovery_pct": 36.32328068150299
+              }
+            }
+          },
+          {
+            "continuation": "involves inflammation of the",
+            "prompt": "Arthritis involves inflammation of the",
+            "p_clean": 0.8481508493423462,
+            "p_corrupt": 0.009667566977441311,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 7,
+                "token_pos": 2,
+                "restored_p": 0.8152487277984619,
+                "recovery_pct": 96.07599552240501
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.77681964635849,
+                "recovery_pct": 91.49282943570805
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 21,
+                "token_pos": 6,
+                "restored_p": 0.3944636881351471,
+                "recovery_pct": 45.89192524774083
+              }
+            }
+          }
+        ],
+        "comparison": {
+          "hook_resid_pre": {
+            "peak_layers": [
+              21,
+              4,
+              7
+            ],
+            "peak_tokens": [
+              7,
+              2,
+              2
+            ],
+            "jaccards": [
+              0.6666666666666666,
+              0.25
+            ],
+            "mean_jaccard": 0.4583333333333333,
+            "top5_layers": [
+              [
+                23,
+                21,
+                22,
+                4,
+                6
+              ],
+              [
+                4,
+                21,
+                23,
+                22,
+                5
+              ],
+              [
+                7,
+                6,
+                4,
+                3,
+                8
+              ]
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layers": [
+              2,
+              2,
+              2
+            ],
+            "peak_tokens": [
+              2,
+              2,
+              2
+            ],
+            "jaccards": [
+              1.0,
+              1.0
+            ],
+            "mean_jaccard": 1.0,
+            "top5_layers": [
+              [
+                2,
+                1,
+                0,
+                5,
+                6
+              ],
+              [
+                2,
+                1,
+                0,
+                5,
+                6
+              ],
+              [
+                2,
+                1,
+                0,
+                5,
+                6
+              ]
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layers": [
+              17,
+              17,
+              21
+            ],
+            "peak_tokens": [
+              7,
+              8,
+              6
+            ],
+            "jaccards": [
+              1.0,
+              1.0
+            ],
+            "mean_jaccard": 1.0,
+            "top5_layers": [
+              [
+                17,
+                18,
+                21,
+                19,
+                20
+              ],
+              [
+                17,
+                21,
+                18,
+                19,
+                20
+              ],
+              [
+                21,
+                18,
+                17,
+                19,
+                20
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "drug",
+      "paraphrases_requested": [
+        " is often used to relieve",
+        " is typically taken to relieve"
+      ],
+      "trace": {
+        "subject": "Aspirin",
+        "continuation": " is commonly used to relieve",
+        "target": " pain",
+        "swap_subject": "Penicillin",
+        "p_clean": 0.28741517663002014,
+        "p_corrupt": 0.08986321836709976,
+        "gap": 0.19755195826292038,
+        "n_layers": 24,
+        "n_heads": 16,
+        "device": "cpu",
+        "seeds": [
+          0
+        ],
+        "peaks": {
+          "hook_resid_pre": {
+            "layer": 18,
+            "token": 8,
+            "restored_p": 0.26595339179039,
+            "recovery_pct": 89.13613156339012
+          },
+          "hook_mlp_out": {
+            "layer": 5,
+            "token": 3,
+            "restored_p": 0.19342081248760223,
+            "recovery_pct": 52.42043411317566
+          },
+          "hook_attn_out": {
+            "layer": 21,
+            "token": 8,
+            "restored_p": 0.22248394787311554,
+            "recovery_pct": 67.13207536495885
+          }
+        },
+        "lens": {
+          "crossing": 10,
+          "crossing_value": 0.09588626772165298,
+          "final_value": 0.2874155640602112
+        },
+        "ablation": {
+          "hook_resid_pre": {
+            "peak_layer": 0,
+            "lost_pct": 100.0,
+            "curve": [
+              100.0,
+              55.56978273598221,
+              59.08504910904121,
+              61.67235684740415,
+              59.25223765061065,
+              47.36162866455654,
+              51.47958842126006,
+              52.29678700432492,
+              49.69869290844136,
+              32.591115020851426,
+              27.258626493142085,
+              17.80663191272102,
+              3.4371067670250492,
+              0.0,
+              3.1662107922032736,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.2006799930982397,
+              0.0,
+              3.768557202109374,
+              6.190554582834794,
+              5.83668662708526
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layer": 6,
+            "lost_pct": 49.20835112988038,
+            "curve": [
+              27.958087835270444,
+              41.07917884139057,
+              0.0,
+              0.45403776545141,
+              25.227585543640906,
+              34.39483537133262,
+              49.20835112988038,
+              26.958660153366164,
+              43.00075711932597,
+              30.107642945165892,
+              0.0,
+              5.613145024651164,
+              0.0,
+              4.605080713823038,
+              0.0,
+              12.003722424780713,
+              2.196585137266771,
+              0.0,
+              14.51017019627588,
+              3.7695528658805073,
+              5.306797385251165,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layer": 11,
+            "lost_pct": 16.98090984434268,
+            "curve": [
+              0.0,
+              0.0,
+              0.0,
+              8.21970226258935,
+              0.0,
+              1.6367203815956834,
+              0.0,
+              8.142870208250244,
+              1.0277362132153622,
+              6.586753334672199,
+              3.387595123133248,
+              16.98090984434268,
+              0.0,
+              1.7238258757551157,
+              1.0404686408340948,
+              3.260889365349204,
+              1.0968443304208284,
+              0.0,
+              3.8945690124165684,
+              4.108440607618903,
+              0.5164628667385128,
+              0.0,
+              1.1475779253044742,
+              0.0
+            ]
+          }
+        },
+        "knockout": {
+          "peak_layer": 16,
+          "lost_pct": 13.7028679076635,
+          "target_p": 0.26034489274024963,
+          "curve": [
+            0.0,
+            1.9298075898619556,
+            0.0,
+            0.0,
+            3.1712947117619383,
+            0.0,
+            0.24395270974232486,
+            0.0,
+            0.0,
+            1.361253404915524,
+            0.0,
+            2.4806208567045607,
+            7.144732363504019,
+            0.0,
+            11.582873451700406,
+            0.0,
+            13.7028679076635,
+            0.0,
+            0.0,
+            0.21999643597627377,
+            0.0,
+            0.0,
+            3.1692581267755293,
+            7.295967656013253
+          ]
+        },
+        "top_heads_all": [
+          {
+            "layer": 0,
+            "head": 2,
+            "attr": 0.056101586669683456,
+            "pct_gap": 28.39839562360515
+          },
+          {
+            "layer": 22,
+            "head": 2,
+            "attr": 0.03839137405157089,
+            "pct_gap": 19.43355782911355
+          },
+          {
+            "layer": 23,
+            "head": 5,
+            "attr": 0.031475648283958435,
+            "pct_gap": 15.932845495800017
+          },
+          {
+            "layer": 14,
+            "head": 0,
+            "attr": 0.02780582383275032,
+            "pct_gap": 14.07519524344262
+          },
+          {
+            "layer": 1,
+            "head": 1,
+            "attr": 0.025654597207903862,
+            "pct_gap": 12.986253051341743
+          }
+        ],
+        "top_heads_subject": [
+          {
+            "layer": 0,
+            "head": 11,
+            "attr": 0.02738426998257637,
+            "pct_gap": 13.861806394311138
+          },
+          {
+            "layer": 1,
+            "head": 4,
+            "attr": 0.026059232652187347,
+            "pct_gap": 13.191077872032691
+          },
+          {
+            "layer": 1,
+            "head": 1,
+            "attr": 0.019258413463830948,
+            "pct_gap": 9.748530783076356
+          },
+          {
+            "layer": 1,
+            "head": 8,
+            "attr": 0.017731918022036552,
+            "pct_gap": 8.975824981920594
+          },
+          {
+            "layer": 5,
+            "head": 11,
+            "attr": 0.017419863492250443,
+            "pct_gap": 8.817864244639114
+          }
+        ],
+        "restoration_passed": true,
+        "restoration_abs_diff": 0.0
+      },
+      "paraphrase": {
+        "variants": [
+          {
+            "continuation": "is commonly used to relieve",
+            "prompt": "Aspirin is commonly used to relieve",
+            "p_clean": 0.28741517663002014,
+            "p_corrupt": 0.08986321836709976,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 18,
+                "token_pos": 8,
+                "restored_p": 0.26595339179039,
+                "recovery_pct": 89.13613156339012
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 5,
+                "token_pos": 3,
+                "restored_p": 0.19342081248760223,
+                "recovery_pct": 52.42043411317566
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 21,
+                "token_pos": 8,
+                "restored_p": 0.22248394787311554,
+                "recovery_pct": 67.13207536495885
+              }
+            }
+          },
+          {
+            "continuation": "is often used to relieve",
+            "prompt": "Aspirin is often used to relieve",
+            "p_clean": 0.2591114938259125,
+            "p_corrupt": 0.05868298560380936,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 18,
+                "token_pos": 8,
+                "restored_p": 0.2408570498228073,
+                "recovery_pct": 90.89229163803552
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 5,
+                "token_pos": 3,
+                "restored_p": 0.19995683431625366,
+                "recovery_pct": 70.48590540617751
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 21,
+                "token_pos": 8,
+                "restored_p": 0.19599902629852295,
+                "recovery_pct": 68.51123221580237
+              }
+            }
+          },
+          {
+            "continuation": "is typically taken to relieve",
+            "prompt": "Aspirin is typically taken to relieve",
+            "p_clean": 0.24035219848155975,
+            "p_corrupt": 0.05919048190116882,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 18,
+                "token_pos": 8,
+                "restored_p": 0.2044200599193573,
+                "recovery_pct": 80.16571092366665
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 5,
+                "token_pos": 3,
+                "restored_p": 0.12127197533845901,
+                "recovery_pct": 34.26855000556444
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 21,
+                "token_pos": 8,
+                "restored_p": 0.14321725070476532,
+                "recovery_pct": 46.38218846105348
+              }
+            }
+          }
+        ],
+        "comparison": {
+          "hook_resid_pre": {
+            "peak_layers": [
+              18,
+              18,
+              18
+            ],
+            "peak_tokens": [
+              8,
+              8,
+              8
+            ],
+            "jaccards": [
+              0.6666666666666666,
+              0.42857142857142855
+            ],
+            "mean_jaccard": 0.5476190476190476,
+            "top5_layers": [
+              [
+                18,
+                15,
+                16,
+                17,
+                21
+              ],
+              [
+                18,
+                16,
+                17,
+                21,
+                22
+              ],
+              [
+                18,
+                21,
+                23,
+                22,
+                15
+              ]
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layers": [
+              5,
+              5,
+              5
+            ],
+            "peak_tokens": [
+              3,
+              3,
+              3
+            ],
+            "jaccards": [
+              0.42857142857142855,
+              0.42857142857142855
+            ],
+            "mean_jaccard": 0.42857142857142855,
+            "top5_layers": [
+              [
+                5,
+                3,
+                2,
+                0,
+                1
+              ],
+              [
+                5,
+                2,
+                3,
+                8,
+                6
+              ],
+              [
+                5,
+                13,
+                3,
+                2,
+                18
+              ]
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layers": [
+              21,
+              21,
+              21
+            ],
+            "peak_tokens": [
+              8,
+              8,
+              8
+            ],
+            "jaccards": [
+              0.42857142857142855,
+              0.6666666666666666
+            ],
+            "mean_jaccard": 0.5476190476190476,
+            "top5_layers": [
+              [
+                21,
+                22,
+                23,
+                14,
+                15
+              ],
+              [
+                21,
+                22,
+                18,
+                17,
+                23
+              ],
+              [
+                21,
+                22,
+                23,
+                12,
+                14
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "dis_fact",
+      "paraphrases_requested": [
+        " is spread by",
+        " is carried by"
+      ],
+      "trace": {
+        "subject": "Malaria",
+        "continuation": " is transmitted by",
+        "target": " mosquitoes",
+        "swap_subject": "Rabies",
+        "p_clean": 0.3977741003036499,
+        "p_corrupt": 0.010731363669037819,
+        "gap": 0.3870427366346121,
+        "n_layers": 24,
+        "n_heads": 16,
+        "device": "cpu",
+        "seeds": [
+          0
+        ],
+        "peaks": {
+          "hook_resid_pre": {
+            "layer": 2,
+            "token": 2,
+            "restored_p": 0.27191948890686035,
+            "recovery_pct": 67.48301944867585
+          },
+          "hook_mlp_out": {
+            "layer": 6,
+            "token": 2,
+            "restored_p": 0.12660148739814758,
+            "recovery_pct": 29.937294453996437
+          },
+          "hook_attn_out": {
+            "layer": 19,
+            "token": 5,
+            "restored_p": 0.11736749857664108,
+            "recovery_pct": 27.551514293955908
+          }
+        },
+        "lens": {
+          "crossing": 15,
+          "crossing_value": 0.029735073447227478,
+          "final_value": 0.3977740705013275
+        },
+        "ablation": {
+          "hook_resid_pre": {
+            "peak_layer": 0,
+            "lost_pct": 100.0,
+            "curve": [
+              100.0,
+              97.47271053334698,
+              97.73869720972445,
+              96.98565469706972,
+              97.46177604047841,
+              97.3208336469683,
+              97.49479704431529,
+              97.62011660247515,
+              96.85677966013195,
+              95.3051798864602,
+              94.19701829021925,
+              92.1498228899462,
+              88.70932737170466,
+              87.03655064427484,
+              83.59356224838449,
+              81.11231738690674,
+              68.11831487996696,
+              58.504388814569644,
+              52.06924172682367,
+              53.28426451786131,
+              44.408607536921046,
+              28.82458792792621,
+              16.898191555384663,
+              12.390283365450468
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layer": 0,
+            "lost_pct": 98.88456189602731,
+            "curve": [
+              98.88456189602731,
+              42.99546353536722,
+              34.87115025277659,
+              32.705484451621324,
+              20.64324453473752,
+              19.899292844242353,
+              7.5120817820563985,
+              26.755572629468144,
+              23.752954438998653,
+              17.954578777862114,
+              0.0,
+              10.259521701383028,
+              2.2330870727945826,
+              17.795974009334632,
+              12.44171172009631,
+              3.934149780280026,
+              0.0,
+              0.0,
+              5.829622294338039,
+              7.277501032799691,
+              0.0,
+              1.2057211811541126,
+              3.544013465735808,
+              0.0
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layer": 2,
+            "lost_pct": 19.643159772084957,
+            "curve": [
+              13.520967966873526,
+              0.0,
+              19.643159772084957,
+              11.417903232235803,
+              5.550566297823602,
+              2.9318936153202095,
+              3.9588822065597746,
+              2.9004005818568936,
+              0.0,
+              0.0,
+              0.0,
+              0.46283979179620627,
+              0.28526990311710143,
+              0.0,
+              2.8467392248383474,
+              0.38686381106697826,
+              1.1460615177619915,
+              1.0363518011885609,
+              1.0386695036512645,
+              0.0,
+              0.0,
+              0.0,
+              1.5774390761276083,
+              0.0
+            ]
+          }
+        },
+        "knockout": {
+          "peak_layer": 20,
+          "lost_pct": 13.189082214224172,
+          "target_p": 0.3467267155647278,
+          "curve": [
+            1.092369360710719,
+            0.7078001520818991,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0467853122748183,
+            2.7077078771088514,
+            1.155432427719169,
+            1.5066991009619635,
+            1.6364519388324634,
+            2.228159067558269,
+            4.440810318638514,
+            1.7380227467577951,
+            7.033541673577624,
+            4.032578984867207,
+            4.194941357387376,
+            0.13562794411316736,
+            0.0,
+            13.189082214224172,
+            5.837645702863412,
+            2.8386619162557025,
+            7.8522142434683975
+          ]
+        },
+        "top_heads_all": [
+          {
+            "layer": 21,
+            "head": 12,
+            "attr": 0.013668140396475792,
+            "pct_gap": 3.5314292461142887
+          },
+          {
+            "layer": 1,
+            "head": 3,
+            "attr": 0.012025550939142704,
+            "pct_gap": 3.107034392043231
+          },
+          {
+            "layer": 7,
+            "head": 12,
+            "attr": 0.008485948666930199,
+            "pct_gap": 2.1925094734283475
+          },
+          {
+            "layer": 0,
+            "head": 4,
+            "attr": 0.008321288041770458,
+            "pct_gap": 2.1499662063484672
+          },
+          {
+            "layer": 8,
+            "head": 6,
+            "attr": 0.00784852635115385,
+            "pct_gap": 2.027819051559481
+          }
+        ],
+        "top_heads_subject": [
+          {
+            "layer": 1,
+            "head": 3,
+            "attr": 0.012131528928875923,
+            "pct_gap": 3.134415861762754
+          },
+          {
+            "layer": 0,
+            "head": 4,
+            "attr": 0.008159557357430458,
+            "pct_gap": 2.1081799463229545
+          },
+          {
+            "layer": 1,
+            "head": 5,
+            "attr": 0.00607635360211134,
+            "pct_gap": 1.5699438400384518
+          },
+          {
+            "layer": 1,
+            "head": 6,
+            "attr": 0.006073510739952326,
+            "pct_gap": 1.5692093314454905
+          },
+          {
+            "layer": 1,
+            "head": 4,
+            "attr": 0.004948409274220467,
+            "pct_gap": 1.2785175397547932
+          }
+        ],
+        "restoration_passed": true,
+        "restoration_abs_diff": 0.0
+      },
+      "paraphrase": {
+        "variants": [
+          {
+            "continuation": "is transmitted by",
+            "prompt": "Malaria is transmitted by",
+            "p_clean": 0.3977741003036499,
+            "p_corrupt": 0.010731363669037819,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.27191948890686035,
+                "recovery_pct": 67.48301944867585
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 6,
+                "token_pos": 2,
+                "restored_p": 0.12660148739814758,
+                "recovery_pct": 29.937294453996437
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 19,
+                "token_pos": 5,
+                "restored_p": 0.11736749857664108,
+                "recovery_pct": 27.551514293955908
+              }
+            }
+          },
+          {
+            "continuation": "is spread by",
+            "prompt": "Malaria is spread by",
+            "p_clean": 0.5200083255767822,
+            "p_corrupt": 0.004618844483047724,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.36908820271492004,
+                "recovery_pct": 70.71726754267728
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 5,
+                "token_pos": 2,
+                "restored_p": 0.11069342494010925,
+                "recovery_pct": 20.58144070615396
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 14,
+                "token_pos": 5,
+                "restored_p": 0.13341893255710602,
+                "recovery_pct": 24.990825928524
+              }
+            }
+          },
+          {
+            "continuation": "is carried by",
+            "prompt": "Malaria is carried by",
+            "p_clean": 0.27789294719696045,
+            "p_corrupt": 4.1256880649598315e-05,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.21919330954551697,
+                "recovery_pct": 78.87375182615631
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 6,
+                "token_pos": 2,
+                "restored_p": 0.1528698354959488,
+                "recovery_pct": 55.00365264696308
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 13,
+                "token_pos": 5,
+                "restored_p": 0.028947288170456886,
+                "recovery_pct": 10.403403073380693
+              }
+            }
+          }
+        ],
+        "comparison": {
+          "hook_resid_pre": {
+            "peak_layers": [
+              2,
+              2,
+              2
+            ],
+            "peak_tokens": [
+              2,
+              2,
+              2
+            ],
+            "jaccards": [
+              0.6666666666666666,
+              0.42857142857142855
+            ],
+            "mean_jaccard": 0.5476190476190476,
+            "top5_layers": [
+              [
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              [
+                2,
+                3,
+                4,
+                5,
+                1
+              ],
+              [
+                2,
+                3,
+                1,
+                4,
+                20
+              ]
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layers": [
+              6,
+              5,
+              6
+            ],
+            "peak_tokens": [
+              2,
+              2,
+              2
+            ],
+            "jaccards": [
+              0.42857142857142855,
+              0.6666666666666666
+            ],
+            "mean_jaccard": 0.5476190476190476,
+            "top5_layers": [
+              [
+                6,
+                5,
+                9,
+                7,
+                8
+              ],
+              [
+                5,
+                2,
+                6,
+                4,
+                8
+              ],
+              [
+                6,
+                7,
+                5,
+                8,
+                2
+              ]
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layers": [
+              19,
+              14,
+              13
+            ],
+            "peak_tokens": [
+              5,
+              5,
+              5
+            ],
+            "jaccards": [
+              0.42857142857142855,
+              0.0
+            ],
+            "mean_jaccard": 0.21428571428571427,
+            "top5_layers": [
+              [
+                19,
+                21,
+                17,
+                15,
+                16
+              ],
+              [
+                14,
+                17,
+                15,
+                16,
+                13
+              ],
+              [
+                13,
+                9,
+                12,
+                8,
+                14
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "category": "organ",
+      "paraphrases_requested": [
+        " moves",
+        " circulates"
+      ],
+      "trace": {
+        "subject": "The heart",
+        "continuation": " pumps",
+        "target": " blood",
+        "swap_subject": "The liver",
+        "p_clean": 0.32613733410835266,
+        "p_corrupt": 0.00022300827549770474,
+        "gap": 0.32591432583285496,
+        "n_layers": 24,
+        "n_heads": 16,
+        "device": "cpu",
+        "seeds": [
+          0
+        ],
+        "peaks": {
+          "hook_resid_pre": {
+            "layer": 19,
+            "token": 3,
+            "restored_p": 0.3463931381702423,
+            "recovery_pct": 106.21507017530669
+          },
+          "hook_mlp_out": {
+            "layer": 2,
+            "token": 2,
+            "restored_p": 0.026342064142227173,
+            "recovery_pct": 8.014086462748685
+          },
+          "hook_attn_out": {
+            "layer": 5,
+            "token": 3,
+            "restored_p": 0.05368388444185257,
+            "recovery_pct": 16.40335263868464
+          }
+        },
+        "lens": {
+          "crossing": 7,
+          "crossing_value": 0.0008426459389738739,
+          "final_value": 0.32613733410835266
+        },
+        "ablation": {
+          "hook_resid_pre": {
+            "peak_layer": 2,
+            "lost_pct": 100.00025037213211,
+            "curve": [
+              100.0,
+              99.99990062804865,
+              100.00025037213211,
+              99.89186708236464,
+              99.77924842483175,
+              97.18162666420338,
+              89.93128163988577,
+              83.7160914466939,
+              77.49179246753118,
+              64.07049412795503,
+              56.20424303505087,
+              31.461072357092895,
+              29.154785815070362,
+              29.48215345683149,
+              16.662771101026948,
+              17.378580628744743,
+              11.714495418852403,
+              15.20958083102971,
+              11.15024219047537,
+              5.522541831257392,
+              3.793333285913172,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layer": 0,
+            "lost_pct": 100.00007714542485,
+            "curve": [
+              100.00007714542485,
+              99.93172065530823,
+              64.2618826488433,
+              23.482210197072682,
+              46.08287645425178,
+              0.0,
+              18.29625795326757,
+              0.0,
+              7.8939580789668184,
+              14.08584765702307,
+              0.0,
+              4.527504407034865,
+              0.0,
+              5.343589449327943,
+              0.0,
+              0.0,
+              0.0,
+              3.772557618476089,
+              0.0,
+              0.5930483765985882,
+              1.9010284358119942,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layer": 4,
+            "lost_pct": 11.306699791641076,
+            "curve": [
+              0.0,
+              0.0,
+              10.831502120116925,
+              4.870193189108856,
+              11.306699791641076,
+              3.8808434696160234,
+              0.0,
+              0.0,
+              9.06057764394173,
+              0.6700609959450273,
+              9.656030950353678,
+              4.639914301314819,
+              0.0,
+              0.015142828026324292,
+              2.510664427168887,
+              0.9507245349619183,
+              1.3296975812922227,
+              0.0,
+              0.1018940414838959,
+              1.9231665920026533,
+              0.0,
+              0.0,
+              0.2843486596054229,
+              0.0
+            ]
+          }
+        },
+        "knockout": {
+          "peak_layer": 4,
+          "lost_pct": 99.15693331187796,
+          "target_p": 0.0029706833884119987,
+          "curve": [
+            0.0,
+            5.732502262605479,
+            33.99161174604634,
+            18.795568932464075,
+            99.15693331187796,
+            0.0,
+            0.0,
+            6.884326479907327,
+            24.817138272103467,
+            0.0,
+            32.24006387167535,
+            5.359646699336533,
+            0.0,
+            0.0,
+            0.0,
+            1.8391037791729434,
+            0.0,
+            0.0,
+            4.541092717691337,
+            0.0,
+            7.650090880516309,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "top_heads_all": [
+          {
+            "layer": 0,
+            "head": 11,
+            "attr": 0.0003401312860660255,
+            "pct_gap": 0.10436217714481863
+          },
+          {
+            "layer": 0,
+            "head": 7,
+            "attr": 0.00022519798949360847,
+            "pct_gap": 0.06909729694088415
+          },
+          {
+            "layer": 20,
+            "head": 5,
+            "attr": 0.00019696565868798643,
+            "pct_gap": 0.060434796225864645
+          },
+          {
+            "layer": 8,
+            "head": 1,
+            "attr": 0.00019008462550118566,
+            "pct_gap": 0.05832349499072664
+          },
+          {
+            "layer": 2,
+            "head": 4,
+            "attr": 0.00016720121493563056,
+            "pct_gap": 0.05130219867088004
+          }
+        ],
+        "top_heads_subject": [
+          {
+            "layer": 0,
+            "head": 11,
+            "attr": 0.00026466272538527846,
+            "pct_gap": 0.08120622642436731
+          },
+          {
+            "layer": 0,
+            "head": 7,
+            "attr": 0.00020844546088483185,
+            "pct_gap": 0.06395713362772922
+          },
+          {
+            "layer": 2,
+            "head": 0,
+            "attr": 0.00015632063150405884,
+            "pct_gap": 0.04796371902480526
+          },
+          {
+            "layer": 3,
+            "head": 9,
+            "attr": 0.0001421816268702969,
+            "pct_gap": 0.043625460926567154
+          },
+          {
+            "layer": 1,
+            "head": 1,
+            "attr": 0.0001319148432230577,
+            "pct_gap": 0.0404753129172696
+          }
+        ],
+        "restoration_passed": true,
+        "restoration_abs_diff": 0.0
+      },
+      "paraphrase": {
+        "variants": [
+          {
+            "continuation": "pumps",
+            "prompt": "The heart pumps",
+            "p_clean": 0.32613733410835266,
+            "p_corrupt": 0.00022300827549770474,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 19,
+                "token_pos": 3,
+                "restored_p": 0.3463931381702423,
+                "recovery_pct": 106.21507017530669
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.026342064142227173,
+                "recovery_pct": 8.014086462748685
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 5,
+                "token_pos": 3,
+                "restored_p": 0.05368388444185257,
+                "recovery_pct": 16.40335263868464
+              }
+            }
+          },
+          {
+            "continuation": "moves",
+            "prompt": "The heart moves",
+            "p_clean": 0.0003857008123304695,
+            "p_corrupt": 3.397647742531262e-05,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 19,
+                "token_pos": 3,
+                "restored_p": 0.0004498650087043643,
+                "recovery_pct": 118.2427514977594
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 2,
+                "token_pos": 2,
+                "restored_p": 0.0002347992267459631,
+                "recovery_pct": 57.09663204702703
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 18,
+                "token_pos": 3,
+                "restored_p": 0.00010415847646072507,
+                "recovery_pct": 19.9536944335504
+              }
+            }
+          },
+          {
+            "continuation": "circulates",
+            "prompt": "The heart circulates",
+            "p_clean": 0.13246718049049377,
+            "p_corrupt": 0.006221381947398186,
+            "peak": {
+              "hook_resid_pre": {
+                "component": "hook_resid_pre",
+                "layer": 19,
+                "token_pos": 4,
+                "restored_p": 0.13347850739955902,
+                "recovery_pct": 100.80107767603847
+              },
+              "hook_mlp_out": {
+                "component": "hook_mlp_out",
+                "layer": 1,
+                "token_pos": 1,
+                "restored_p": 0.06409277021884918,
+                "recovery_pct": 45.840248894854014
+              },
+              "hook_attn_out": {
+                "component": "hook_attn_out",
+                "layer": 2,
+                "token_pos": 4,
+                "restored_p": 0.03342432901263237,
+                "recovery_pct": 21.54760584444172
+              }
+            }
+          }
+        ],
+        "comparison": {
+          "hook_resid_pre": {
+            "peak_layers": [
+              19,
+              19,
+              19
+            ],
+            "peak_tokens": [
+              3,
+              3,
+              4
+            ],
+            "jaccards": [
+              1.0,
+              1.0
+            ],
+            "mean_jaccard": 1.0,
+            "top5_layers": [
+              [
+                19,
+                20,
+                22,
+                21,
+                23
+              ],
+              [
+                19,
+                20,
+                22,
+                21,
+                23
+              ],
+              [
+                19,
+                20,
+                22,
+                21,
+                23
+              ]
+            ]
+          },
+          "hook_mlp_out": {
+            "peak_layers": [
+              2,
+              2,
+              1
+            ],
+            "peak_tokens": [
+              2,
+              2,
+              1
+            ],
+            "jaccards": [
+              0.25,
+              0.6666666666666666
+            ],
+            "mean_jaccard": 0.4583333333333333,
+            "top5_layers": [
+              [
+                2,
+                17,
+                3,
+                16,
+                1
+              ],
+              [
+                2,
+                1,
+                0,
+                5,
+                20
+              ],
+              [
+                1,
+                0,
+                2,
+                17,
+                16
+              ]
+            ]
+          },
+          "hook_attn_out": {
+            "peak_layers": [
+              5,
+              18,
+              2
+            ],
+            "peak_tokens": [
+              3,
+              3,
+              4
+            ],
+            "jaccards": [
+              0.0,
+              0.25
+            ],
+            "mean_jaccard": 0.125,
+            "top5_layers": [
+              [
+                5,
+                4,
+                6,
+                3,
+                0
+              ],
+              [
+                18,
+                19,
+                20,
+                15,
+                21
+              ],
+              [
+                2,
+                3,
+                5,
+                11,
+                12
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 839.9
+}

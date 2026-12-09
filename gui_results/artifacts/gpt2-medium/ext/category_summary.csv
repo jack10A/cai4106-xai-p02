@@ -1,0 +1,16 @@
+category,component,n_main_set,gauss_peak_mean,gauss_peak_median,swap_peak_mean,swap_peak_median,shift,wilcoxon_p,curve_corr,gauss_peak_val,swap_peak_val
+disease,hook_resid_pre,30,6.367,4.5,7.0,5.0,0.633,0.678,0.98,0.885,0.918
+disease,hook_mlp_out,30,4.667,5.0,3.633,2.0,-1.033,0.086,0.942,0.675,0.491
+disease,hook_attn_out,30,17.633,17.0,18.733,19.0,1.1,0.021,0.977,0.593,0.612
+drug,hook_resid_pre,17,6.0,5.0,7.941,9.0,1.941,0.053,0.936,0.77,1.136
+drug,hook_mlp_out,17,4.882,6.0,4.941,5.0,0.059,1.0,0.951,0.599,0.772
+drug,hook_attn_out,17,17.176,17.0,17.471,18.0,0.294,0.609,0.969,0.588,0.822
+symptom,hook_resid_pre,15,5.267,4.0,6.667,6.0,1.4,0.265,0.977,0.807,1.049
+symptom,hook_mlp_out,15,4.467,3.0,3.133,2.0,-1.333,0.072,0.946,0.599,0.758
+symptom,hook_attn_out,15,16.133,16.0,17.667,18.0,1.533,0.028,0.96,0.551,0.698
+organ,hook_resid_pre,20,6.45,6.0,6.5,5.5,0.05,0.878,0.947,0.481,0.859
+organ,hook_mlp_out,20,3.75,2.0,3.0,2.0,-0.75,0.326,0.965,0.31,0.533
+organ,hook_attn_out,20,12.7,13.0,15.6,17.5,2.9,0.002,0.629,0.191,0.411
+relation,hook_resid_pre,17,4.706,4.0,6.118,5.0,1.412,0.059,0.939,0.796,1.023
+relation,hook_mlp_out,17,4.353,5.0,3.647,2.0,-0.706,0.473,0.846,0.578,0.568
+relation,hook_attn_out,17,15.941,17.0,18.059,18.0,2.118,0.046,0.975,0.453,0.549

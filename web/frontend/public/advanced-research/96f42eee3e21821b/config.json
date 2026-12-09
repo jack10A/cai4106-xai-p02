@@ -1,0 +1,18 @@
+{
+  "model": "gpt2-large",
+  "source": "gpt2-large",
+  "revision": null,
+  "dataset": "medical",
+  "data_hash": "2da7ed9a4107d91cc66d1b3f9b2e12c557c8e29f0b12e3736241a8c1eb583cb6",
+  "dense": false,
+  "seeds": [
+    17
+  ],
+  "steps": 15,
+  "limit": 6,
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "transformers": "5.20.2",
+  "torch": "2.11.0+cu130",
+  "version": 1
+}

@@ -1,0 +1,7 @@
+component,method,within_fact_std,shuffled_std,perm_p,share_facts_range_le_2_layers,mean_peak_by_phrasing
+hook_resid_pre,Gaussian,1.825,2.45,0.017,0.231,"[np.float64(8.62), np.float64(8.08), np.float64(7.85)]"
+hook_resid_pre,Swap,3.925,4.445,0.118,0.231,"[np.float64(8.38), np.float64(8.92), np.float64(11.77)]"
+hook_mlp_out,Gaussian,0.612,2.977,0.0,0.769,"[np.float64(4.15), np.float64(5.23), np.float64(4.92)]"
+hook_mlp_out,Swap,1.624,2.616,0.001,0.692,"[np.float64(1.77), np.float64(3.77), np.float64(4.46)]"
+hook_attn_out,Gaussian,1.491,2.372,0.0,0.538,"[np.float64(24.69), np.float64(24.69), np.float64(23.46)]"
+hook_attn_out,Swap,1.371,2.511,0.0,0.769,"[np.float64(24.38), np.float64(25.85), np.float64(25.62)]"

@@ -1,0 +1,4 @@
+component,n,mean_abs_peak_distance,random_layer_distance,shuffled_pairs_distance,perm_p,spearman_rho,spearman_p
+hook_resid_pre,119,4.21,11.464,6.142,0.0,0.383,0.0
+hook_mlp_out,119,3.689,13.995,5.019,0.0,0.352,0.0
+hook_attn_out,119,2.689,11.143,4.422,0.0,0.444,0.0

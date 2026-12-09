@@ -1,0 +1,15 @@
+model,dataset,kind,n_facts
+gpt2-large,medical,distribution,5
+gpt2-large,medical,edit,5
+gpt2-large,medical,excluded,1
+gpt2-large,medical,interaction,5
+gpt2-large,medical,patch,5
+gpt2-large,medical,severing,5
+gpt2-large,medical,total,5
+gpt2-medium,medical,distribution,5
+gpt2-medium,medical,edit,5
+gpt2-medium,medical,excluded,1
+gpt2-medium,medical,interaction,5
+gpt2-medium,medical,patch,5
+gpt2-medium,medical,severing,5
+gpt2-medium,medical,total,5

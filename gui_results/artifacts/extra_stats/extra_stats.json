@@ -1,0 +1,1030 @@
+{
+  "title": "Post-hoc statistics on saved peak layers (cluster bootstrap, equivalence, top-1)",
+  "generated_by": "scripts/extra_stats.py",
+  "reruns_experiments": false,
+  "bootstrap": {
+    "n_resamples": 10000,
+    "seed": 20261204,
+    "interval": "percentile",
+    "min_clusters_for_reliable_interval": 10
+  },
+  "equivalence": {
+    "margins_layers": [
+      1.0,
+      2.0
+    ],
+    "definition": "Mean Gaussian-to-swap peak shift lies inside +-margin layers.",
+    "tests": "tost_p_prompt_*: paired-t TOST treating prompts as independent (Holm over three components). equivalent_ci90_template_*: the 90% template-cluster bootstrap interval lies inside the margin, equivalent to TOST at alpha = 0.05 under clustering.",
+    "margin_note": "Margins are a judgment call. 2 layers equals the restoration window radius, so smaller shifts cannot be resolved by this design. Peak layers are integers, so the t-based p-values are approximate."
+  },
+  "clusters": {
+    "prompt": "each prompt alone (reproduces the notebook's assumption)",
+    "template": "prompts sharing the same continuation text after the subject",
+    "category": "medical category (few clusters: treat as indicative only)",
+    "fact": "fact_id in the extended set (paraphrase groups)"
+  },
+  "notebook_reproduction_check": [
+    {
+      "model": "gpt2-medium",
+      "component": "hook_resid_pre",
+      "recomputed": 0.8,
+      "notebook": 0.8,
+      "ok": true
+    },
+    {
+      "model": "gpt2-medium",
+      "component": "hook_mlp_out",
+      "recomputed": -1.32,
+      "notebook": -1.32,
+      "ok": true
+    },
+    {
+      "model": "gpt2-medium",
+      "component": "hook_attn_out",
+      "recomputed": 0.32,
+      "notebook": 0.32,
+      "ok": true
+    },
+    {
+      "model": "gpt2-large",
+      "component": "hook_resid_pre",
+      "recomputed": 0.962,
+      "notebook": 0.96,
+      "ok": true
+    },
+    {
+      "model": "gpt2-large",
+      "component": "hook_mlp_out",
+      "recomputed": -0.808,
+      "notebook": -0.81,
+      "ok": true
+    },
+    {
+      "model": "gpt2-large",
+      "component": "hook_attn_out",
+      "recomputed": 2.346,
+      "notebook": 2.35,
+      "ok": true
+    }
+  ],
+  "top1": {
+    "gpt2-medium": {
+      "extended_main_n": 99,
+      "extended_main_top1_n": 76,
+      "extended_main_top1_share": 0.7676767676767676
+    },
+    "gpt2-large": {
+      "extended_main_n": 119,
+      "extended_main_top1_n": 88,
+      "extended_main_top1_share": 0.7394957983193278
+    }
+  },
+  "inputs_sha256_16": {
+    "gpt2-medium/peaks_per_prompt.csv": "c3d41dc2c14f3670",
+    "gpt2-medium/prompts_filtered.csv": "cbdd886b95f6f841",
+    "gpt2-medium/ext/peaks_per_prompt_ext.csv": "41ac5a6cc75e0ffa",
+    "gpt2-medium/ext/prompts_filtered_ext.csv": "f41d2f475159a5dc",
+    "gpt2-large/peaks_per_prompt.csv": "85714425c68f42ef",
+    "gpt2-large/prompts_filtered.csv": "660ef5a24d19d7e4",
+    "gpt2-large/ext/peaks_per_prompt_ext.csv": "0c5668f73820ce60",
+    "gpt2-large/ext/prompts_filtered_ext.csv": "eb0a54567753fbc0"
+  },
+  "results": [
+    {
+      "model": "gpt2-medium",
+      "dataset": "core_main",
+      "component": "hook_resid_pre",
+      "n_prompts": 25,
+      "mean_shift_layers": 0.8,
+      "sd_shift": 5.283622494715786,
+      "ci95_prompt": [
+        -1.28,
+        2.84
+      ],
+      "n_clusters_prompt": 25,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -0.8919630156472256,
+        3.12
+      ],
+      "n_clusters_template": 19,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -0.9473684210526315,
+        1.65
+      ],
+      "n_clusters_category": 4,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -0.68,
+        2.6315789473684212
+      ],
+      "tost_p_prompt_margin1": 0.42573866285128026,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.1336720209213353,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 0.8514773257025605,
+      "tost_p_prompt_margin2_holm": 0.2673440418426706
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "core_main",
+      "component": "hook_mlp_out",
+      "n_prompts": 25,
+      "mean_shift_layers": -1.32,
+      "sd_shift": 4.1,
+      "ci95_prompt": [
+        -2.8,
+        0.32
+      ],
+      "n_clusters_prompt": 25,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -2.6315789473684212,
+        0.3684210526315789
+      ],
+      "n_clusters_template": 19,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -2.4347826086956523,
+        0.16
+      ],
+      "n_clusters_category": 4,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -2.4210526315789473,
+        0.0
+      ],
+      "tost_p_prompt_margin1": 0.6501008393946358,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.20756235639980947,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 0.8514773257025605,
+      "tost_p_prompt_margin2_holm": 0.2673440418426706
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "core_main",
+      "component": "hook_attn_out",
+      "n_prompts": 25,
+      "mean_shift_layers": 0.32,
+      "sd_shift": 2.577466456296441,
+      "ci95_prompt": [
+        -0.68,
+        1.28
+      ],
+      "n_clusters_prompt": 25,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -0.8,
+        1.32
+      ],
+      "n_clusters_template": 19,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -1.0,
+        1.025
+      ],
+      "n_clusters_category": 4,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -0.6,
+        1.1578947368421053
+      ],
+      "tost_p_prompt_margin1": 0.09978768604100147,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.0016641039856086896,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 0.2993630581230044,
+      "tost_p_prompt_margin2_holm": 0.004992311956826069
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "core_strict",
+      "component": "hook_resid_pre",
+      "n_prompts": 18,
+      "mean_shift_layers": 1.4444444444444444,
+      "sd_shift": 5.585930037073949,
+      "ci95_prompt": [
+        -1.0,
+        3.9444444444444446
+      ],
+      "n_clusters_prompt": 18,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -0.5,
+        5.0
+      ],
+      "n_clusters_template": 12,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -1.0,
+        1.8181818181818181
+      ],
+      "n_clusters_category": 3,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -0.2222222222222222,
+        4.25
+      ],
+      "tost_p_prompt_margin1": 0.6300885824349731,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.33917213105257116,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.41596106171071767
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "core_strict",
+      "component": "hook_mlp_out",
+      "n_prompts": 18,
+      "mean_shift_layers": -1.1111111111111112,
+      "sd_shift": 4.522998600471736,
+      "ci95_prompt": [
+        -3.0,
+        1.0555555555555556
+      ],
+      "n_clusters_prompt": 18,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -2.7222222222222223,
+        1.5
+      ],
+      "n_clusters_template": 12,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -2.090909090909091,
+        1.0
+      ],
+      "n_clusters_category": 3,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -2.4444444444444446,
+        0.9166666666666666
+      ],
+      "tost_p_prompt_margin1": 0.5408942854390496,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.20798053085535884,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.41596106171071767
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "core_strict",
+      "component": "hook_attn_out",
+      "n_prompts": 18,
+      "mean_shift_layers": 1.2222222222222223,
+      "sd_shift": 1.4775000967674121,
+      "ci95_prompt": [
+        0.6111111111111112,
+        1.8888888888888888
+      ],
+      "n_clusters_prompt": 18,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        0.6666666666666666,
+        2.3333333333333335
+      ],
+      "n_clusters_template": 12,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        1.1818181818181819,
+        1.5
+      ],
+      "n_clusters_category": 3,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        0.7222222222222222,
+        2.1666666666666665
+      ],
+      "tost_p_prompt_margin1": 0.7340480788972796,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.019626428217858753,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.05887928465357626
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "extended_main",
+      "component": "hook_resid_pre",
+      "n_prompts": 99,
+      "mean_shift_layers": 0.98989898989899,
+      "sd_shift": 4.781970709576112,
+      "ci95_prompt": [
+        0.07045454545454768,
+        1.9696969696969697
+      ],
+      "n_clusters_prompt": 99,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -0.21434094256259154,
+        2.142891483516483
+      ],
+      "n_clusters_template": 80,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        0.45384615384615384,
+        1.6296296296296295
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        0.98989898989899,
+        0.98989898989899
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        0.009985436893203848,
+        1.989247311827957
+      ],
+      "tost_p_prompt_margin1": 0.49163732182957676,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.01907102433399404,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 0.9832746436591535,
+      "tost_p_prompt_margin2_holm": 0.03814204866798808
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "extended_main",
+      "component": "hook_mlp_out",
+      "n_prompts": 99,
+      "mean_shift_layers": -0.7777777777777778,
+      "sd_shift": 2.8014411581109955,
+      "ci95_prompt": [
+        -1.3333333333333333,
+        -0.23232323232323232
+      ],
+      "n_clusters_prompt": 99,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -1.3529411764705883,
+        -0.24347238542890726
+      ],
+      "n_clusters_template": 80,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -1.1083333333333334,
+        -0.3493975903614458
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        -0.7777777777777778,
+        -0.7777777777777778
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        -1.2680538094040734,
+        -0.3333333333333333
+      ],
+      "tost_p_prompt_margin1": 0.21593087355511353,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 1.7279236027456513e-05,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 0.6477926206653406,
+      "tost_p_prompt_margin2_holm": 5.183770808236954e-05
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "extended_main",
+      "component": "hook_attn_out",
+      "n_prompts": 99,
+      "mean_shift_layers": 1.5656565656565657,
+      "sd_shift": 3.0976014953034956,
+      "ci95_prompt": [
+        0.9797979797979798,
+        2.191919191919192
+      ],
+      "n_clusters_prompt": 99,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        0.8981243509865007,
+        2.3707865168539324
+      ],
+      "n_clusters_template": 80,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        0.8790322580645161,
+        2.3707865168539324
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        1.5656565656565657,
+        1.5656565656565657
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        0.9906542056074766,
+        2.2340688205936425
+      ],
+      "tost_p_prompt_margin1": 0.9638600360469598,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.08306005912732552,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 0.9832746436591535,
+      "tost_p_prompt_margin2_holm": 0.08306005912732552
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "extended_top1_only",
+      "component": "hook_resid_pre",
+      "n_prompts": 76,
+      "mean_shift_layers": 0.5526315789473685,
+      "sd_shift": 4.443406311505037,
+      "ci95_prompt": [
+        -0.42105263157894735,
+        1.5657894736842106
+      ],
+      "n_clusters_prompt": 76,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -0.5647448618001414,
+        1.7391304347826086
+      ],
+      "n_clusters_template": 65,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -0.23529411764705882,
+        1.5932203389830508
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        0.5526315789473685,
+        0.5526315789473685
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        -0.3972690551457675,
+        1.5507246376811594
+      ],
+      "tost_p_prompt_margin1": 0.19144933095201122,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.0029045116321853377,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 0.5743479928560337,
+      "tost_p_prompt_margin2_holm": 0.0058090232643706755
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "extended_top1_only",
+      "component": "hook_mlp_out",
+      "n_prompts": 76,
+      "mean_shift_layers": -0.8157894736842105,
+      "sd_shift": 2.831774597036468,
+      "ci95_prompt": [
+        -1.4736842105263157,
+        -0.17105263157894737
+      ],
+      "n_clusters_prompt": 76,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -1.4800129870129868,
+        -0.1973637879911046
+      ],
+      "n_clusters_template": 65,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -1.1477272727272727,
+        -0.38596491228070173
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        -0.8157894736842105,
+        -0.8157894736842105
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        -1.3661971830985915,
+        -0.2976190476190476
+      ],
+      "tost_p_prompt_margin1": 0.28616857457339195,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.0002446550456364216,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 0.5743479928560337,
+      "tost_p_prompt_margin2_holm": 0.0007339651369092648
+    },
+    {
+      "model": "gpt2-medium",
+      "dataset": "extended_top1_only",
+      "component": "hook_attn_out",
+      "n_prompts": 76,
+      "mean_shift_layers": 1.263157894736842,
+      "sd_shift": 2.9274262691660584,
+      "ci95_prompt": [
+        0.618421052631579,
+        1.9078947368421053
+      ],
+      "n_clusters_prompt": 76,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        0.5769117647058825,
+        2.0270362828582007
+      ],
+      "n_clusters_template": 65,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        0.5070422535211268,
+        2.176470588235294
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        1.263157894736842,
+        1.263157894736842
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        0.6875,
+        1.9155516431924873
+      ],
+      "tost_p_prompt_margin1": 0.7821512749318072,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.015655359762511943,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 0.7821512749318072,
+      "tost_p_prompt_margin2_holm": 0.015655359762511943
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "core_main",
+      "component": "hook_resid_pre",
+      "n_prompts": 26,
+      "mean_shift_layers": 0.9615384615384616,
+      "sd_shift": 7.405299557645291,
+      "ci95_prompt": [
+        -1.6923076923076923,
+        3.7701923076922936
+      ],
+      "n_clusters_prompt": 26,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -2.0,
+        3.826402524544175
+      ],
+      "n_clusters_template": 19,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -1.1428571428571428,
+        3.3333333333333335
+      ],
+      "n_clusters_category": 4,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -1.4,
+        3.3333333333333335
+      ],
+      "tost_p_prompt_margin1": 0.48954109597142903,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.2406024695353018,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.4812049390706036
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "core_main",
+      "component": "hook_mlp_out",
+      "n_prompts": 26,
+      "mean_shift_layers": -0.8076923076923077,
+      "sd_shift": 5.919589382848988,
+      "ci95_prompt": [
+        -3.0,
+        1.3846153846153846
+      ],
+      "n_clusters_prompt": 26,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -2.1,
+        1.1428571428571428
+      ],
+      "n_clusters_template": 19,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -2.0232558139534884,
+        2.0526315789473686
+      ],
+      "n_clusters_category": 4,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -1.903225806451613,
+        0.8095238095238095
+      ],
+      "tost_p_prompt_margin1": 0.4348823064412759,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.15712055972509198,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.47136167917527594
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "core_main",
+      "component": "hook_attn_out",
+      "n_prompts": 26,
+      "mean_shift_layers": 2.3461538461538463,
+      "sd_shift": 5.19185753034351,
+      "ci95_prompt": [
+        0.5769230769230769,
+        4.462499999999986
+      ],
+      "n_clusters_prompt": 26,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        0.45,
+        4.64
+      ],
+      "n_clusters_template": 19,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        0.9166666666666666,
+        5.9375
+      ],
+      "n_clusters_category": 4,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        0.7368421052631579,
+        4.08
+      ],
+      "tost_p_prompt_margin1": 0.9009448221065303,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.6316383094778943,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.6316383094778943
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "core_strict",
+      "component": "hook_resid_pre",
+      "n_prompts": 20,
+      "mean_shift_layers": -0.75,
+      "sd_shift": 6.20589702579223,
+      "ci95_prompt": [
+        -3.3,
+        1.9
+      ],
+      "n_clusters_prompt": 20,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -4.285714285714286,
+        1.7
+      ],
+      "n_clusters_template": 14,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -9.5,
+        0.5
+      ],
+      "n_clusters_category": 3,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -3.65,
+        1.2142857142857142
+      ],
+      "tost_p_prompt_margin1": 0.4294685684697459,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.1894899477266957,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.5684698431800871
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "core_strict",
+      "component": "hook_mlp_out",
+      "n_prompts": 20,
+      "mean_shift_layers": -1.35,
+      "sd_shift": 5.797231644228312,
+      "ci95_prompt": [
+        -3.85,
+        1.1
+      ],
+      "n_clusters_prompt": 20,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -2.6,
+        0.5714285714285714
+      ],
+      "n_clusters_template": 14,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -2.1666666666666665,
+        0.5
+      ],
+      "n_clusters_category": 3,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        -2.423076923076923,
+        0.2857142857142857
+      ],
+      "tost_p_prompt_margin1": 0.6049641405083612,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.31091542994646937,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.6218308598929387
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "core_strict",
+      "component": "hook_attn_out",
+      "n_prompts": 20,
+      "mean_shift_layers": 1.95,
+      "sd_shift": 3.575869419492714,
+      "ci95_prompt": [
+        0.45,
+        3.45
+      ],
+      "n_clusters_prompt": 20,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        0.07142857142857142,
+        3.269230769230769
+      ],
+      "n_clusters_template": 14,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        1.8333333333333333,
+        3.0
+      ],
+      "n_clusters_category": 3,
+      "ci95_category_reliable": false,
+      "ci90_template": [
+        0.42857142857142855,
+        3.0384615384615383
+      ],
+      "tost_p_prompt_margin1": 0.8752851317980987,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.47539610788535464,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.6218308598929387
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "extended_main",
+      "component": "hook_resid_pre",
+      "n_prompts": 119,
+      "mean_shift_layers": 0.6638655462184874,
+      "sd_shift": 6.142761084763174,
+      "ci95_prompt": [
+        -0.42857142857142855,
+        1.773109243697479
+      ],
+      "n_clusters_prompt": 119,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -0.29840405486885724,
+        1.5932249953436393
+      ],
+      "n_clusters_template": 86,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -0.2857142857142857,
+        2.1470588235294117
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        0.6638655462184874,
+        0.6638655462184874
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        -0.13402061855670103,
+        1.4286134453781507
+      ],
+      "tost_p_prompt_margin1": 0.275849104387246,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.009635279221372882,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 0.8275473131617381,
+      "tost_p_prompt_margin2_holm": 0.028905837664118646
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "extended_main",
+      "component": "hook_mlp_out",
+      "n_prompts": 119,
+      "mean_shift_layers": -1.0336134453781514,
+      "sd_shift": 4.979505068846215,
+      "ci95_prompt": [
+        -1.9243697478991597,
+        -0.12605042016806722
+      ],
+      "n_clusters_prompt": 119,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -1.944977791237633,
+        0.052085597826086925
+      ],
+      "n_clusters_template": 86,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -2.381294964028777,
+        0.8585858585858586
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        -1.0336134453781514,
+        -1.0336134453781514
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        -1.8016692578348745,
+        -0.15728133950209328
+      ],
+      "tost_p_prompt_margin1": 0.5292883308692917,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.01817639767734769,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.03635279535469538
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "extended_main",
+      "component": "hook_attn_out",
+      "n_prompts": 119,
+      "mean_shift_layers": 1.9327731092436975,
+      "sd_shift": 4.37584101831589,
+      "ci95_prompt": [
+        1.184873949579832,
+        2.7563025210084033
+      ],
+      "n_clusters_prompt": 119,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        1.2027948402948403,
+        2.8403557684756144
+      ],
+      "n_clusters_template": 86,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        1.2520325203252032,
+        2.8703703703703702
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        1.9327731092436975,
+        1.9327731092436975
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        1.2946165966386554,
+        2.672421422032347
+      ],
+      "tost_p_prompt_margin1": 0.9891191664573593,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.4335953195573729,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.4335953195573729
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "extended_top1_only",
+      "component": "hook_resid_pre",
+      "n_prompts": 88,
+      "mean_shift_layers": 0.8409090909090909,
+      "sd_shift": 5.589165141606239,
+      "ci95_prompt": [
+        -0.3181818181818182,
+        1.9886363636363635
+      ],
+      "n_clusters_prompt": 88,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -0.22108187134502896,
+        1.842117446393762
+      ],
+      "n_clusters_template": 69,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        0.38271604938271603,
+        1.5714285714285714
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        0.8409090909090909,
+        0.8409090909090909
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        -0.04225352112676056,
+        1.6889039039039038
+      ],
+      "tost_p_prompt_margin1": 0.39504379540134926,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.027477140878128862,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.07347311438160331
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "extended_top1_only",
+      "component": "hook_mlp_out",
+      "n_prompts": 88,
+      "mean_shift_layers": -0.9431818181818182,
+      "sd_shift": 4.965068680395563,
+      "ci95_prompt": [
+        -1.9545454545454546,
+        0.09090909090909091
+      ],
+      "n_clusters_prompt": 88,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        -2.0,
+        0.24450216450216367
+      ],
+      "n_clusters_template": 69,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        -2.423076923076923,
+        1.1944444444444444
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        -0.9431818181818182,
+        -0.9431818181818182
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        -1.8470868347338938,
+        0.023809523809523808
+      ],
+      "tost_p_prompt_margin1": 0.4573791126005249,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.024491038127201104,
+      "equivalent_ci90_template_margin2": true,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.07347311438160331
+    },
+    {
+      "model": "gpt2-large",
+      "dataset": "extended_top1_only",
+      "component": "hook_attn_out",
+      "n_prompts": 88,
+      "mean_shift_layers": 1.75,
+      "sd_shift": 3.9457528454328434,
+      "ci95_prompt": [
+        0.9659090909090909,
+        2.5795454545454546
+      ],
+      "n_clusters_prompt": 88,
+      "ci95_prompt_reliable": true,
+      "ci95_template": [
+        0.9489393125671325,
+        2.636388611388611
+      ],
+      "n_clusters_template": 69,
+      "ci95_template_reliable": true,
+      "ci95_category": [
+        1.0714285714285714,
+        2.302047042384706
+      ],
+      "n_clusters_category": 5,
+      "ci95_category_reliable": false,
+      "ci95_fact": [
+        1.75,
+        1.75
+      ],
+      "n_clusters_fact": 1,
+      "ci95_fact_reliable": false,
+      "ci90_template": [
+        1.076046049555867,
+        2.470622041920216
+      ],
+      "tost_p_prompt_margin1": 0.9609701306201034,
+      "equivalent_ci90_template_margin1": false,
+      "tost_p_prompt_margin2": 0.27690607233411424,
+      "equivalent_ci90_template_margin2": false,
+      "tost_p_prompt_margin1_holm": 1.0,
+      "tost_p_prompt_margin2_holm": 0.27690607233411424
+    }
+  ]
+}

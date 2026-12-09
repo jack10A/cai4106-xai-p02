@@ -1,0 +1,87 @@
+{
+  "n_total": 50,
+  "n_kept": 30,
+  "run_hash": "7ce5aadd26",
+  "dropped": [
+    [
+      "Nephritis is an inflammation of the",
+      "fails competence p_clean=0.023 p_swap=0.000"
+    ],
+    [
+      "Osteoporosis weakens the",
+      "no same-length swap in category"
+    ],
+    [
+      "Insulin is used to treat",
+      "no same-length swap in category"
+    ],
+    [
+      "Ibuprofen is commonly used to reduce",
+      "fails competence p_clean=0.027 p_swap=0.012"
+    ],
+    [
+      "Paracetamol is commonly used to reduce",
+      "fails competence p_clean=0.005 p_swap=0.016"
+    ],
+    [
+      "Amoxicillin is an antibiotic used to treat bacterial",
+      "fails competence p_clean=0.846 p_swap=0.836"
+    ],
+    [
+      "Salbutamol is used to treat",
+      "fails competence p_clean=0.049 p_swap=0.005"
+    ],
+    [
+      "Warfarin is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Omeprazole is used to reduce stomach",
+      "fails competence p_clean=0.308 p_swap=0.301"
+    ],
+    [
+      "Metformin is commonly used to treat type 2",
+      "fails competence p_clean=0.993 p_swap=0.986"
+    ],
+    [
+      "Doxycycline is an antibiotic used to treat bacterial",
+      "fails competence p_clean=0.829 p_swap=0.815"
+    ],
+    [
+      "Loratadine is commonly used to relieve",
+      "fails competence p_clean=0.000 p_swap=0.001"
+    ],
+    [
+      "Azithromycin is an antibiotic used to treat bacterial",
+      "fails competence p_clean=0.796 p_swap=0.829"
+    ],
+    [
+      "Dysphagia is difficulty",
+      "no same-length swap in category"
+    ],
+    [
+      "Dyspnea is difficulty",
+      "no same-length swap in category"
+    ],
+    [
+      "Iron-deficiency anemia is caused by a deficiency of",
+      "no same-length swap in category"
+    ],
+    [
+      "The pancreas produces",
+      "no same-length swap in category"
+    ],
+    [
+      "The liver produces",
+      "target not single token"
+    ],
+    [
+      "The thyroid gland regulates",
+      "fails competence p_clean=0.044 p_swap=0.011"
+    ],
+    [
+      "Hemoglobin carries",
+      "no same-length swap in category"
+    ]
+  ]
+}

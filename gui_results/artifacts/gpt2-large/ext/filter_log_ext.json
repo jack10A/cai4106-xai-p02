@@ -1,0 +1,524 @@
+{
+  "n_raw": 283,
+  "n_kept": 171,
+  "dropped": [
+    [
+      "Nephritis is an inflammation of the",
+      "fails competence: p_clean=0.026, p_swap=0.000"
+    ],
+    [
+      "Meningitis is an inflammation of the membranes surrounding the brain and spinal",
+      "fails competence: p_clean=0.991, p_swap=0.988"
+    ],
+    [
+      "Ibuprofen is commonly used to reduce",
+      "fails competence: p_clean=0.040, p_swap=0.030"
+    ],
+    [
+      "Salbutamol is used to treat",
+      "fails competence: p_clean=0.022, p_swap=0.002"
+    ],
+    [
+      "Warfarin is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Metformin is commonly used to treat type 2",
+      "fails competence: p_clean=0.994, p_swap=0.984"
+    ],
+    [
+      "Doxycycline is an antibiotic used to treat bacterial",
+      "fails competence: p_clean=0.890, p_swap=0.877"
+    ],
+    [
+      "Loratadine is commonly used to relieve",
+      "fails competence: p_clean=0.000, p_swap=0.000"
+    ],
+    [
+      "Iron-deficiency anemia is caused by a deficiency of",
+      "no same-length swap in category"
+    ],
+    [
+      "The kidneys filter",
+      "fails competence: p_clean=0.033, p_swap=0.000"
+    ],
+    [
+      "The liver produces",
+      "target not single token"
+    ],
+    [
+      "Tetanus is caused by a bacterial",
+      "fails competence: p_clean=0.764, p_swap=0.835"
+    ],
+    [
+      "Measles is a highly contagious viral",
+      "fails competence: p_clean=0.126, p_swap=0.283"
+    ],
+    [
+      "Tonsillitis is an inflammation of the",
+      "target not single token"
+    ],
+    [
+      "Sinusitis is an inflammation of the",
+      "target not single token"
+    ],
+    [
+      "Pancreatitis is an inflammation of the",
+      "target not single token"
+    ],
+    [
+      "Asthma is a chronic disease that affects the",
+      "target not single token"
+    ],
+    [
+      "Chickenpox is caused by the varicella-zoster",
+      "fails competence: p_clean=0.949, p_swap=0.952"
+    ],
+    [
+      "Pertussis is commonly known as whooping",
+      "fails competence: p_clean=0.999, p_swap=0.997"
+    ],
+    [
+      "Ciprofloxacin is an antibiotic used to treat bacterial",
+      "no same-length swap in category"
+    ],
+    [
+      "Furosemide is a diuretic that helps the body get rid of excess",
+      "fails competence: p_clean=0.458, p_swap=0.488"
+    ],
+    [
+      "Lisinopril is used to treat high blood",
+      "fails competence: p_clean=0.992, p_swap=0.986"
+    ],
+    [
+      "Amlodipine is used to treat high blood",
+      "fails competence: p_clean=0.989, p_swap=0.985"
+    ],
+    [
+      "Sertraline is an antidepressant used to treat",
+      "fails competence: p_clean=0.191, p_swap=0.367"
+    ],
+    [
+      "Fluoxetine is an antidepressant used to treat",
+      "fails competence: p_clean=0.287, p_swap=0.364"
+    ],
+    [
+      "Nitroglycerin is used to relieve chest",
+      "fails competence: p_clean=0.847, p_swap=0.857"
+    ],
+    [
+      "Cetirizine is an antihistamine used to relieve",
+      "fails competence: p_clean=0.007, p_swap=0.007"
+    ],
+    [
+      "Heparin is an anticoagulant used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Clopidogrel is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Isoniazid is an antibiotic used to treat",
+      "fails competence: p_clean=0.013, p_swap=0.005"
+    ],
+    [
+      "Lidocaine is a local",
+      "target not single token"
+    ],
+    [
+      "Sumatriptan is used to treat",
+      "target not single token"
+    ],
+    [
+      "Donepezil is used to treat",
+      "fails competence: p_clean=0.006, p_swap=0.000"
+    ],
+    [
+      "Oseltamivir is used to treat",
+      "fails competence: p_clean=0.047, p_swap=0.000"
+    ],
+    [
+      "Phenytoin is used to treat",
+      "fails competence: p_clean=0.004, p_swap=0.003"
+    ],
+    [
+      "Risperidone is used to treat",
+      "fails competence: p_clean=0.038, p_swap=0.001"
+    ],
+    [
+      "Methimazole is used to treat",
+      "target not single token"
+    ],
+    [
+      "Allopurinol is used to treat",
+      "target not single token"
+    ],
+    [
+      "Ondansetron is used to prevent",
+      "fails competence: p_clean=0.003, p_swap=0.003"
+    ],
+    [
+      "Loperamide is used to treat",
+      "fails competence: p_clean=0.003, p_swap=0.001"
+    ],
+    [
+      "Alendronate is used to treat",
+      "target not single token"
+    ],
+    [
+      "Bisacodyl is used to treat",
+      "target not single token"
+    ],
+    [
+      "Cough is a reflex that helps clear the",
+      "target not single token"
+    ],
+    [
+      "Diarrhea is the passing of loose or watery",
+      "target not single token"
+    ],
+    [
+      "Fatigue is a feeling of extreme",
+      "target not single token"
+    ],
+    [
+      "Tachycardia is an abnormally fast resting heart",
+      "fails competence: p_clean=0.945, p_swap=0.958"
+    ],
+    [
+      "Bradycardia is an abnormally slow resting heart",
+      "fails competence: p_clean=0.959, p_swap=0.947"
+    ],
+    [
+      "Rash is a noticeable change in the texture or color of the",
+      "fails competence: p_clean=0.192, p_swap=0.201"
+    ],
+    [
+      "Dysuria is pain or discomfort when",
+      "target not single token"
+    ],
+    [
+      "Tinnitus is a ringing in the",
+      "fails competence: p_clean=0.943, p_swap=0.948"
+    ],
+    [
+      "Vertigo is a sensation of",
+      "fails competence: p_clean=0.000, p_swap=0.000"
+    ],
+    [
+      "Hiccups are caused by involuntary contractions of the",
+      "target not single token"
+    ],
+    [
+      "The skin is the largest",
+      "fails competence: p_clean=0.759, p_swap=0.816"
+    ],
+    [
+      "The gallbladder stores",
+      "target not single token"
+    ],
+    [
+      "The ovaries produce",
+      "fails competence: p_clean=0.044, p_swap=0.000"
+    ],
+    [
+      "Vitamin C deficiency causes",
+      "target not single token"
+    ],
+    [
+      "Vitamin D deficiency causes",
+      "target not single token"
+    ],
+    [
+      "Vitamin K is essential for blood",
+      "target not single token"
+    ],
+    [
+      "Vitamin B12 deficiency can cause",
+      "target not single token"
+    ],
+    [
+      "Iron deficiency can cause",
+      "target not single token"
+    ],
+    [
+      "Iodine deficiency can cause",
+      "target not single token"
+    ],
+    [
+      "Obesity increases the risk of type 2",
+      "fails competence: p_clean=0.993, p_swap=0.990"
+    ],
+    [
+      "Antibiotics are not effective against",
+      "fails competence: p_clean=0.005, p_swap=0.003"
+    ],
+    [
+      "Insulin is produced by the",
+      "target not single token"
+    ],
+    [
+      "Antihistamines are used to treat",
+      "fails competence: p_clean=0.035, p_swap=0.000"
+    ],
+    [
+      "Anticoagulants are used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Bronchodilators are used to open the",
+      "target not single token"
+    ],
+    [
+      "Antipyretics are used to reduce",
+      "fails competence: p_clean=0.003, p_swap=0.000"
+    ],
+    [
+      "An X-ray is used to image the",
+      "fails competence: p_clean=0.004, p_swap=0.000"
+    ],
+    [
+      "Prilosec is used to treat",
+      "target not single token"
+    ],
+    [
+      "Zantac is used to treat",
+      "target not single token"
+    ],
+    [
+      "Nexium is used to treat",
+      "target not single token"
+    ],
+    [
+      "Imitrex is used to treat",
+      "target not single token"
+    ],
+    [
+      "Singulair is used to treat",
+      "fails competence: p_clean=0.018, p_swap=0.002"
+    ],
+    [
+      "Ventolin is used to treat",
+      "fails competence: p_clean=0.016, p_swap=0.002"
+    ],
+    [
+      "Glucophage is used to treat",
+      "fails competence: p_clean=0.025, p_swap=0.003"
+    ],
+    [
+      "Lantus is used to treat",
+      "fails competence: p_clean=0.004, p_swap=0.005"
+    ],
+    [
+      "Zovirax is used to treat",
+      "fails competence: p_clean=0.004, p_swap=0.000"
+    ],
+    [
+      "Valtrex is used to treat",
+      "fails competence: p_clean=0.001, p_swap=0.000"
+    ],
+    [
+      "Lamictal is used to treat",
+      "fails competence: p_clean=0.023, p_swap=0.005"
+    ],
+    [
+      "Dilantin is used to treat",
+      "fails competence: p_clean=0.007, p_swap=0.002"
+    ],
+    [
+      "Keppra is used to treat",
+      "fails competence: p_clean=0.002, p_swap=0.002"
+    ],
+    [
+      "Topamax is used to treat",
+      "fails competence: p_clean=0.006, p_swap=0.002"
+    ],
+    [
+      "Aricept is used to treat",
+      "fails competence: p_clean=0.000, p_swap=0.000"
+    ],
+    [
+      "Namenda is used to treat",
+      "fails competence: p_clean=0.000, p_swap=0.000"
+    ],
+    [
+      "Seroquel is used to treat",
+      "fails competence: p_clean=0.002, p_swap=0.001"
+    ],
+    [
+      "Lithium is used to treat",
+      "fails competence: p_clean=0.021, p_swap=0.001"
+    ],
+    [
+      "Methadone is used to treat",
+      "fails competence: p_clean=0.050, p_swap=0.000"
+    ],
+    [
+      "Buprenorphine is used to treat",
+      "fails competence: p_clean=0.042, p_swap=0.000"
+    ],
+    [
+      "Imodium is used to treat",
+      "fails competence: p_clean=0.006, p_swap=0.001"
+    ],
+    [
+      "Lomotil is used to treat",
+      "fails competence: p_clean=0.003, p_swap=0.001"
+    ],
+    [
+      "Colchicine is used to treat",
+      "target not single token"
+    ],
+    [
+      "Fosamax is used to treat",
+      "target not single token"
+    ],
+    [
+      "Humira is used to treat",
+      "fails competence: p_clean=0.002, p_swap=0.000"
+    ],
+    [
+      "Enbrel is used to treat",
+      "fails competence: p_clean=0.001, p_swap=0.001"
+    ],
+    [
+      "Gleevec is used to treat",
+      "fails competence: p_clean=0.010, p_swap=0.000"
+    ],
+    [
+      "Taxol is used to treat",
+      "fails competence: p_clean=0.005, p_swap=0.001"
+    ],
+    [
+      "Cisplatin is used to treat",
+      "fails competence: p_clean=0.035, p_swap=0.002"
+    ],
+    [
+      "Norvasc is used to treat high blood",
+      "fails competence: p_clean=0.967, p_swap=0.984"
+    ],
+    [
+      "Lopressor is used to treat high blood",
+      "fails competence: p_clean=0.978, p_swap=0.984"
+    ],
+    [
+      "Cozaar is used to treat high blood",
+      "fails competence: p_clean=0.962, p_swap=0.984"
+    ],
+    [
+      "Zestril is used to treat high blood",
+      "fails competence: p_clean=0.959, p_swap=0.984"
+    ],
+    [
+      "Plavix is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Eliquis is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Xarelto is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Coumadin is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Claritin is used to relieve",
+      "fails competence: p_clean=0.001, p_swap=0.000"
+    ],
+    [
+      "Zyrtec is used to relieve",
+      "fails competence: p_clean=0.000, p_swap=0.000"
+    ],
+    [
+      "Mucinex is used to relieve",
+      "fails competence: p_clean=0.005, p_swap=0.001"
+    ],
+    [
+      "Robitussin is used to suppress",
+      "fails competence: p_clean=0.013, p_swap=0.005"
+    ],
+    [
+      "Zocor is used to lower",
+      "fails competence: p_clean=0.027, p_swap=0.087"
+    ],
+    [
+      "Zofran is used to prevent",
+      "fails competence: p_clean=0.021, p_swap=0.004"
+    ]
+  ],
+  "dropped_para": [
+    [
+      "Nephritis is an inflammation of the",
+      "fails competence: p_clean=0.026, p_swap=0.000"
+    ],
+    [
+      "Nephritis is a disease that damages the",
+      "fails competence: p_clean=0.033, p_swap=0.002"
+    ],
+    [
+      "Nephritis is a condition that affects the",
+      "fails competence: p_clean=0.027, p_swap=0.001"
+    ],
+    [
+      "Influenza is often called the",
+      "fails competence: p_clean=0.039, p_swap=0.001"
+    ],
+    [
+      "Metformin is commonly used to treat type 2",
+      "fails competence: p_clean=0.994, p_swap=0.984"
+    ],
+    [
+      "Metformin is a medication for patients with type 2",
+      "fails competence: p_clean=0.996, p_swap=0.987"
+    ],
+    [
+      "Metformin is prescribed for people with type 2",
+      "fails competence: p_clean=0.995, p_swap=0.986"
+    ],
+    [
+      "Warfarin is used to prevent blood",
+      "target not single token"
+    ],
+    [
+      "Warfarin is a medication that stops abnormal blood",
+      "target not single token"
+    ],
+    [
+      "Warfarin is a blood thinner that prevents blood",
+      "target not single token"
+    ],
+    [
+      "Omeprazole is a medication that lowers stomach",
+      "fails competence: p_clean=0.972, p_swap=0.957"
+    ],
+    [
+      "Omeprazole is a drug that decreases the production of stomach",
+      "fails competence: p_clean=0.902, p_swap=0.900"
+    ],
+    [
+      "The kidneys filter",
+      "fails competence: p_clean=0.033, p_swap=0.000"
+    ],
+    [
+      "The kidneys are responsible for filtering",
+      "fails competence: p_clean=0.028, p_swap=0.005"
+    ],
+    [
+      "The liver produces",
+      "target not single token"
+    ],
+    [
+      "The liver is the organ that produces",
+      "target not single token"
+    ],
+    [
+      "The liver is responsible for producing",
+      "target not single token"
+    ]
+  ]
+}

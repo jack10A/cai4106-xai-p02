@@ -1,0 +1,25 @@
+{
+  "model": "gpt2-large",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "noise_mult": 3.0,
+  "window_radius": {
+    "hook_resid_pre": 2,
+    "hook_mlp_out": 2,
+    "hook_attn_out": 2
+  },
+  "run_hash": "251cfae376",
+  "n_total_prompts": 32,
+  "n_gauss": 32,
+  "noise_check": "p_corrupt <= 0.5*p_clean",
+  "swap_check_main": "p_swap <= 0.5*p_clean",
+  "swap_check_strict": "p_swap <= 0.1*p_clean",
+  "n_main": 26,
+  "n_strict": 20,
+  "bonferroni_tests": 3
+}

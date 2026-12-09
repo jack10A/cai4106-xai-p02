@@ -1,0 +1,186 @@
+{
+  "hook_resid_pre_gaussian": {
+    "component": "hook_resid_pre",
+    "method": "gaussian",
+    "n_prompts": 22,
+    "medium_peak_layer_mean": 6.045454545454546,
+    "large_peak_layer_mean": 9.318181818181818,
+    "medium_peak_depth_pct_mean": 26.284584980237153,
+    "large_peak_depth_pct_mean": 26.623376623376625,
+    "large_minus_medium_depth_pp_mean": 0.33879164313946997,
+    "depth_shift_bootstrap_95ci_pp": [
+      -8.108554488989274,
+      7.978684359119142
+    ],
+    "wilcoxon_p_relative_depth_shift": 0.7825663402272793,
+    "wilcoxon_p_relative_depth_bonferroni_6_tests": 1.0,
+    "relative_depth_mean_curve_correlation": 0.9584113902680963,
+    "medium_peak_value_mean": 0.8608414286916907,
+    "large_peak_value_mean": 0.9445259381424297
+  },
+  "hook_resid_pre_swap": {
+    "component": "hook_resid_pre",
+    "method": "swap",
+    "n_prompts": 22,
+    "medium_peak_layer_mean": 6.136363636363637,
+    "large_peak_layer_mean": 8.318181818181818,
+    "medium_peak_depth_pct_mean": 26.6798418972332,
+    "large_peak_depth_pct_mean": 23.766233766233768,
+    "large_minus_medium_depth_pp_mean": -2.9136081309994357,
+    "depth_shift_bootstrap_95ci_pp": [
+      -13.856860530773574,
+      7.634952004517209
+    ],
+    "wilcoxon_p_relative_depth_shift": 0.7676407211749356,
+    "wilcoxon_p_relative_depth_bonferroni_6_tests": 1.0,
+    "relative_depth_mean_curve_correlation": 0.9853707113174816,
+    "medium_peak_value_mean": 1.0646425702355125,
+    "large_peak_value_mean": 0.917865858159282
+  },
+  "hook_mlp_out_gaussian": {
+    "component": "hook_mlp_out",
+    "method": "gaussian",
+    "n_prompts": 22,
+    "medium_peak_layer_mean": 4.636363636363637,
+    "large_peak_layer_mean": 5.318181818181818,
+    "medium_peak_depth_pct_mean": 20.15810276679842,
+    "large_peak_depth_pct_mean": 15.194805194805195,
+    "large_minus_medium_depth_pp_mean": -4.963297571993225,
+    "depth_shift_bootstrap_95ci_pp": [
+      -9.915302089215132,
+      -0.3217108977978563
+    ],
+    "wilcoxon_p_relative_depth_shift": 0.0767919478617875,
+    "wilcoxon_p_relative_depth_bonferroni_6_tests": 0.460751687170725,
+    "relative_depth_mean_curve_correlation": 0.8958879558358636,
+    "medium_peak_value_mean": 0.6393552576615051,
+    "large_peak_value_mean": 0.579842993396927
+  },
+  "hook_mlp_out_swap": {
+    "component": "hook_mlp_out",
+    "method": "swap",
+    "n_prompts": 22,
+    "medium_peak_layer_mean": 2.6363636363636362,
+    "large_peak_layer_mean": 2.227272727272727,
+    "medium_peak_depth_pct_mean": 11.462450592885375,
+    "large_peak_depth_pct_mean": 6.363636363636363,
+    "large_minus_medium_depth_pp_mean": -5.098814229249012,
+    "depth_shift_bootstrap_95ci_pp": [
+      -11.208498023715418,
+      0.5427724449463482
+    ],
+    "wilcoxon_p_relative_depth_shift": 0.04559307018207421,
+    "wilcoxon_p_relative_depth_bonferroni_6_tests": 0.27355842109244527,
+    "relative_depth_mean_curve_correlation": 0.9419982632786328,
+    "medium_peak_value_mean": 0.614034126597372,
+    "large_peak_value_mean": 0.48190267295153305
+  },
+  "hook_attn_out_gaussian": {
+    "component": "hook_attn_out",
+    "method": "gaussian",
+    "n_prompts": 22,
+    "medium_peak_layer_mean": 17.318181818181817,
+    "large_peak_layer_mean": 24.363636363636363,
+    "medium_peak_depth_pct_mean": 75.29644268774703,
+    "large_peak_depth_pct_mean": 69.61038961038963,
+    "large_minus_medium_depth_pp_mean": -5.686053077357422,
+    "depth_shift_bootstrap_95ci_pp": [
+      -10.92038396386222,
+      -0.5194805194805185
+    ],
+    "wilcoxon_p_relative_depth_shift": 0.10792735325234706,
+    "wilcoxon_p_relative_depth_bonferroni_6_tests": 0.6475641195140824,
+    "relative_depth_mean_curve_correlation": 0.7998694789249936,
+    "medium_peak_value_mean": 0.5212433541362936,
+    "large_peak_value_mean": 0.3603551641783931
+  },
+  "hook_attn_out_swap": {
+    "component": "hook_attn_out",
+    "method": "swap",
+    "n_prompts": 22,
+    "medium_peak_layer_mean": 17.818181818181817,
+    "large_peak_layer_mean": 26.09090909090909,
+    "medium_peak_depth_pct_mean": 77.4703557312253,
+    "large_peak_depth_pct_mean": 74.54545454545456,
+    "large_minus_medium_depth_pp_mean": -2.92490118577075,
+    "depth_shift_bootstrap_95ci_pp": [
+      -8.797289666854882,
+      5.06634669678146
+    ],
+    "wilcoxon_p_relative_depth_shift": 0.021896832527769063,
+    "wilcoxon_p_relative_depth_bonferroni_6_tests": 0.1313809951666144,
+    "relative_depth_mean_curve_correlation": 0.848446814914742,
+    "medium_peak_value_mean": 0.4872512918981639,
+    "large_peak_value_mean": 0.2750672299351374
+  },
+  "run": {
+    "medium_model": "gpt2-medium",
+    "large_model": "gpt2-large",
+    "medium_layers": 24,
+    "large_layers": 36,
+    "medium_run_hash": "7ce5aadd26",
+    "large_run_hash": "1f9d4633f1",
+    "n_medium_main_valid": 25,
+    "n_paired_prompts": 22,
+    "min_clean_probability": 0.05,
+    "max_swap_ratio": 0.5,
+    "max_noise_ratio": 0.5,
+    "noise_mult": 3.0,
+    "window_radius": {
+      "hook_resid_pre": 2,
+      "hook_mlp_out": 2,
+      "hook_attn_out": 2
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "paired_prompts": [
+      "Hepatitis is an inflammation of the",
+      "Pneumonia is an infection of the",
+      "Gastritis is an inflammation of the",
+      "Colitis is an inflammation of the",
+      "Dermatitis is an inflammation of the",
+      "Arthritis is an inflammation of the",
+      "Appendicitis is an inflammation of the",
+      "Cystitis is an inflammation of the",
+      "Glaucoma is a disease of the",
+      "Epilepsy is a disorder of the",
+      "Tuberculosis mainly affects the",
+      "Aspirin is commonly used to relieve",
+      "Morphine is a powerful drug used to relieve",
+      "Atorvastatin is used to lower",
+      "Malaria is transmitted by",
+      "Rabies is transmitted through the bite of an infected",
+      "Scurvy is caused by a deficiency of vitamin",
+      "Diabetes is a disease that affects blood",
+      "Influenza is commonly known as the",
+      "Migraine is a severe type of",
+      "The heart pumps",
+      "The lungs are responsible for"
+    ],
+    "large_exclusions": [
+      {
+        "prompt": "Prednisone is a corticosteroid used to reduce",
+        "reason": "Large noise-corruption gate",
+        "p_clean": 0.5227532386779785,
+        "p_corrupt": 0.2871403098106384
+      },
+      {
+        "prompt": "Cholera is transmitted through contaminated",
+        "reason": "Large noise-corruption gate",
+        "p_clean": 0.6552369594573975,
+        "p_corrupt": 0.3796393394470215
+      },
+      {
+        "prompt": "The kidneys filter",
+        "reason": "Large competence/swap-gap gate",
+        "p_clean": 0.032949212938547134,
+        "p_swap": 0.00011809962597908452
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+prompt,subject,swap_subject,swap_prompt,target,target_id,category,fact_id,phrasing,subj_start,subj_end,n_tokens,p_clean,p_swap,is_top1
+Hepatitis is an inflammation of the,Hepatitis,Appendicitis,Appendicitis is an inflammation of the, liver,14383,disease,,,1,5,10,0.9191941618919373,0.0004305913462303579,True
+Pneumonia is an infection of the,Pneumonia,Dengue,Dengue is an infection of the, lungs,21726,disease,,,1,4,9,0.4451945722103119,0.0008850648300722241,True
+Cirrhosis is a chronic disease of the,Cirrhosis,Hyperthyroidism,Hyperthyroidism is a chronic disease of the, liver,14383,disease,,,1,5,11,0.498818039894104,0.0016721991123631597,True
+Gastritis is an inflammation of the,Gastritis,Pneumonia,Pneumonia is an inflammation of the, stomach,11384,disease,,,1,4,9,0.3668631911277771,0.0003564565849956125,True
+Colitis is an inflammation of the,Colitis,Rubella,Rubella is an inflammation of the, colon,7633,disease,,,1,3,8,0.198425754904747,2.3314783902605996e-05,False
+Dermatitis is an inflammation of the,Dermatitis,Migraine,Migraine is an inflammation of the, skin,4168,disease,,,1,4,9,0.9010120034217834,0.004663912579417229,True
+Arthritis is an inflammation of the,Arthritis,Goiter,Goiter is an inflammation of the, joints,24039,disease,,,1,3,8,0.6543616652488708,0.0004526188422460109,True
+Appendicitis is an inflammation of the,Appendicitis,Pertussis,Pertussis is an inflammation of the, appendix,43600,disease,,,1,5,10,0.5865809917449951,4.112785063625779e-06,True
+Cystitis is an inflammation of the,Cystitis,Pneumonia,Pneumonia is an inflammation of the, bladder,34918,disease,,,1,4,9,0.35772594809532166,1.073899693437852e-05,True
+Glaucoma is a disease of the,Glaucoma,Hyperthyroidism,Hyperthyroidism is a disease of the, eye,4151,disease,,,1,5,10,0.6755606532096863,7.050825661281124e-05,True
+Epilepsy is a disorder of the,Epilepsy,Cholera,Cholera is a disorder of the, brain,3632,disease,,,1,4,9,0.3270162045955658,0.0006745839491486549,False
+Osteoporosis weakens the,Osteoporosis,Conjunctivitis,Conjunctivitis weakens the, bones,11945,disease,,,1,6,9,0.3884563744068146,0.0005415515624918044,True
+Jaundice causes yellowing of the,Jaundice,Numbness,Numbness causes yellowing of the, skin,4168,symptom,,,1,4,9,0.9531375169754028,0.6921634674072266,True
+Tuberculosis mainly affects the,Tuberculosis,Dengue,Dengue mainly affects the, lungs,21726,disease,,,1,4,7,0.4862481951713562,0.0020968166645616293,True
+Insulin is used to treat,Insulin,Nicotine,Nicotine is used to treat, diabetes,12593,drug,,,1,3,7,0.33052608370780945,0.0019003056222572923,True
+Aspirin is commonly used to relieve,Aspirin,Namenda,Namenda is commonly used to relieve, pain,2356,drug,,,1,4,9,0.49417227506637573,0.1253635734319687,True
+Paracetamol is commonly used to reduce,Paracetamol,Mucinex,Mucinex is commonly used to reduce, fever,17372,drug,,,1,5,10,0.061568476259708405,0.005124757066369057,False
+Penicillin is an antibiotic used to treat bacterial,Penicillin,Synthroid,Synthroid is an antibiotic used to treat bacterial, infections,16079,drug,,,1,4,11,0.9427943825721741,0.8811016082763672,True
+Amoxicillin is an antibiotic used to treat bacterial,Amoxicillin,Synthroid,Synthroid is an antibiotic used to treat bacterial, infections,16079,drug,,,1,4,11,0.9132673144340515,0.8811016082763672,True
+Morphine is a powerful drug used to relieve,Morphine,Singulair,Singulair is a powerful drug used to relieve, pain,2356,drug,,,1,4,11,0.6522439122200012,0.18753188848495483,True
+Atorvastatin is used to lower,Atorvastatin,Risperidone,Risperidone is used to lower, cholesterol,18759,drug,,,1,6,10,0.44931554794311523,0.07239454239606857,True
+Omeprazole is used to reduce stomach,Omeprazole,Hydrocortisone,Hydrocortisone is used to reduce stomach, acid,7408,drug,,,1,6,11,0.3898848593235016,0.36243101954460144,True
+Prednisone is a corticosteroid used to reduce,Prednisone,Zofran,Zofran is a corticosteroid used to reduce, inflammation,20881,drug,,,1,4,13,0.5227532386779785,0.2733280658721924,True
+Azithromycin is an antibiotic used to treat bacterial,Azithromycin,Zovirax,Zovirax is an antibiotic used to treat bacterial, infections,16079,drug,,,1,5,12,0.9170195460319519,0.8766780495643616,True
+Malaria is transmitted by,Malaria,Asthma,Asthma is transmitted by, mosquitoes,35573,disease,,,1,3,6,0.28795257210731506,0.0005392148159444332,True
+Cholera is transmitted through contaminated,Cholera,Epilepsy,Epilepsy is transmitted through contaminated, water,1660,disease,,,1,4,8,0.6552369594573975,0.12703166902065277,True
+Rabies is transmitted through the bite of an infected,Rabies,Mumps,Mumps is transmitted through the bite of an infected, animal,5044,disease,,,1,3,11,0.2377140372991562,0.059096865355968475,True
+Scurvy is caused by a deficiency of vitamin,Scurvy,Dengue,Dengue is caused by a deficiency of vitamin, C,327,disease,,,1,4,11,0.6436349749565125,0.08162868022918701,True
+Rickets is caused by a deficiency of vitamin,Rickets,Colitis,Colitis is caused by a deficiency of vitamin, D,360,disease,,,1,3,10,0.5422816276550293,0.1330983191728592,True
+Diabetes is a disease that affects blood,Diabetes,Mumps,Mumps is a disease that affects blood, sugar,7543,disease,,,1,3,9,0.8181490898132324,0.005104145035147667,True
+Influenza is commonly known as the,Influenza,Tetanus,Tetanus is commonly known as the, flu,6562,disease,,,1,4,9,0.12249375879764557,0.0006619810010306537,False
+Migraine is a severe type of,Migraine,Cystitis,Cystitis is a severe type of, headache,24902,disease,,,1,4,9,0.4863545894622803,1.53171677084174e-05,True
+Dysphagia is difficulty,Dysphagia,Hemoptysis,Hemoptysis is difficulty, swallowing,45590,symptom,,,1,6,8,0.20535263419151306,0.020823704078793526,False
+Dyspnea is difficulty,Dyspnea,Tachycardia,Tachycardia is difficulty, breathing,12704,symptom,,,1,5,7,0.8985484838485718,0.09691337496042252,True
+The heart pumps,The heart,The brain,The brain pumps, blood,2910,organ,,,1,3,4,0.3180827498435974,0.03876575827598572,True
+The lungs are responsible for,The lungs,The kidneys,The kidneys are responsible for, breathing,12704,organ,,,1,3,6,0.05219193547964096,0.00028397198184393346,False
+The pancreas produces,The pancreas,The esophagus,The esophagus produces, insulin,14588,organ,,,1,5,6,0.20624321699142456,0.00032682105666026473,True
+The thyroid gland regulates,The thyroid,The skin,The skin gland regulates, metabolism,20211,organ,,,1,3,5,0.13470740616321564,0.0058837467804551125,False
+Hemoglobin carries,Hemoglobin,Platelets,Platelets carries, oxygen,11863,organ,,,1,4,5,0.9665268063545227,0.006068218965083361,True
+Polio is a viral disease that can cause,Polio,Leukemia,Leukemia is a viral disease that can cause, paralysis,35858,disease,,,1,3,10,0.19963183999061584,0.0003866390907205641,True
+Hypertension is another name for high blood,Hypertension,Dermatitis,Dermatitis is another name for high blood, pressure,3833,disease,,,1,4,10,0.9886748194694519,0.914479672908783,True
+Conjunctivitis is commonly known as pink,Conjunctivitis,Osteoarthritis,Osteoarthritis is commonly known as pink, eye,4151,disease,,,1,6,11,0.9499839544296265,0.16955412924289703,True
+Encephalitis is an inflammation of the,Encephalitis,Tonsillitis,Tonsillitis is an inflammation of the, brain,3632,disease,,,1,5,10,0.9053869843482971,0.0005382989766076207,True
+Gout is a type of,Gout,Asthma,Asthma is a type of, arthritis,37954,disease,,,1,3,7,0.3792990446090698,8.128992340061814e-05,True
+Leukemia is a cancer of the,Leukemia,Goiter,Goiter is a cancer of the, blood,2910,disease,,,1,3,8,0.7999801635742188,0.006596091669052839,True
+Melanoma is a type of skin,Melanoma,Measles,Measles is a type of skin, cancer,4890,disease,,,1,4,9,0.9848136305809021,0.005195708014070988,True
+Osteoarthritis is a degenerative disease of the,Osteoarthritis,Conjunctivitis,Conjunctivitis is a degenerative disease of the, joints,24039,disease,,,1,6,13,0.5241526365280151,0.001677623251453042,True
+Rubella is also known as German,Rubella,Colitis,Colitis is also known as German, measles,30862,disease,,,1,3,8,0.9927526712417603,0.21094681322574615,True
+Dengue fever is transmitted by,Dengue,Tetanus,Tetanus fever is transmitted by, mosquitoes,35573,disease,,,1,4,8,0.24567154049873352,0.016089867800474167,False
+HIV is the virus that causes,HIV,Mumps,Mumps is the virus that causes, AIDS,20408,disease,,,1,3,8,0.9004312753677368,1.2307657925703097e-05,True
+Mumps is a viral infection that affects the salivary,Mumps,Rabies,Rabies is a viral infection that affects the salivary, glands,42093,disease,,,1,3,13,0.9235292077064514,0.8865444660186768,True
+Goiter is an enlargement of the,Goiter,Chickenpox,Chickenpox is an enlargement of the, thyroid,30523,disease,,,1,3,9,0.09528187662363052,0.000270404270850122,True
+Hypoglycemia is a condition of abnormally low blood,Hypoglycemia,Appendicitis,Appendicitis is a condition of abnormally low blood, sugar,7543,disease,,,1,5,13,0.718316912651062,0.04076988622546196,True
+Hyperthyroidism is caused by an overactive,Hyperthyroidism,Hepatitis,Hepatitis is caused by an overactive, thyroid,30523,disease,,,1,5,11,0.9542137980461121,0.0019891937263309956,True
+Leprosy is a chronic infection caused by,Leprosy,Tonsillitis,Tonsillitis is a chronic infection caused by, bacteria,11492,disease,,,1,5,11,0.10185054689645767,0.06787369400262833,False
+Bronchitis is an inflammation of the lining of the bronchial,Bronchitis,Pneumonia,Pneumonia is an inflammation of the lining of the bronchial, tubes,21103,disease,,,1,4,15,0.9187244176864624,0.8918604254722595,True
+Cephalexin is an antibiotic used to treat bacterial,Cephalexin,Loratadine,Loratadine is an antibiotic used to treat bacterial, infections,16079,drug,,,1,6,13,0.911554753780365,0.8551778793334961,True
+Diazepam is used to treat,Diazepam,Dilantin,Dilantin is used to treat, anxiety,9751,drug,,,1,4,8,0.393512487411499,0.0024525169283151627,True
+Levothyroxine is used to treat an underactive,Levothyroxine,Tylenol,Tylenol is used to treat an underactive, thyroid,30523,drug,,,1,5,12,0.9965130686759949,0.7175400853157043,True
+Hydrocortisone is a steroid used to reduce,Hydrocortisone,Risperidone,Risperidone is a steroid used to reduce, inflammation,20881,drug,,,1,6,12,0.27001550793647766,0.048555679619312286,False
+Acyclovir is an antiviral drug used to treat,Acyclovir,Chloroquine,Chloroquine is an antiviral drug used to treat, herpes,45287,drug,,,1,5,13,0.06320077925920486,0.008167444728314877,False
+Fluconazole is used to treat fungal,Fluconazole,Ondansetron,Ondansetron is used to treat fungal, infections,16079,drug,,,1,6,12,0.8726039528846741,0.7863096594810486,True
+Codeine is an opioid used to relieve mild to moderate,Codeine,Nicotine,Nicotine is an opioid used to relieve mild to moderate, pain,2356,drug,,,1,3,12,0.9131081104278564,0.8161306381225586,True
+Tamoxifen is used to treat breast,Tamoxifen,Nitroglycerin,Nitroglycerin is used to treat breast, cancer,4890,drug,,,1,5,10,0.8969423174858093,0.8423730134963989,True
+Gabapentin is used to treat nerve,Gabapentin,Plavix,Plavix is used to treat nerve, pain,2356,drug,,,1,4,9,0.47702711820602417,0.165192112326622,True
+Naproxen is a nonsteroidal anti-inflammatory drug used to reduce,Naproxen,Ventolin,Ventolin is a nonsteroidal anti-inflammatory drug used to reduce, pain,2356,drug,,,1,4,16,0.392395555973053,0.3106234669685364,True
+Simvastatin is used to lower,Simvastatin,Chloroquine,Chloroquine is used to lower, cholesterol,18759,drug,,,1,5,9,0.4988352358341217,0.06727901846170425,True
+Albuterol is used to treat,Albuterol,Prilosec,Prilosec is used to treat, asthma,28438,drug,,,1,5,9,0.11971592903137207,0.0015735417837277055,True
+Chloroquine is used to treat and prevent,Chloroquine,Coumadin,Coumadin is used to treat and prevent, malaria,33917,drug,,,1,5,11,0.240087628364563,0.0009677881025709212,True
+Epinephrine is used to treat severe allergic,Epinephrine,Nexium,Nexium is used to treat severe allergic, reactions,12737,drug,,,1,4,10,0.9495559334754944,0.8756046891212463,True
+Levodopa is used to treat,Levodopa,Singulair,Singulair is used to treat, Parkinson,31618,drug,,,1,4,8,0.06145713850855827,0.0004969980800524354,False
+Zolpidem is used to treat,Zolpidem,Phenytoin,Phenytoin is used to treat, insomnia,47104,drug,,,1,5,9,0.11317382752895355,0.0019905525259673595,True
+Finasteride is used to treat an enlarged,Finasteride,Zyrtec,Zyrtec is used to treat an enlarged, prostate,26711,drug,,,1,4,10,0.9963661432266235,0.6477233171463013,True
+Methylphenidate is used to treat,Methylphenidate,Colchicine,Colchicine is used to treat, ADHD,22822,drug,,,1,5,9,0.14019504189491272,0.0011635564733296633,False
+Digoxin is used to treat heart,Digoxin,Valium,Valium is used to treat heart, failure,5287,drug,,,1,3,8,0.24852988123893738,0.0893796980381012,True
+Dextromethorphan is used to suppress,Dextromethorphan,Pseudoephedrine,Pseudoephedrine is used to suppress, cough,22094,drug,,,1,7,11,0.18391402065753937,0.006976890377700329,True
+Pseudoephedrine is used to relieve nasal,Pseudoephedrine,Oseltamivir,Oseltamivir is used to relieve nasal, congestion,28014,drug,,,1,7,12,0.9090911746025085,0.7463971376419067,True
+Fever is a temporary increase in body,Fever,Vertigo,Vertigo is a temporary increase in body, temperature,5951,symptom,,,1,3,9,0.9872087836265564,0.8028110265731812,True
+Nausea is the feeling of needing to,Nausea,Pruritus,Pruritus is the feeling of needing to, vomit,44542,symptom,,,1,4,10,0.21246573328971863,0.002249779412522912,True
+Constipation is difficulty passing,Constipation,Fatigue,Fatigue is difficulty passing, stool,38753,symptom,,,1,3,6,0.1334853321313858,2.524543560866732e-05,False
+Insomnia is difficulty falling or staying,Insomnia,Vertigo,Vertigo is difficulty falling or staying, asleep,16039,symptom,,,1,3,8,0.9964765906333923,0.8194641470909119,True
+Dizziness is a feeling of being lightheaded or off,Dizziness,Nausea,Nausea is a feeling of being lightheaded or off, balance,5236,symptom,,,1,4,13,0.3752630054950714,0.3033756911754608,False
+Headache is pain in the,Headache,Cough,Cough is pain in the, head,1182,symptom,,,1,3,7,0.2864706218242645,0.004193865228444338,True
+Chest pain is a common symptom of a heart,Chest pain,Insomnia,Insomnia is a common symptom of a heart, attack,1368,symptom,,,1,3,10,0.6209967732429504,0.5273750424385071,True
+Wheezing is a whistling sound made while,Wheezing,Hypotension,Hypotension is a whistling sound made while, breathing,12704,symptom,,,1,4,11,0.14977996051311493,0.01558364275842905,False
+Palpitations are a sensation that your,Palpitations,Hoarseness,Hoarseness are a sensation that your, heart,2612,symptom,,,1,4,9,0.15999607741832733,0.007446898613125086,False
+Edema is swelling caused by excess fluid trapped in the body's,Edema,Vertigo,Vertigo is swelling caused by excess fluid trapped in the body's, tissues,21379,symptom,,,1,3,14,0.322070449590683,0.052882809191942215,True
+Cyanosis is a bluish discoloration of the,Cyanosis,Dizziness,Dizziness is a bluish discoloration of the, skin,4168,symptom,,,1,4,13,0.8134070038795471,0.6649317741394043,True
+Pallor is an unusual lack of color in the,Pallor,Hoarseness,Hoarseness is an unusual lack of color in the, skin,4168,symptom,,,1,4,12,0.16729874908924103,0.13135658204555511,True
+Hypotension is abnormally low blood,Hypotension,Nausea,Nausea is abnormally low blood, pressure,3833,symptom,,,1,4,9,0.9360513687133789,0.22422955930233002,True
+Pruritus is the medical term for,Pruritus,Wheezing,Wheezing is the medical term for, itching,48140,symptom,,,1,4,9,0.08288480341434479,5.028721352573484e-05,False
+Hematuria is the presence of blood in the,Hematuria,Dyspnea,Dyspnea is the presence of blood in the, urine,18922,symptom,,,1,5,12,0.0532890148460865,0.000874761026352644,False
+Hemoptysis is the coughing up of,Hemoptysis,Dysphagia,Dysphagia is the coughing up of, blood,2910,symptom,,,1,6,11,0.6371584534645081,0.1848546266555786,True
+Anosmia is the loss of the sense of,Anosmia,Dehydration,Dehydration is the loss of the sense of, smell,8508,symptom,,,1,4,11,0.8357734680175781,0.15581980347633362,True
+Photophobia is an abnormal sensitivity to,Photophobia,Chest pain,Chest pain is an abnormal sensitivity to, light,1657,symptom,,,1,3,8,0.6973309516906738,0.023101571947336197,True
+Hoarseness is an abnormal change in the sound of the,Hoarseness,Dehydration,Dehydration is an abnormal change in the sound of the, voice,3809,symptom,,,1,4,13,0.3788217008113861,0.1132936105132103,True
+Numbness is a loss of,Numbness,Dysuria,Dysuria is a loss of, sensation,18098,symptom,,,1,4,8,0.34289801120758057,0.004645012319087982,True
+Sneezing is a reflex that expels air through the,Sneezing,Bradycardia,Bradycardia is a reflex that expels air through the, nose,9686,symptom,,,1,5,14,0.8120142817497253,0.052567459642887115,True
+Dehydration is caused by losing too much,Dehydration,Hiccups,Hiccups is caused by losing too much, water,1660,symptom,,,1,4,10,0.5508225560188293,0.024519171565771103,True
+The brain is the control center of the,The brain,The heart,The heart is the control center of the, body,1767,organ,,,1,3,9,0.6358961462974548,0.4778953492641449,True
+The stomach digests,The stomach,The liver,The liver digests, food,2057,organ,,,1,3,5,0.21876002848148346,0.050423189997673035,True
+The bladder stores,The bladder,The heart,The heart stores, urine,18922,organ,,,1,3,4,0.09008301794528961,0.00010899940389208496,True
+The spleen filters,The spleen,The small intestine,The small intestine filters, blood,2910,organ,,,1,4,5,0.07510887086391449,0.008652862161397934,False
+The small intestine absorbs,The small intestine,The ovaries,The ovaries absorbs, nutrients,20901,organ,,,1,4,5,0.12318769842386246,0.02198212966322899,True
+The retina detects,The retina,The thyroid,The thyroid detects, light,1657,organ,,,1,3,4,0.564265251159668,0.005894724279642105,True
+The diaphragm is the main muscle used for,The diaphragm,The pituitary gland,The pituitary gland is the main muscle used for, breathing,12704,organ,,,1,6,12,0.7173091769218445,0.00045832249452359974,True
+The aorta is the largest,The aorta,The thymus,The thymus is the largest, artery,37646,organ,,,1,5,8,0.2120475172996521,0.0002521807618904859,True
+The esophagus carries food to the,The esophagus,The aorta,The aorta carries food to the, stomach,11384,organ,,,1,5,9,0.7701572179794312,0.17820590734481812,True
+The trachea carries air to the,The trachea,The esophagus,The esophagus carries air to the, lungs,21726,organ,,,1,5,9,0.6891310214996338,0.21943850815296173,True
+The cerebellum coordinates,The cerebellum,The ureters,The ureters coordinates, movement,3356,organ,,,1,5,6,0.18908299505710602,0.002871723612770438,False
+The femur is the longest,The femur,The large intestine,The large intestine is the longest, bone,9970,organ,,,1,4,7,0.8890451788902283,0.005100036505609751,True
+The pituitary gland produces,The pituitary gland,The diaphragm,The diaphragm produces, hormones,21311,organ,,,1,6,7,0.39589282870292664,7.63188800192438e-05,True
+The adrenal glands produce,The adrenal glands,The aorta,The aorta produce, adrenaline,37607,organ,,,1,5,6,0.06347203254699707,4.275707033229992e-05,False
+The large intestine absorbs,The large intestine,Red blood cells,Red blood cells absorbs, water,1660,organ,,,1,4,5,0.05719247832894325,0.015159801580011845,False
+The bone marrow produces blood,The bone marrow,Hemoglobin,Hemoglobin produces blood, cells,4778,organ,,,1,4,6,0.6863202452659607,0.04622619226574898,True
+Red blood cells carry,Red blood cells,The spleen,The spleen carry, oxygen,11863,organ,,,1,4,5,0.7489161491394043,0.01109305303543806,True
+The testes produce,The testes,The femur,The femur produce, sperm,19311,organ,,,1,4,5,0.09072046726942062,0.0001187156158266589,False
+The cornea is the clear front surface of the,The cornea,The bone marrow,The bone marrow is the clear front surface of the, eye,4151,organ,,,1,4,11,0.8720055818557739,0.00015889733913354576,True
+The salivary glands produce,The salivary glands,The pituitary gland,The pituitary gland produce, saliva,40333,organ,,,1,6,7,0.14213988184928894,0.00010457544703967869,False
+The thymus is part of the,The thymus,The gallbladder,The gallbladder is part of the, immune,10900,organ,,,1,5,9,0.11073267459869385,0.00025697197997942567,True
+The ureters carry urine from the kidneys to the,The ureters,The pancreas,The pancreas carry urine from the kidneys to the, bladder,34918,organ,,,1,5,12,0.8564134240150452,0.21052026748657227,True
+White blood cells help fight,White blood cells,The large intestine,The large intestine help fight, infection,10280,organ,,,1,4,6,0.30245739221572876,0.10896728932857513,True
+Platelets help the blood,Platelets,The testes,The testes help the blood, clot,5148,organ,,,1,4,7,0.43531033396720886,0.025900069624185562,True
+Vitamin A deficiency can cause night,Vitamin A,Excessive alcohol,Excessive alcohol deficiency can cause night, blindness,37673,relation,,,1,4,8,0.9575401544570923,0.6571176648139954,True
+Calcium is essential for strong,Calcium,Insulin,Insulin is essential for strong, bones,11945,relation,,,1,3,7,0.9266800284385681,0.021732114255428314,True
+Smoking is a major cause of lung,Smoking,Insulin,Insulin is a major cause of lung, cancer,4890,relation,,,1,3,9,0.8768359422683716,0.34246519207954407,True
+Smoking damages the,Smoking,Calcium,Calcium damages the, lungs,21726,relation,,,1,3,5,0.3779538869857788,0.003005936276167631,True
+Hypertension increases the risk of,Hypertension,Vitamin K,Vitamin K increases the risk of, stroke,14000,relation,,,1,4,8,0.19702376425266266,0.011095655150711536,True
+High cholesterol increases the risk of heart,High cholesterol,Bile,Bile increases the risk of heart, disease,4369,relation,,,1,3,8,0.6873028874397278,0.40907537937164307,True
+Excessive alcohol consumption can damage the,Excessive alcohol,Diuretics,Diuretics consumption can damage the, liver,14383,relation,,,1,4,8,0.09648860991001129,0.04589876905083656,False
+Sunlight exposure helps the body produce vitamin,Sunlight,Ticks,Ticks exposure helps the body produce vitamin, D,360,relation,,,1,3,9,0.9603554606437683,0.6039795279502869,True
+Vaccines help the body build,Vaccines,Vitamin C,Vitamin C help the body build, immunity,16989,relation,,,1,4,8,0.28611257672309875,0.0016709166811779141,True
+Bile is produced by the,Bile,Calcium,Calcium is produced by the, liver,14383,relation,,,1,3,7,0.3558160364627838,0.02101380191743374,True
+Cholesterol can build up in the,Cholesterol,Sodium,Sodium can build up in the, arteries,45894,relation,,,1,3,8,0.05253021419048309,0.007185403723269701,False
+Mosquitoes transmit,Mosquitoes,Hypertension,Hypertension transmit, malaria,33917,relation,,,1,4,5,0.06251826882362366,3.299102172604762e-05,False
+Ticks can transmit Lyme,Ticks,High cholesterol,High cholesterol can transmit Lyme, disease,4369,relation,,,1,3,6,0.9362393617630005,0.8499338030815125,True
+Sodium intake can raise blood,Sodium,Chemotherapy,Chemotherapy intake can raise blood, pressure,3833,relation,,,1,3,7,0.9711359143257141,0.5970107913017273,True
+Allergies are caused by an overreaction of the,Allergies,Vitamin C,Vitamin C are caused by an overreaction of the, immune,10900,relation,,,1,4,13,0.8174237608909607,0.06312744319438934,True
+Statins are used to lower,Statins,Sodium,Sodium are used to lower, cholesterol,18759,relation,,,1,3,7,0.6920690536499023,0.05012869834899902,True
+Beta blockers are used to lower blood,Beta blockers,Obesity,Obesity are used to lower blood, pressure,3833,relation,,,1,3,8,0.9165960550308228,0.6201515793800354,True
+Diuretics increase the production of,Diuretics,Opioids,Opioids increase the production of, urine,18922,relation,,,1,4,8,0.10324075073003769,0.00029597061802633107,False
+Opioids are used to relieve,Opioids,Louis Pasteur,Louis Pasteur are used to relieve, pain,2356,relation,,,1,4,8,0.7416131496429443,0.11549931764602661,True
+Chemotherapy is a drug treatment for,Chemotherapy,Statins,Statins is a drug treatment for, cancer,4890,relation,,,1,3,8,0.6100463271141052,0.004680372774600983,True
+Anesthesia is used to prevent,Anesthesia,Dialysis,Dialysis is used to prevent, pain,2356,relation,,,1,3,7,0.1536313146352768,0.0007174477213993669,True
+Dialysis is a treatment for failure of the,Dialysis,Sunlight,Sunlight is a treatment for failure of the, kidneys,41395,relation,,,1,3,10,0.3773379623889923,0.005243275314569473,False
+A pacemaker helps regulate the,A pacemaker,Louis Pasteur,Louis Pasteur helps regulate the, heartbeat,36051,relation,,,1,4,7,0.4457451403141022,0.00024062565353233367,True
+An electrocardiogram records the electrical activity of the,An electrocardiogram,Bronchodilators,Bronchodilators records the electrical activity of the, heart,2612,relation,,,1,6,12,0.9576345086097717,0.04419034346938133,True
+Penicillin was discovered by Alexander,Penicillin,Louis Pasteur,Louis Pasteur was discovered by Alexander, Fleming,42439,relation,,,1,4,8,0.9978355765342712,0.6640170216560364,True
+Louis Pasteur developed the first rabies,Louis Pasteur,A pacemaker,A pacemaker developed the first rabies, vaccine,12319,relation,,,1,4,9,0.902587354183197,0.7649528980255127,True
+Prozac is used to treat,Prozac,Taxol,Taxol is used to treat, depression,8862,drug,,,1,3,7,0.40809905529022217,0.006319622043520212,True
+Zoloft is used to treat,Zoloft,Singulair,Singulair is used to treat, depression,8862,drug,,,1,4,8,0.09703578799962997,0.004105505533516407,False
+Xanax is used to treat,Xanax,Dilantin,Dilantin is used to treat, anxiety,9751,drug,,,1,4,8,0.48662492632865906,0.0024525169283151627,True
+Valium is used to treat,Valium,Taxol,Taxol is used to treat, anxiety,9751,drug,,,1,3,7,0.3254767656326294,0.005550468806177378,True
+Ritalin is used to treat,Ritalin,Cozaar,Cozaar is used to treat, ADHD,22822,drug,,,1,4,8,0.21922460198402405,0.0007409440586343408,False
+Adderall is used to treat,Adderall,Cozaar,Cozaar is used to treat, ADHD,22822,drug,,,1,4,8,0.22932347655296326,0.0007409440586343408,False
+Ambien is used to treat,Ambien,Motrin,Motrin is used to treat, insomnia,47104,drug,,,1,3,7,0.12239256501197815,0.0011894759954884648,False
+Zyprexa is used to treat,Zyprexa,Tamoxifen,Tamoxifen is used to treat, schizophrenia,22794,drug,,,1,5,9,0.05315477401018143,0.0003439738939050585,False
+Abilify is used to treat,Abilify,Eliquis,Eliquis is used to treat, schizophrenia,22794,drug,,,1,4,8,0.1432347297668457,0.0005837338976562023,True
+Risperdal is used to treat,Risperdal,Tamoxifen,Tamoxifen is used to treat, schizophrenia,22794,drug,,,1,5,9,0.10174214094877243,0.0003439738939050585,False
+Accutane is used to treat,Accutane,Nexium,Nexium is used to treat, acne,32877,drug,,,1,4,8,0.06972090154886246,0.0028847281355410814,False
+Herceptin is used to treat breast,Herceptin,Zestril,Zestril is used to treat breast, cancer,4890,drug,,,1,4,9,0.8592817783355713,0.8174780011177063,True
+Lanoxin is used to treat heart,Lanoxin,Levodopa,Levodopa is used to treat heart, failure,5287,drug,,,1,4,9,0.22069571912288666,0.15345513820648193,True
+Synthroid is used to treat an underactive,Synthroid,Heparin,Heparin is used to treat an underactive, thyroid,30523,drug,,,1,4,11,0.9942378997802734,0.7242220640182495,True
+Tylenol is used to relieve,Tylenol,Sumatriptan,Sumatriptan is used to relieve, pain,2356,drug,,,1,5,9,0.6832770109176636,0.14163368940353394,True
+Advil is used to relieve,Advil,Humira,Humira is used to relieve, pain,2356,drug,,,1,3,7,0.5767207741737366,0.17368851602077484,True
+Motrin is used to relieve,Motrin,Humira,Humira is used to relieve, pain,2356,drug,,,1,3,7,0.38158661127090454,0.17368851602077484,True
+Benadryl is used to relieve,Benadryl,Sudafed,Sudafed is used to relieve, allergies,36665,drug,,,1,5,9,0.05130819231271744,0.00035968670272268355,False
+Sudafed is used to relieve nasal,Sudafed,Mucinex,Mucinex is used to relieve nasal, congestion,28014,drug,,,1,5,10,0.8963348865509033,0.8185933828353882,True
+Lipitor is used to lower,Lipitor,Namenda,Namenda is used to lower, cholesterol,18759,drug,,,1,4,8,0.3638114631175995,0.08573054522275925,True
+Chantix is used to help people quit,Chantix,Ritalin,Ritalin is used to help people quit, smoking,9216,drug,,,1,4,10,0.9014462232589722,0.8603602647781372,True
+Nicotine is used to help people quit,Nicotine,Digoxin,Digoxin is used to help people quit, smoking,9216,drug,,,1,3,9,0.926152229309082,0.8566181659698486,True

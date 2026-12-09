@@ -1,0 +1,75 @@
+{
+  "n_prompts": 25,
+  "prompts": [
+    "Hepatitis is an inflammation of the",
+    "Pneumonia is an infection of the",
+    "Gastritis is an inflammation of the",
+    "Colitis is an inflammation of the",
+    "Dermatitis is an inflammation of the",
+    "Arthritis is an inflammation of the",
+    "Appendicitis is an inflammation of the",
+    "Cystitis is an inflammation of the",
+    "Glaucoma is a disease of the",
+    "Epilepsy is a disorder of the",
+    "Tuberculosis mainly affects the",
+    "Aspirin is commonly used to relieve",
+    "Morphine is a powerful drug used to relieve",
+    "Atorvastatin is used to lower",
+    "Prednisone is a corticosteroid used to reduce",
+    "Malaria is transmitted by",
+    "Cholera is transmitted through contaminated",
+    "Rabies is transmitted through the bite of an infected",
+    "Scurvy is caused by a deficiency of vitamin",
+    "Diabetes is a disease that affects blood",
+    "Influenza is commonly known as the",
+    "Migraine is a severe type of",
+    "The heart pumps",
+    "The kidneys filter",
+    "The lungs are responsible for"
+  ],
+  "hook_resid_pre": {
+    "gauss_peak": 6.96,
+    "swap_peak": 7.76,
+    "shift": 0.8,
+    "shift_ci": [
+      -1.24,
+      2.88
+    ],
+    "jaccard_top5": 0.42857142857142855,
+    "wilcoxon_p": 0.4861352082920316,
+    "wilcoxon_p_bonferroni": 1.0,
+    "gauss_val": 0.7035418322352721,
+    "swap_val": 0.8736706617102027,
+    "curve_corr": 0.9703905042051963
+  },
+  "hook_mlp_out": {
+    "gauss_peak": 4.72,
+    "swap_peak": 3.4,
+    "shift": -1.32,
+    "shift_ci": [
+      -2.84,
+      0.36
+    ],
+    "jaccard_top5": 1.0,
+    "wilcoxon_p": 0.05115572603477086,
+    "wilcoxon_p_bonferroni": 0.15346717810431257,
+    "gauss_val": 0.5201641197954716,
+    "swap_val": 0.6248912824969739,
+    "curve_corr": 0.9280393613474764
+  },
+  "hook_attn_out": {
+    "gauss_peak": 16.96,
+    "swap_peak": 17.28,
+    "shift": 0.32,
+    "shift_ci": [
+      -0.72,
+      1.28
+    ],
+    "jaccard_top5": 0.6666666666666666,
+    "wilcoxon_p": 0.7281481565601563,
+    "wilcoxon_p_bonferroni": 1.0,
+    "gauss_val": 0.5207249119707833,
+    "swap_val": 0.5098840194940567,
+    "curve_corr": 0.9528379235931548
+  }
+}

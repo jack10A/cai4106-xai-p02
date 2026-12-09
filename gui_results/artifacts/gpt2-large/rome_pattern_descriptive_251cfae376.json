@@ -1,0 +1,18 @@
+{
+  "Gaussian": {
+    "n_prompts": 26,
+    "mlp_peak_median": 6.0,
+    "mlp_peak_at_or_before_midpoint_share": 1.0,
+    "attention_peak_median": 24.0,
+    "attention_peak_after_midpoint_share": 0.9230769230769231,
+    "median_attention_minus_mlp_layers": 19.0
+  },
+  "Swap": {
+    "n_prompts": 26,
+    "mlp_peak_median": 2.0,
+    "mlp_peak_at_or_before_midpoint_share": 1.0,
+    "attention_peak_median": 25.5,
+    "attention_peak_after_midpoint_share": 1.0,
+    "median_attention_minus_mlp_layers": 23.0
+  }
+}

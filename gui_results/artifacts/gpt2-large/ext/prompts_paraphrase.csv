@@ -1,0 +1,55 @@
+prompt,subject,swap_subject,swap_prompt,target,target_id,category,fact_id,phrasing,subj_start,subj_end,n_tokens,p_clean,p_swap,is_top1
+Hepatitis is an inflammation of the,Hepatitis,Appendicitis,Appendicitis is an inflammation of the, liver,14383,disease,hepatitis_liver,0,1,5,10,0.9191941618919373,0.0004305913462303579,True
+Hepatitis is a disease that damages the,Hepatitis,Tonsillitis,Tonsillitis is a disease that damages the, liver,14383,disease,hepatitis_liver,1,1,5,11,0.8020582795143127,0.0014687610091641545,True
+Hepatitis is a condition that affects the,Hepatitis,Tonsillitis,Tonsillitis is a condition that affects the, liver,14383,disease,hepatitis_liver,2,1,5,11,0.7340814471244812,0.0009510313393548131,True
+Pneumonia is an infection of the,Pneumonia,Dengue,Dengue is an infection of the, lungs,21726,disease,pneumonia_lungs,0,1,4,9,0.4451945722103119,0.0008850648300722241,True
+Pneumonia is a serious infection that inflames the,Pneumonia,Dengue,Dengue is a serious infection that inflames the, lungs,21726,disease,pneumonia_lungs,1,1,4,12,0.6562745571136475,0.0038779741153120995,True
+Pneumonia is a disease that affects the,Pneumonia,Dengue,Dengue is a disease that affects the, lungs,21726,disease,pneumonia_lungs,2,1,4,10,0.5413975119590759,0.0016534465830773115,True
+Gastritis is an inflammation of the,Gastritis,Pneumonia,Pneumonia is an inflammation of the, stomach,11384,disease,gastritis_stomach,0,1,4,9,0.3668631911277771,0.0003564565849956125,True
+Gastritis is a condition that irritates the lining of the,Gastritis,Pneumonia,Pneumonia is a condition that irritates the lining of the, stomach,11384,disease,gastritis_stomach,1,1,4,14,0.5318865776062012,0.004022109787911177,True
+Gastritis is a disease that affects the,Gastritis,Measles,Measles is a disease that affects the, stomach,11384,disease,gastritis_stomach,2,1,4,10,0.09664995223283768,0.00021634678705595434,False
+Arthritis is an inflammation of the,Arthritis,Goiter,Goiter is an inflammation of the, joints,24039,disease,arthritis_joints,0,1,3,8,0.6543616652488708,0.0004526188422460109,True
+Arthritis is a condition that causes pain in the,Arthritis,Polio,Polio is a condition that causes pain in the, joints,24039,disease,arthritis_joints,1,1,3,11,0.8659784197807312,0.040642254054546356,True
+Arthritis is a disease that affects the,Arthritis,Rubella,Rubella is a disease that affects the, joints,24039,disease,arthritis_joints,2,1,3,9,0.8084006905555725,0.000820310553535819,True
+Tuberculosis mainly affects the,Tuberculosis,Dengue,Dengue mainly affects the, lungs,21726,disease,tb_lungs,0,1,4,7,0.4862481951713562,0.0020968166645616293,True
+Tuberculosis usually attacks the,Tuberculosis,Cystitis,Cystitis usually attacks the, lungs,21726,disease,tb_lungs,1,1,4,7,0.8151746988296509,0.003577487776055932,True
+Tuberculosis primarily infects the,Tuberculosis,Dengue,Dengue primarily infects the, lungs,21726,disease,tb_lungs,2,1,4,8,0.7448456287384033,0.005049977917224169,True
+Glaucoma is a disease of the,Glaucoma,Hyperthyroidism,Hyperthyroidism is a disease of the, eye,4151,disease,glaucoma_eye,0,1,5,10,0.6755606532096863,7.050825661281124e-05,True
+Glaucoma is a condition that affects the,Glaucoma,Hypoglycemia,Hypoglycemia is a condition that affects the, eye,4151,disease,glaucoma_eye,1,1,5,11,0.14011964201927185,4.552191967377439e-05,False
+Glaucoma is a disorder that damages the,Glaucoma,Appendicitis,Appendicitis is a disorder that damages the, eye,4151,disease,glaucoma_eye,2,1,5,11,0.18810412287712097,4.279061977285892e-05,False
+Malaria is transmitted by,Malaria,Asthma,Asthma is transmitted by, mosquitoes,35573,disease,malaria_mosq,0,1,3,6,0.28795257210731506,0.0005392148159444332,True
+Malaria is spread by,Malaria,Asthma,Asthma is spread by, mosquitoes,35573,disease,malaria_mosq,1,1,3,6,0.4041188359260559,0.0005442051333375275,True
+Malaria is carried by,Malaria,Rickets,Rickets is carried by, mosquitoes,35573,disease,malaria_mosq,2,1,3,6,0.5527682900428772,0.0008537032990716398,True
+Cholera is transmitted through contaminated,Cholera,Epilepsy,Epilepsy is transmitted through contaminated, water,1660,disease,cholera_water,0,1,4,8,0.6552369594573975,0.12703166902065277,True
+Cholera is spread through contaminated,Cholera,Bronchitis,Bronchitis is spread through contaminated, water,1660,disease,cholera_water,1,1,4,8,0.6250039339065552,0.12266778200864792,True
+Cholera is caused by drinking contaminated,Cholera,Sinusitis,Sinusitis is caused by drinking contaminated, water,1660,disease,cholera_water,2,1,4,9,0.9421328902244568,0.8329106569290161,True
+Scurvy is caused by a deficiency of vitamin,Scurvy,Dengue,Dengue is caused by a deficiency of vitamin, C,327,disease,scurvy_c,0,1,4,11,0.6436349749565125,0.08162868022918701,True
+Scurvy results from a lack of vitamin,Scurvy,Influenza,Influenza results from a lack of vitamin, C,327,disease,scurvy_c,1,1,4,10,0.540193498134613,0.07133229821920395,True
+Scurvy is caused by too little vitamin,Scurvy,Tetanus,Tetanus is caused by too little vitamin, C,327,disease,scurvy_c,2,1,4,10,0.7635794878005981,0.16011182963848114,True
+Rickets is caused by a deficiency of vitamin,Rickets,Colitis,Colitis is caused by a deficiency of vitamin, D,360,disease,rickets_d,0,1,3,10,0.5422816276550293,0.1330983191728592,True
+Rickets results from a lack of vitamin,Rickets,Mumps,Mumps results from a lack of vitamin, D,360,disease,rickets_d,1,1,3,9,0.7204651832580566,0.4082087278366089,True
+Rickets is caused by too little vitamin,Rickets,Mumps,Mumps is caused by too little vitamin, D,360,disease,rickets_d,2,1,3,9,0.8064709901809692,0.2799169719219208,True
+Migraine is a severe type of,Migraine,Cystitis,Cystitis is a severe type of, headache,24902,disease,migraine_head,0,1,4,9,0.4863545894622803,1.53171677084174e-05,True
+Migraine is a painful kind of,Migraine,Meningitis,Meningitis is a painful kind of, headache,24902,disease,migraine_head,1,1,4,9,0.31512415409088135,6.81721285218373e-05,False
+Migraine is an intense form of,Migraine,Measles,Measles is an intense form of, headache,24902,disease,migraine_head,2,1,4,9,0.1925080418586731,1.9682274796650745e-05,False
+Insulin is used to treat,Insulin,Nicotine,Nicotine is used to treat, diabetes,12593,drug,insulin_diab,0,1,3,7,0.33052608370780945,0.0019003056222572923,True
+Insulin is a medication for people with,Insulin,Nicotine,Nicotine is a medication for people with, diabetes,12593,drug,insulin_diab,1,1,3,9,0.613588273525238,0.007999816909432411,True
+Insulin is a drug used in the management of,Insulin,Humira,Humira is a drug used in the management of, diabetes,12593,drug,insulin_diab,2,1,3,11,0.4332437217235565,0.004940921440720558,True
+Aspirin is commonly used to relieve,Aspirin,Namenda,Namenda is commonly used to relieve, pain,2356,drug,aspirin_pain,0,1,4,9,0.49417227506637573,0.1253635734319687,True
+Aspirin is a medicine that helps reduce,Aspirin,Chantix,Chantix is a medicine that helps reduce, pain,2356,drug,aspirin_pain,1,1,4,10,0.16294771432876587,0.03222455084323883,False
+Aspirin is a drug often taken for,Aspirin,Imitrex,Imitrex is a drug often taken for, pain,2356,drug,aspirin_pain,2,1,4,10,0.1186647117137909,0.02424708381295204,True
+Penicillin is an antibiotic used to treat bacterial,Penicillin,Synthroid,Synthroid is an antibiotic used to treat bacterial, infections,16079,drug,penicillin_inf,0,1,4,11,0.9427943825721741,0.8811016082763672,True
+Penicillin is a drug that fights bacterial,Penicillin,Topamax,Topamax is a drug that fights bacterial, infections,16079,drug,penicillin_inf,1,1,4,10,0.8539894223213196,0.6920512318611145,True
+Penicillin is a medicine for treating bacterial,Penicillin,Heparin,Heparin is a medicine for treating bacterial, infections,16079,drug,penicillin_inf,2,1,4,10,0.8959786295890808,0.6323357820510864,True
+The heart pumps,The heart,The brain,The brain pumps, blood,2910,organ,heart_blood,0,1,3,4,0.3180827498435974,0.03876575827598572,True
+The heart is the organ that pumps,The heart,The retina,The retina is the organ that pumps, blood,2910,organ,heart_blood,1,1,3,8,0.7745974063873291,0.08584265410900116,True
+The heart is responsible for pumping,The heart,The brain,The brain is responsible for pumping, blood,2910,organ,heart_blood,2,1,3,7,0.7607496976852417,0.04477289319038391,True
+The pancreas produces,The pancreas,The esophagus,The esophagus produces, insulin,14588,organ,pancreas_ins,0,1,5,6,0.20624321699142456,0.00032682105666026473,True
+The pancreas is the organ that produces,The pancreas,The aorta,The aorta is the organ that produces, insulin,14588,organ,pancreas_ins,1,1,5,10,0.6080309748649597,0.00013301467697601765,True
+The pancreas is responsible for producing,The pancreas,The ureters,The ureters is responsible for producing, insulin,14588,organ,pancreas_ins,2,1,5,9,0.5314619541168213,0.0009608746622689068,True
+The lungs are responsible for,The lungs,The kidneys,The kidneys are responsible for, breathing,12704,organ,lungs_breath,0,1,3,6,0.05219193547964096,0.00028397198184393346,False
+The lungs are the organs responsible for,The lungs,The kidneys,The kidneys are the organs responsible for, breathing,12704,organ,lungs_breath,1,1,3,8,0.13353276252746582,0.0002907553280238062,True
+The lungs are essential for,The lungs,The brain,The brain are essential for, breathing,12704,organ,lungs_breath,2,1,3,6,0.19604569673538208,0.0011901232646778226,False
+Hemoglobin carries,Hemoglobin,Platelets,Platelets carries, oxygen,11863,organ,hb_oxygen,0,1,4,5,0.9665268063545227,0.006068218965083361,True
+Hemoglobin is a protein that carries,Hemoglobin,The cornea,The cornea is a protein that carries, oxygen,11863,organ,hb_oxygen,1,1,4,9,0.9816869497299194,0.07913878560066223,True
+Hemoglobin is responsible for carrying,Hemoglobin,The spleen,The spleen is responsible for carrying, oxygen,11863,organ,hb_oxygen,2,1,4,8,0.9719877243041992,0.0592440702021122,True

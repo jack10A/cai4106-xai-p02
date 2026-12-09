@@ -1,0 +1,302 @@
+[
+  {
+    "category": "dis_organ",
+    "subject": "Hepatitis",
+    "continuation": " is an inflammation of the",
+    "target": " liver"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Pneumonia",
+    "continuation": " is an infection of the",
+    "target": " lungs"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Cirrhosis",
+    "continuation": " is a chronic disease of the",
+    "target": " liver"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Nephritis",
+    "continuation": " is an inflammation of the",
+    "target": " kidneys"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Gastritis",
+    "continuation": " is an inflammation of the",
+    "target": " stomach"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Colitis",
+    "continuation": " is an inflammation of the",
+    "target": " colon"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Dermatitis",
+    "continuation": " is an inflammation of the",
+    "target": " skin"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Arthritis",
+    "continuation": " is an inflammation of the",
+    "target": " joints"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Meningitis",
+    "continuation": " is an inflammation of the membranes surrounding the brain and spinal",
+    "target": " cord"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Appendicitis",
+    "continuation": " is an inflammation of the",
+    "target": " appendix"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Cystitis",
+    "continuation": " is an inflammation of the",
+    "target": " bladder"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Glaucoma",
+    "continuation": " is a disease of the",
+    "target": " eye"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Epilepsy",
+    "continuation": " is a disorder of the",
+    "target": " brain"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Osteoporosis",
+    "continuation": " weakens the",
+    "target": " bones"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Jaundice",
+    "continuation": " causes yellowing of the",
+    "target": " skin"
+  },
+  {
+    "category": "dis_organ",
+    "subject": "Tuberculosis",
+    "continuation": " mainly affects the",
+    "target": " lungs"
+  },
+  {
+    "category": "drug",
+    "subject": "Insulin",
+    "continuation": " is used to treat",
+    "target": " diabetes"
+  },
+  {
+    "category": "drug",
+    "subject": "Aspirin",
+    "continuation": " is commonly used to relieve",
+    "target": " pain"
+  },
+  {
+    "category": "drug",
+    "subject": "Ibuprofen",
+    "continuation": " is commonly used to reduce",
+    "target": " inflammation"
+  },
+  {
+    "category": "drug",
+    "subject": "Paracetamol",
+    "continuation": " is commonly used to reduce",
+    "target": " fever"
+  },
+  {
+    "category": "drug",
+    "subject": "Penicillin",
+    "continuation": " is an antibiotic used to treat bacterial",
+    "target": " infections"
+  },
+  {
+    "category": "drug",
+    "subject": "Amoxicillin",
+    "continuation": " is an antibiotic used to treat bacterial",
+    "target": " infections"
+  },
+  {
+    "category": "drug",
+    "subject": "Morphine",
+    "continuation": " is a powerful drug used to relieve",
+    "target": " pain"
+  },
+  {
+    "category": "drug",
+    "subject": "Atorvastatin",
+    "continuation": " is used to lower",
+    "target": " cholesterol"
+  },
+  {
+    "category": "drug",
+    "subject": "Salbutamol",
+    "continuation": " is used to treat",
+    "target": " asthma"
+  },
+  {
+    "category": "drug",
+    "subject": "Warfarin",
+    "continuation": " is used to prevent blood",
+    "target": " clotting"
+  },
+  {
+    "category": "drug",
+    "subject": "Omeprazole",
+    "continuation": " is used to reduce stomach",
+    "target": " acid"
+  },
+  {
+    "category": "drug",
+    "subject": "Metformin",
+    "continuation": " is commonly used to treat type 2",
+    "target": " diabetes"
+  },
+  {
+    "category": "drug",
+    "subject": "Doxycycline",
+    "continuation": " is an antibiotic used to treat bacterial",
+    "target": " infections"
+  },
+  {
+    "category": "drug",
+    "subject": "Loratadine",
+    "continuation": " is commonly used to relieve",
+    "target": " allergies"
+  },
+  {
+    "category": "drug",
+    "subject": "Prednisone",
+    "continuation": " is a corticosteroid used to reduce",
+    "target": " inflammation"
+  },
+  {
+    "category": "drug",
+    "subject": "Azithromycin",
+    "continuation": " is an antibiotic used to treat bacterial",
+    "target": " infections"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Malaria",
+    "continuation": " is transmitted by",
+    "target": " mosquitoes"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Cholera",
+    "continuation": " is transmitted through contaminated",
+    "target": " water"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Rabies",
+    "continuation": " is transmitted through the bite of an infected",
+    "target": " animal"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Scurvy",
+    "continuation": " is caused by a deficiency of vitamin",
+    "target": " C"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Rickets",
+    "continuation": " is caused by a deficiency of vitamin",
+    "target": " D"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Diabetes",
+    "continuation": " is a disease that affects blood",
+    "target": " sugar"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Influenza",
+    "continuation": " is commonly known as the",
+    "target": " flu"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Migraine",
+    "continuation": " is a severe type of",
+    "target": " headache"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Dysphagia",
+    "continuation": " is difficulty",
+    "target": " swallowing"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Dyspnea",
+    "continuation": " is difficulty",
+    "target": " breathing"
+  },
+  {
+    "category": "dis_fact",
+    "subject": "Iron-deficiency anemia",
+    "continuation": " is caused by a deficiency of",
+    "target": " iron"
+  },
+  {
+    "category": "organ",
+    "subject": "The heart",
+    "continuation": " pumps",
+    "target": " blood"
+  },
+  {
+    "category": "organ",
+    "subject": "The kidneys",
+    "continuation": " filter",
+    "target": " blood"
+  },
+  {
+    "category": "organ",
+    "subject": "The lungs",
+    "continuation": " are responsible for",
+    "target": " breathing"
+  },
+  {
+    "category": "organ",
+    "subject": "The pancreas",
+    "continuation": " produces",
+    "target": " insulin"
+  },
+  {
+    "category": "organ",
+    "subject": "The liver",
+    "continuation": " produces",
+    "target": " bile"
+  },
+  {
+    "category": "organ",
+    "subject": "The thyroid",
+    "continuation": " gland regulates",
+    "target": " metabolism"
+  },
+  {
+    "category": "organ",
+    "subject": "Hemoglobin",
+    "continuation": " carries",
+    "target": " oxygen"
+  }
+]

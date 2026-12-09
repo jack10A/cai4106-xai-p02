@@ -1,0 +1,76 @@
+{
+  "n_prompts": 26,
+  "prompts": [
+    "Hepatitis is an inflammation of the",
+    "Pneumonia is an infection of the",
+    "Cirrhosis is a chronic disease of the",
+    "Gastritis is an inflammation of the",
+    "Colitis is an inflammation of the",
+    "Dermatitis is an inflammation of the",
+    "Arthritis is an inflammation of the",
+    "Appendicitis is an inflammation of the",
+    "Cystitis is an inflammation of the",
+    "Glaucoma is a disease of the",
+    "Epilepsy is a disorder of the",
+    "Tuberculosis mainly affects the",
+    "Aspirin is commonly used to relieve",
+    "Paracetamol is commonly used to reduce",
+    "Morphine is a powerful drug used to relieve",
+    "Atorvastatin is used to lower",
+    "Malaria is transmitted by",
+    "Rabies is transmitted through the bite of an infected",
+    "Scurvy is caused by a deficiency of vitamin",
+    "Rickets is caused by a deficiency of vitamin",
+    "Diabetes is a disease that affects blood",
+    "Influenza is commonly known as the",
+    "Migraine is a severe type of",
+    "The heart pumps",
+    "The lungs are responsible for",
+    "The thyroid gland regulates"
+  ],
+  "hook_resid_pre": {
+    "gauss_peak": 11.153846153846153,
+    "swap_peak": 12.115384615384615,
+    "shift": 0.9615384615384616,
+    "shift_ci": [
+      -1.6923076923076923,
+      3.8076923076923075
+    ],
+    "jaccard_top5": 0.0,
+    "wilcoxon_p": 0.8617006759528991,
+    "wilcoxon_p_bonferroni": 1.0,
+    "gauss_val": 0.8105726945397738,
+    "swap_val": 0.7897181494744683,
+    "curve_corr": 0.9146700598843848
+  },
+  "hook_mlp_out": {
+    "gauss_peak": 6.538461538461538,
+    "swap_peak": 5.730769230769231,
+    "shift": -0.8076923076923077,
+    "shift_ci": [
+      -2.9615384615384617,
+      1.4240384615384476
+    ],
+    "jaccard_top5": 0.42857142857142855,
+    "wilcoxon_p": 0.4103207517157449,
+    "wilcoxon_p_bonferroni": 1.0,
+    "gauss_val": 0.476364373616342,
+    "swap_val": 0.47873137444240943,
+    "curve_corr": 0.7337449083203886
+  },
+  "hook_attn_out": {
+    "gauss_peak": 24.26923076923077,
+    "swap_peak": 26.615384615384617,
+    "shift": 2.3461538461538463,
+    "shift_ci": [
+      0.6153846153846154,
+      4.5
+    ],
+    "jaccard_top5": 1.0,
+    "wilcoxon_p": 0.024140538628438752,
+    "wilcoxon_p_bonferroni": 0.07242161588531626,
+    "gauss_val": 0.36891104920989914,
+    "swap_val": 0.3746852228292622,
+    "curve_corr": 0.989207259257201
+  }
+}

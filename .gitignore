@@ -1,0 +1,20 @@
+# Local settings and scratch work
+.claude/
+.tmp/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and generated builds
+web/frontend/node_modules/
+web/frontend/.next/
+web/frontend/tsconfig.tsbuildinfo
+
+# Downloaded model snapshots and large local recording
+weights/
+Recording 2026-12-05 215635.mp4
+
+# Notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,68 @@
+{
+  "n_prompts": 18,
+  "prompts": [
+    "Hepatitis is an inflammation of the",
+    "Pneumonia is an infection of the",
+    "Gastritis is an inflammation of the",
+    "Colitis is an inflammation of the",
+    "Dermatitis is an inflammation of the",
+    "Arthritis is an inflammation of the",
+    "Appendicitis is an inflammation of the",
+    "Cystitis is an inflammation of the",
+    "Glaucoma is a disease of the",
+    "Epilepsy is a disorder of the",
+    "Tuberculosis mainly affects the",
+    "Malaria is transmitted by",
+    "Rabies is transmitted through the bite of an infected",
+    "Diabetes is a disease that affects blood",
+    "Influenza is commonly known as the",
+    "Migraine is a severe type of",
+    "The kidneys filter",
+    "The lungs are responsible for"
+  ],
+  "hook_resid_pre": {
+    "gauss_peak": 7.222222222222222,
+    "swap_peak": 8.666666666666666,
+    "shift": 1.4444444444444444,
+    "shift_ci": [
+      -1.0555555555555556,
+      4.055555555555555
+    ],
+    "jaccard_top5": 0.1111111111111111,
+    "wilcoxon_p": 0.30032611175725266,
+    "wilcoxon_p_bonferroni": 0.900978335271758,
+    "gauss_val": 0.7129732294041262,
+    "swap_val": 0.7226055069412622,
+    "curve_corr": 0.941344134394307
+  },
+  "hook_mlp_out": {
+    "gauss_peak": 4.444444444444445,
+    "swap_peak": 3.3333333333333335,
+    "shift": -1.1111111111111112,
+    "shift_ci": [
+      -3.0555555555555554,
+      0.9444444444444444
+    ],
+    "jaccard_top5": 1.0,
+    "wilcoxon_p": 0.15007655318399982,
+    "wilcoxon_p_bonferroni": 0.45022965955199945,
+    "gauss_val": 0.5299043834612684,
+    "swap_val": 0.4748521068831906,
+    "curve_corr": 0.8943671810872812
+  },
+  "hook_attn_out": {
+    "gauss_peak": 17.27777777777778,
+    "swap_peak": 18.5,
+    "shift": 1.2222222222222223,
+    "shift_ci": [
+      0.6111111111111112,
+      1.9444444444444444
+    ],
+    "jaccard_top5": 1.0,
+    "wilcoxon_p": 0.007316381773057339,
+    "wilcoxon_p_bonferroni": 0.02194914531917202,
+    "gauss_val": 0.520786231271252,
+    "swap_val": 0.4169869398077329,
+    "curve_corr": 0.9710443515233286
+  }
+}

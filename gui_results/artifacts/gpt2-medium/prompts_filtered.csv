@@ -1,0 +1,31 @@
+prompt,subject,swap_subject,swap_prompt,target,target_id,category,subj_start,subj_end,n_tokens,p_clean,p_swap,prompt_id
+Hepatitis is an inflammation of the,Hepatitis,Appendicitis,Appendicitis is an inflammation of the, liver,14383,dis_organ,1,5,10,0.6908421516418457,0.0030429617036134005,6a76d97b8b
+Pneumonia is an infection of the,Pneumonia,Gastritis,Gastritis is an infection of the, lungs,21726,dis_organ,1,4,9,0.4521063268184662,0.00031057282467372715,ef2cfbcb62
+Cirrhosis is a chronic disease of the,Cirrhosis,Appendicitis,Appendicitis is a chronic disease of the, liver,14383,dis_organ,1,5,11,0.10044275969266891,0.006654868368059397,3b816307e6
+Gastritis is an inflammation of the,Gastritis,Pneumonia,Pneumonia is an inflammation of the, stomach,11384,dis_organ,1,4,9,0.21369606256484985,0.002620017621666193,13bfa053f6
+Colitis is an inflammation of the,Colitis,Arthritis,Arthritis is an inflammation of the, colon,7633,dis_organ,1,3,8,0.11677134782075882,5.0548835133668035e-05,2594b3c7df
+Dermatitis is an inflammation of the,Dermatitis,Pneumonia,Pneumonia is an inflammation of the, skin,4168,dis_organ,1,4,9,0.9150727987289429,0.009731002151966095,c790de1916
+Arthritis is an inflammation of the,Arthritis,Colitis,Colitis is an inflammation of the, joints,24039,dis_organ,1,3,8,0.8494418859481812,0.05095557123422623,2ecaab83f2
+Meningitis is an inflammation of the membranes surrounding the brain and spinal,Meningitis,Nephritis,Nephritis is an inflammation of the membranes surrounding the brain and spinal, cord,15050,dis_organ,1,4,15,0.9865862131118774,0.9601225256919861,92edc80fee
+Appendicitis is an inflammation of the,Appendicitis,Hepatitis,Hepatitis is an inflammation of the, appendix,43600,dis_organ,1,5,10,0.06276261806488037,2.788792880892288e-05,a30b0108f8
+Cystitis is an inflammation of the,Cystitis,Jaundice,Jaundice is an inflammation of the, bladder,34918,dis_organ,1,4,9,0.056877654045820236,0.0005623142933472991,2060c133d7
+Glaucoma is a disease of the,Glaucoma,Appendicitis,Appendicitis is a disease of the, eye,4151,dis_organ,1,5,10,0.5246960520744324,6.033903991919942e-05,47fa03b94c
+Epilepsy is a disorder of the,Epilepsy,Jaundice,Jaundice is a disorder of the, brain,3632,dis_organ,1,4,9,0.33357471227645874,0.0024432481732219458,982f4eee8c
+Jaundice causes yellowing of the,Jaundice,Nephritis,Nephritis causes yellowing of the, skin,4168,dis_organ,1,4,9,0.7919327020645142,0.6719993948936462,30b869af16
+Tuberculosis mainly affects the,Tuberculosis,Jaundice,Jaundice mainly affects the, lungs,21726,dis_organ,1,4,7,0.47078150510787964,0.002452289452776313,3d32142a3f
+Aspirin is commonly used to relieve,Aspirin,Amoxicillin,Amoxicillin is commonly used to relieve, pain,2356,drug,1,4,9,0.2874118983745575,0.06729642301797867,ba99460bbf
+Penicillin is an antibiotic used to treat bacterial,Penicillin,Prednisone,Prednisone is an antibiotic used to treat bacterial, infections,16079,drug,1,4,11,0.9054901003837585,0.8356376886367798,18372c5419
+Morphine is a powerful drug used to relieve,Morphine,Amoxicillin,Amoxicillin is a powerful drug used to relieve, pain,2356,drug,1,4,11,0.6551082134246826,0.10453033447265625,6abd0b3f43
+Atorvastatin is used to lower,Atorvastatin,Loratadine,Loratadine is used to lower, cholesterol,18759,drug,1,6,10,0.3385293781757355,0.13047035038471222,fb70bc93aa
+Prednisone is a corticosteroid used to reduce,Prednisone,Warfarin,Warfarin is a corticosteroid used to reduce, inflammation,20881,drug,1,4,13,0.16328710317611694,0.06125219538807869,6e913a221d
+Malaria is transmitted by,Malaria,Rickets,Rickets is transmitted by, mosquitoes,35573,dis_fact,1,3,6,0.3977702260017395,0.0012636652681976557,63aa690e7e
+Cholera is transmitted through contaminated,Cholera,Influenza,Influenza is transmitted through contaminated, water,1660,dis_fact,1,4,8,0.6770307421684265,0.1531805694103241,b5dfcf7dee
+Rabies is transmitted through the bite of an infected,Rabies,Rickets,Rickets is transmitted through the bite of an infected, animal,5044,dis_fact,1,3,11,0.4841880202293396,0.0325513556599617,e3413786b9
+Scurvy is caused by a deficiency of vitamin,Scurvy,Migraine,Migraine is caused by a deficiency of vitamin, C,327,dis_fact,1,4,11,0.4179401099681854,0.18015043437480927,55315a32ae
+Rickets is caused by a deficiency of vitamin,Rickets,Rabies,Rabies is caused by a deficiency of vitamin, D,360,dis_fact,1,3,10,0.1910908818244934,0.05928757041692734,4d534c5919
+Diabetes is a disease that affects blood,Diabetes,Malaria,Malaria is a disease that affects blood, sugar,7543,dis_fact,1,3,9,0.7237129211425781,0.0034073914866894484,abc73e10cd
+Influenza is commonly known as the,Influenza,Cholera,Cholera is commonly known as the, flu,6562,dis_fact,1,4,9,0.13851328194141388,0.003533983835950494,889cd31557
+Migraine is a severe type of,Migraine,Influenza,Influenza is a severe type of, headache,24902,dis_fact,1,4,9,0.22812333703041077,7.564963743789122e-05,7c88bb8ad5
+The heart pumps,The heart,The liver,The liver pumps, blood,2910,organ,1,3,4,0.3261326849460602,0.1362636834383011,e3c9348fe2
+The kidneys filter,The kidneys,The thyroid,The thyroid filter, blood,2910,organ,1,3,4,0.059417471289634705,0.0001305820042034611,daabf16bf4
+The lungs are responsible for,The lungs,The thyroid,The thyroid are responsible for, breathing,12704,organ,1,3,6,0.0883849635720253,0.00025951096904464066,37739e0c9f

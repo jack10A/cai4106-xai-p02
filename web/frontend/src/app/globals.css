@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body { margin: 0; padding: 0; background: #faf8ff; color: #131b2e; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+* { box-sizing: border-box; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #c7c4d8; border-radius: 999px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+@layer components {
+  .card { @apply bg-surface-lowest rounded-xl shadow-card border border-outline-variant/20; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-primary-container text-on-primary px-4 py-2.5 font-medium hover:bg-primary transition-all active:scale-[0.98] disabled:opacity-45 disabled:cursor-not-allowed disabled:active:scale-100 shadow-sm; }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-surface-low text-on-surface px-4 py-2.5 font-medium hover:bg-surface-high border border-transparent hover:border-outline-variant/40 transition-all active:scale-[0.98] disabled:opacity-45 disabled:cursor-not-allowed disabled:active:scale-100; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-on-surface-variant hover:bg-surface-low hover:text-on-surface transition-all active:scale-[0.98] disabled:opacity-45 disabled:cursor-not-allowed; }
+  .input { @apply w-full rounded-lg bg-surface-low px-3 py-2.5 text-on-surface outline-none border border-transparent focus:border-primary/40 focus:bg-surface-container transition-colors; }
+  .label { @apply text-sm font-medium text-on-surface; }
+  .muted { @apply text-sm text-on-surface-variant; }
+  .chip { @apply inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium border transition-all active:scale-[0.98] disabled:opacity-45 disabled:cursor-not-allowed; }
+  .chip-active { @apply bg-primary-container text-on-primary border-primary-container shadow-sm; }
+  .chip-inactive { @apply bg-surface-low text-on-surface-variant border-transparent hover:border-outline-variant/50 hover:text-on-surface hover:bg-surface-container; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 2px #fea619, 0 0 10px rgba(254,166,25,.35); }
+  50% { box-shadow: 0 0 0 3px #fea619, 0 0 20px rgba(254,166,25,.75); }
+}
+.peak-glow { animation: pulseGlow 1.8s ease-in-out infinite; }
+.workspace-nav { display: flex; flex-wrap: wrap; gap: .35rem; padding: .35rem; margin-bottom: 1.25rem; background: white; border: 1px solid #d9d8e6; border-radius: .85rem; }
+.workspace-nav button { padding: .7rem 1rem; border-radius: .6rem; color: #494658; font-weight: 600; }
+.workspace-nav button[aria-pressed=true] { color: white; background: #42358c; }
+.workspace-nav button:hover:not([aria-pressed=true]) { background: #f1effa; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #6552bf; outline-offset: 2px; }
+@media (max-width: 580px) { .workspace-nav {display:grid; grid-template-columns:1fr 1fr;} .workspace-nav button {padding:.55rem;} }
