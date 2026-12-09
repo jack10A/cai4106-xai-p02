@@ -17,6 +17,8 @@ Presentation materials are outside the requested documentation work.
 
 ## Files and saved evidence
 
+The public GitHub repository excludes local GPT-2 weight snapshots, installed frontend dependencies, build caches and the screen recording. The backend downloads GPT-2 Medium/Large on first use unless local model paths are configured; see `web/README.md`. Run `npm ci` in `web/frontend` before starting the GUI.
+
 | Path | Purpose |
 |---|---|
 | `final.ipynb` | Actual research notebook, with saved outputs and optional extended studies |
