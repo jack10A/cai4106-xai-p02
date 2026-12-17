@@ -2,6 +2,13 @@
 
 CAI4106 project investigating which activations influence medical-fact completion in GPT-2 Medium and Large, and whether localisation changes under Gaussian subject corruption versus same-category subject replacement.
 
+**Live demo:** https://xai-p02-explorer.streamlit.app/ - a saved-run explorer over the artifacts in
+`gui_results/` (no model, no API key; it replays the committed runs). The real tracer runs locally,
+see Run it below.
+
+![Saved-run explorer](xai-demo-screenshot.png)
+
+
 **Current evidence:** five-seed core analyses retain 25 Medium and 26 Large prompts; extended analyses retain 99 and 119. Strong restoration identifies influential locations under an intervention, not a unique storage site or a guaranteed editing target. A five-fact live-GUI case study (GPT-2 Medium, seed 0) is archived in `gui_results/live_diagnostics/`; the saved notebook experiments were not rerun for this documentation update.
 
 ## Demo
