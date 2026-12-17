@@ -4,6 +4,31 @@ CAI4106 project investigating which activations influence medical-fact completio
 
 **Current evidence:** five-seed core analyses retain 25 Medium and 26 Large prompts; extended analyses retain 99 and 119. Strong restoration identifies influential locations under an intervention, not a unique storage site or a guaranteed editing target. A five-fact live-GUI case study (GPT-2 Medium, seed 0) is archived in `gui_results/live_diagnostics/`; the saved notebook experiments were not rerun for this documentation update.
 
+## Demo
+
+A screen recording of the project walkthrough, the packaged submission and the same files in one
+folder: https://drive.google.com/drive/folders/1-PcBpL6Dmcs0CS0epDhJr5WNLKg5yzi2?usp=sharing
+(the recording and the 363 MB submission zip are too large for GitHub, so they live there).
+
+## Run it
+
+Two interfaces, both over the same tracing core (`p02_tracing_core.py`):
+
+```bash
+# Streamlit fallback UI
+pip install streamlit numpy matplotlib torch transformer_lens
+streamlit run P02_medical_localization_app.py
+
+# Primary UI: FastAPI backend + Next.js dashboard
+cd web/backend && pip install -r requirements.txt && uvicorn main:app --port 8000
+cd web/frontend && npm ci && npm run dev        # http://localhost:3000
+```
+
+Both need GPT-2 weights: the backend downloads `gpt2-medium` / `gpt2-large` from Hugging Face on
+first use, or you point it at local snapshots with `GPT2_MEDIUM_PATH` / `GPT2_LARGE_PATH`. There is
+no hosted deployment: the model is 1.5 GB (Medium) to 3 GB (Large) and has to run next to the
+backend, so the app is meant to be run locally rather than on a free hosting tier.
+
 ## Documents
 
 - [Technical report](REPORT.md) and [six-page PDF](REPORT.pdf).
